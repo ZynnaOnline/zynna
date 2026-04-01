@@ -14,7 +14,7 @@ const Header = () => {
           <a href="/" aria-label="Zynna Home" className="block">
             <div className="h-25 w-50">
               <img
-                src="https://res.cloudinary.com/dp5koojwa/image/upload/v1768461543/zynna-logo-redv4_teqsfn.png"
+                src="https://res.cloudinary.com/dbkji7rbd/image/upload/v1775033275/zynna-logo-redv4_teqsfn_u7a29p.png"
                 alt="Zynna"
                 className="h-full w-full object-contain"
               />

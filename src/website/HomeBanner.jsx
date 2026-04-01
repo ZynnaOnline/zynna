@@ -4,28 +4,28 @@ import { Link } from "react-router-dom";
 const bannerImages = [
   {
     image:
-      "https://res.cloudinary.com/dp5koojwa/image/upload/v1774349304/Classical_Ivory_Royale_ced54w.jpg",
+      "https://res.cloudinary.com/dbkji7rbd/image/upload/v1775033269/Classical_Ivory_Royale_ced54w_otnzbh.jpg",
     link: "/zynna",
     title: "Zynna",
     subtitle: "Zynna",
   },
   {
     image:
-      "https://res.cloudinary.com/dp5koojwa/image/upload/v1774349304/Neo_Classical_Grand_Alabaster_pmkysx.jpg",
+      "https://res.cloudinary.com/dbkji7rbd/image/upload/v1775033270/Neo_Classical_Grand_Alabaster_pmkysx_mwdibv.jpg",
     link: "/textile",
     title: "Zynna Textile",
     subtitle: "Zynna Textile",
   },
   {
     image:
-      "https://res.cloudinary.com/dp5koojwa/image/upload/v1774349304/Modern_Ananda_2_rtfba8.jpg",
+      "https://res.cloudinary.com/dbkji7rbd/image/upload/v1775033269/Modern_Ananda_2_rtfba8_omg7r3.jpg",
     link: "/homes",
     title: "Zynna Homes",
     subtitle: "Zynna Homes",
   },
   {
     image:
-      "https://res.cloudinary.com/dp5koojwa/image/upload/v1774349304/Commercial_Aventador_lowrle.jpg",
+      "https://res.cloudinary.com/dbkji7rbd/image/upload/v1775033269/Commercial_Aventador_lowrle_pm2lct.jpg",
     link: "/rsd",
     title: "Zynna RSD",
     subtitle: "Zynna RSD",
