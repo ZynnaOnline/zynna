@@ -59,7 +59,7 @@ const About = () => {
       <section className="w-full bg-black px-6 md:px-24 py-32">
         <div className="max-w-7xl mx-auto flex flex-col items-center">
 
-          <div className="w-full rounded-xl overflow-hidden animate-pulse">
+          <div className="w-full rounded-xl overflow-hidden">
             <img
               src="https://res.cloudinary.com/dp5koojwa/image/upload/v1767774350/Wp-website-elements-22-1024x487_uycj8m.webp"
               alt="Zynna Legacy of Craftsmanship"
@@ -67,7 +67,7 @@ const About = () => {
             />
           </div>
 
-          <p className="animate-pulse text-white text-3xl md:text-5xl font-light text-center leading-tight max-w-5xl mt-12">
+          <p className="text-white text-3xl md:text-5xl font-light text-center leading-tight max-w-5xl mt-12">
             With over three decades of experience, Zynna has built a legacy
             rooted in craftsmanship, quality materials, and timeless window
             dressing solutions that elevate spaces across India and beyond.
@@ -96,7 +96,7 @@ const About = () => {
           </div>
 
           <div>
-            <p className="animate-pulse text-white text-4xl md:text-5xl leading-snug max-w-xl">
+            <p className="text-white text-4xl md:text-5xl leading-snug max-w-xl">
               We are committed to personalized service—ensuring every client’s
               vision is beautifully realized through our exquisite collections,
               thoughtful detailing, and end-to-end execution.
@@ -126,10 +126,10 @@ const About = () => {
             </div>
 
             <div className="absolute left-[30%] top-1/2 -translate-y-1/2 text-white/70 font-light leading-tight">
-              <div className="animate-bounce text-6xl sm:text-7xl md:text-8xl lg:text-9xl">
+              <div className=" text-6xl sm:text-7xl md:text-8xl lg:text-9xl">
                 Let’s Work
               </div>
-              <div className="italic animate-bounce text-6xl sm:text-7xl md:text-8xl lg:text-9xl">
+              <div className="italic  text-6xl sm:text-7xl md:text-8xl lg:text-9xl">
                 <span className="not-italic">Together.↗</span>
               </div>
             </div>

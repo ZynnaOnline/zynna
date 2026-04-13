@@ -39,7 +39,7 @@ const Content = () => {
               About Us
             </h2>
 
-            <p className="text-gray-800 leading-relaxed max-w-md animate-fadeIn">
+            <p className="text-gray-800 leading-relaxed max-w-md ">
               Zynna is a premium custom curtain brand specialising in made-to-measure curtains, drapes, sheers, and blinds designed to elevate every space. We believe that curtains are more than just window coverings. They define light, enhance privacy, and complete the overall aesthetic of a room. That’s why every Zynna creation is thoughtfully crafted using high-quality fabrics, expert stitching, and precise measurements to ensure a flawless finish. From personalised fabric consultation to professional installation, Zynna offers an end-to- end experience focused on craftsmanship, customisation, and timeless design.
 <br /><br /><br />Think Curtains. Think Zynna.
             </p>
@@ -58,7 +58,7 @@ const Content = () => {
           {/* RIGHT – ROTATING CIRCLES */}
           <div className="w-full md:w-1/2 flex justify-center animate-scaleIn">
             <div
-              className="relative w-[420px] h-[420px] transition-transform duration-700 ease-in-out"
+              className="relative w-[420px] h-[420px]  "
               style={{ transform: `rotate(${rotation}deg)` }}
             >
               {circles.map((circle, index) => {
@@ -143,7 +143,7 @@ const Content = () => {
       <section className="py-24 px-6 md:px-20">
         <div className="max-w-7xl mx-auto">
 
-          <h2 className="text-4xl md:text-5xl font-serif text-black mb-16 animate-textReveal">
+          <h2 className="text-4xl md:text-5xl font-serif text-black mb-16">
             Our Current Projects
           </h2>
 
@@ -160,7 +160,7 @@ const Content = () => {
             ))}
           </div>
 
-          <div className="max-w-3xl animate-softRise" style={{ animationDelay: "450ms" }}>
+          <div className="max-w-3xl " style={{ animationDelay: "450ms" }}>
             <div className="w-full h-[380px] border-[6px] border-black"></div>
             <p className="mt-4 text-sm text-black">Delhi NCR</p>
           </div>

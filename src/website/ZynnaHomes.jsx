@@ -29,12 +29,12 @@ const ZynnaHomes = () => {
 
         {/* CONCEPT */}
         <div className="mb-24">
-          <h2 className="animate-bounce text-4xl font-serif mb-4">
+          <h2 className=" text-4xl font-serif mb-4">
             The Stories We Tell
             
           </h2>
 
-          <p className="animate-pulse text-xl font-serif mb-12">
+          <p className=" text-xl font-serif mb-12">
             Each collection is inspired by environments, moods and ways of living.< br/>
             Deer Park • Eco • Global Availability
           </p>
@@ -42,7 +42,7 @@ const ZynnaHomes = () => {
           {/* FLOW BOXES */}
           <div className="flex flex-col md:flex-row items-center justify-between gap-10">
             {/* CONCEPT 1 */}
-            <div className="animate-pulse w-50 h-40 border-2 border-black rounded-xl flex items-center justify-center text-center text-sm px-3">
+            <div className=" w-50 h-40 border-2 border-black rounded-xl flex items-center justify-center text-center text-sm px-3">
               Deer Park — Inspired by nature and calmness, featuring organic
               textures and soft, balanced tones.
             </div>
@@ -50,7 +50,7 @@ const ZynnaHomes = () => {
             <span className="text-3xl rotate-90 md:rotate-0">→</span>
 
             {/* CONCEPT 2 */}
-            <div className="animate-pulse w-50 h-40 border-2 border-black rounded-xl flex items-center justify-center text-center text-sm px-3">
+            <div className=" w-50 h-40 border-2 border-black rounded-xl flex items-center justify-center text-center text-sm px-3">
               Eco — Rooted in sustainability and material honesty, celebrating
               simplicity, natural finishes, and mindful design.
             </div>
@@ -58,7 +58,7 @@ const ZynnaHomes = () => {
             <span className="text-3xl rotate-90 md:rotate-0">→</span>
 
             {/* CONCEPT 3 */}
-            <div className="animate-pulse w-50 h-40 border-2 border-black rounded-xl flex items-center justify-center text-center text-sm px-3">
+            <div className=" w-50 h-40 border-2 border-black rounded-xl flex items-center justify-center text-center text-sm px-3">
               Global Availability — Zynna Homes collections are available
               worldwide through select premium showrooms, furniture stores, and
               design studios aligned with our design values.
@@ -67,7 +67,7 @@ const ZynnaHomes = () => {
             <span className="text-3xl rotate-90 md:rotate-0">→</span>
 
             {/* CONCEPT 4 */}
-            <div className="animate-pulse w-50 h-40 border-2 border-black rounded-xl flex items-center justify-center text-center text-sm px-3">
+            <div className=" w-50 h-40 border-2 border-black rounded-xl flex items-center justify-center text-center text-sm px-3">
               Each collection is inspired by environments, moods, and ways of
               living—created to feel cohesive, intentional, and timeless.
             </div>

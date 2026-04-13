@@ -17,15 +17,15 @@ const Zynna = () => {
 
           <br /><br /><br />
 
-          <h2 className="animate-bounce text-4xl font-serif mb-2">
+          <h2 className=" text-4xl font-serif mb-2">
             Our Philosophy – Bespoke Luxury
           </h2>
 
           <div className="mb-8">
-            <h3 className="animate-pulse font-semibold text-base mb-3">
+            <h3 className="font-semibold text-base mb-3">
               Bespoke Luxury
             </h3>
-            <p className="animate-pulse text-sm text-gray-700 mb-4">
+            <p className=" text-sm text-gray-700 mb-4">
               At Zynna, luxury is a tailored experience. Every space is unique, and
               each solution is custom-designed with careful attention to
               architecture, lifestyle, materials, and proportions, ensuring
@@ -34,10 +34,10 @@ const Zynna = () => {
           </div>
 
           <div className="mb-12">
-            <h3 className="animate-pulse font-semibold text-base mb-3">
+            <h3 className=" font-semibold text-base mb-3">
               Value-Driven Design
             </h3>
-            <p className="animate-pulse text-sm text-gray-700 mb-4">
+            <p className="text-sm text-gray-700 mb-4">
               Our approach is built on clarity and trust. We guide clients through
               informed design decisions by explaining materials, craftsmanship,
               and long-term value, aligning aesthetics with functionality,
@@ -48,17 +48,17 @@ const Zynna = () => {
 
         {/* OUR CLIENTS */}
         <div className="mt-20">
-          <h2 className="animate-bounce text-4xl font-serif mb-12">Our Clients</h2>
+          <h2 className=" text-4xl font-serif mb-12">Our Clients</h2>
 
-          <p className="animate-pulse text-sm text-gray-700 max-w-2xl mb-16">
+          <p className=" text-sm text-gray-700 max-w-2xl mb-16">
             Zynna Window Dressings works with a discerning clientele who value
             quality, craftsmanship, and reliability.
           </p>
 
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-16 text-center">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-26 text-center">
             <div>
-              <h4 className="animate-pulse text-lg mb-6">Hospitality & Corporate</h4>
-              <p className="animate-pulse text-sm text-gray-700">
+              <h4 className="text-lg mb-6">Hospitality & Corporate</h4>
+              <p className=" text-sm text-gray-700">
                 We partner with hotels, offices, and commercial spaces, delivering
                 durable, high-performance window solutions that balance
                 functionality with refined aesthetics.
@@ -66,23 +66,17 @@ const Zynna = () => {
             </div>
 
             <div>
-              <h4 className="animate-pulse text-lg mb-6">
+              <h4 className="text-lg mb-6">
                 Design Fraternity & Patrons
               </h4>
-              <p className="animate-pulse text-sm text-gray-700">
+              <p className="text-sm text-gray-700">
                 We collaborate with architects, interior designers, and private
                 patrons, offering bespoke solutions executed with precision while
                 respecting the creative vision.
               </p>
             </div>
 
-            <div>
-              <h4 className="animate-pulse text-lg mb-6">Our Process</h4>
-              <p className="animate-pulse text-sm text-gray-700">
-                Design Consultation → Quotation → Measurement → Construction →
-                Installation
-              </p>
-            </div>
+           
           </div>
         </div>
 
@@ -91,25 +85,25 @@ const Zynna = () => {
       {/* OUR PROCESS */}
       <section className="w-full bg-white text-black py-20">
         <div className="max-w-6xl mx-auto px-6 md:px-16">
-          <h2 className="animate-bounce text-4xl font-serif mb-4">Our Process</h2>
+          <h2 className="text-4xl font-serif mb-4">Our Process</h2>
 
-          <p className="animate-pulse text-sm text-gray-700 max-w-2xl mb-16">
+          <p className=" text-sm text-gray-700 max-w-2xl mb-16">
             Design Consultation → Quotation → Measurement → Construction →
             Installation
           </p>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-16 items-start">
             <div className="flex flex-col items-center">
-              <h3 className="animate-pulse text-lg mb-6">Design Consultation</h3>
-              <p className="animate-pulse text-sm text-gray-700 text-center max-w-sm">
+              <h3 className=" text-lg mb-6">Design Consultation</h3>
+              <p className="text-sm text-gray-700 text-center max-w-sm">
                 A personalised discussion to understand your style, space, and
                 functional needs, guided by our design experts.
               </p>
             </div>
 
             <div className="flex flex-col items-center">
-              <h3 className="animate-pulse text-lg mb-6">Quotation</h3>
-              <p className="animate-pulse text-sm text-gray-700 text-center max-w-sm">
+              <h3 className=" text-lg mb-6">Quotation</h3>
+              <p className=" text-sm text-gray-700 text-center max-w-sm">
                 Clear and detailed pricing outlining specifications and costs,
                 ensuring complete transparency.
               </p>

@@ -11,9 +11,11 @@ const FindUs = () => {
             Find Us
           </p>
 
-          <h1 className="text-5xl font-light mb-6">
+          <h1 className="text-5xl font-light ">
             Zynna Experience & Design Centre
+            
           </h1>
+          <h3 className="mb-6">S-56/20, DLF Phase-III, Gurgaon – 122002, India</h3>
 
           <p className="text-gray-300 leading-relaxed max-w-md mb-10">
             Zynna’s custom curtain collections are also available through select

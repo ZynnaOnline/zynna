@@ -45,10 +45,14 @@ const Footer = () => {
           {/* RIGHT – FORM */}
           <div>
             <h2 className="animate-bounce text-3xl font-semibold mb-3 text-[#832a32]">
-              Have a Query?
+              Have a Query ?
+
             </h2>
             <p className="animate-pulse text-[#1f1f1f]/70 mb-10">
               Share Your Requirements and Our Team Will Connect With You.
+              Let’s create spaces that feel intentional, refined, and enduring.
+              Connect with Zynna to discuss projects, collaborations, or partnerships. 
+              Every inquiry is handled with discretion, care and professional attention.
             </p>
 
             <form className="animate-pulse space-y-6">

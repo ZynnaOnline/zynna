@@ -10,7 +10,7 @@ const RSD = () => {
       {/* ABOUT RSD */}
       <section className="w-full bg-white text-black px-6 md:px-16 py-12">
         <div className="max-w-6xl mx-auto">
-          <h2 className="animate-bounce text-4xl font-serif mb-6">RSD</h2>
+          <h2 className=" text-4xl font-serif mb-6">RSD</h2>
 
           <div className="p-8 md:p-12 mb-6">
             <p className="animate-pulse text-sm text-gray-700 mb-2 leading-relaxed">
@@ -45,7 +45,7 @@ const RSD = () => {
             <div className="flex justify-center mt-6">
               <button
                 onClick={() => setAboutMore(!aboutMore)}
-                className="animate-bounce bg-black text-white text-xs px-6 py-3 tracking-widest uppercase"
+                className=" bg-black text-white text-xs px-6 py-3 tracking-widest uppercase"
               >
                 {aboutMore ? "Show Less" : "Explore More"}
               </button>
@@ -54,7 +54,7 @@ const RSD = () => {
 
           {/* COSMETIC STYLING AND DETAILING */}
           <div className="mb-12">
-            <h2 className="animate-bounce text-4xl font-serif mb-2">
+            <h2 className="text-4xl font-serif mb-2">
               Cosmetic Styling and Detailing
             </h2>
 
@@ -87,7 +87,7 @@ const RSD = () => {
             <div className="flex justify-center mt-6">
               <button
                 onClick={() => setStylingMore(!stylingMore)}
-                className="animate-bounce bg-black text-white text-xs px-6 py-3 tracking-widest uppercase"
+                className=" bg-black text-white text-xs px-6 py-3 tracking-widest uppercase"
               >
                 {stylingMore ? "Show Less" : "Explore More"}
               </button>
@@ -99,13 +99,13 @@ const RSD = () => {
       {/* INCLUSIONS AND EXCLUSIONS */}
       <section className="w-full bg-white text-black px-6 md:px-16 py-12">
         <div className="max-w-6xl mx-auto">
-          <h2 className="animate-bounce text-4xl font-serif mb-6">
+          <h2 className=" text-4xl font-serif mb-6">
             Inclusions and Exclusions
           </h2>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-20 text-center">
             <div>
-              <h3 className="animate-bounce text-2xl font-serif mb-6">
+              <h3 className="text-2xl font-serif mb-6">
                 Inclusions
               </h3>
               <p className="animate-pulse text-sm text-gray-700 leading-relaxed max-w-md mx-auto">
@@ -117,7 +117,7 @@ const RSD = () => {
             </div>
 
             <div>
-              <h3 className="animate-bounce text-2xl font-serif mb-6">
+              <h3 className="text-2xl font-serif mb-6">
                 Exclusions
               </h3>
               <p className="animate-pulse text-sm text-gray-700 leading-relaxed max-w-md mx-auto">
@@ -132,7 +132,7 @@ const RSD = () => {
       {/* THE JOURNEY */}
       <section className="w-full bg-white text-black px-6 md:px-16 py-12">
         <div className="max-w-6xl mx-auto text-center">
-          <h2 className="animate-bounce text-4xl font-serif mb-6">
+          <h2 className="text-4xl font-serif mb-6">
             The Journey
           </h2>
 
