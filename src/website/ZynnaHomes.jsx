@@ -2,75 +2,110 @@ import React from "react";
 
 const ZynnaHomes = () => {
   return (
-    <section className="w-full bg-white text-black px-6 md:px-16 py-24">
-      <div className="max-w-6xl mx-auto">
-        {/* THE STORIES WE TELL */}
-        <div className="mb-24">
-          <h2 className="animate-bounce text-4xl font-serif mb-6">
-            Zynna Homes
-          </h2>
-
-          <div className="p-8 md:p-12">
-            <p className="animate-pulse text-sm text-gray-700 mb-12 leading-relaxed">
-              Zynna Homes is a concept-led interior collection built around
-              storytelling, where materials, textures, and colours come together
-              to create cohesive living spaces. Designed with intention, each
-              collection offers continuity, meaning, and a strong design identity
-              beyond trends.
+    <section className="w-full bg-white text-black">
+      <div className="max-w-7xl mx-auto px-5 sm:px-8 md:px-12 lg:px-16 xl:px-20 py-14 sm:py-16 md:py-20 lg:py-24">
+        {/* Intro */}
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 border-b border-neutral-200 pb-14 md:pb-20">
+          <div className="lg:col-span-4">
+            <p className="text-[11px] sm:text-xs uppercase tracking-[0.28em] text-neutral-500 mb-4">
+              Zynna Homes
             </p>
 
-            <div className="flex justify-center">
-              <button className="animate-bounce bg-black text-white text-xs px-6 py-3 tracking-widest uppercase">
-                Explore More
-              </button>
+            <h1 className="font-serif text-[2rem] sm:text-[2.5rem] md:text-[3rem] lg:text-[3.7rem] leading-[1.02] tracking-tight">
+              Zynna Homes
+            </h1>
+          </div>
+
+          <div className="lg:col-span-8">
+            <p className="text-[15px] sm:text-base md:text-[17px] leading-8 text-neutral-700">
+              Zynna Homes represents Zynna’s expansion into the broader home
+              lifestyle segment, offering a curated range of bed and bath
+              linens, décor pieces, and refined home accessories.
+            </p>
+
+            <p className="mt-6 text-[15px] sm:text-base md:text-[17px] leading-8 text-neutral-700">
+              Designed to complement modern living, the brand operates through
+              retail showrooms, e-commerce platforms, and select lifestyle
+              boutiques, enabling Zynna to extend its design philosophy and
+              capture a larger share of the contemporary home experience.
+            </p>
+          </div>
+        </div>
+
+        {/* The Stories We Tell */}
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 py-14 md:py-20 border-b border-neutral-200">
+          <div className="lg:col-span-4">
+            <p className="text-[11px] sm:text-xs uppercase tracking-[0.28em] text-neutral-500 mb-4">
+              The Stories We Tell
+            </p>
+
+            <h2 className="font-serif text-[1.8rem] sm:text-[2.2rem] md:text-[2.8rem] leading-tight mb-5">
+              The Stories We Tell
+            </h2>
+
+            <p className="text-[15px] sm:text-base md:text-[17px] leading-8 text-neutral-700">
+              Each collection is inspired by environments, moods, and ways of
+              living.
+            </p>
+          </div>
+
+          <div className="lg:col-span-8">
+            <div className="divide-y divide-neutral-200">
+              <div className="py-6 md:py-8">
+                <div className="grid grid-cols-1 md:grid-cols-12 gap-4 md:gap-8 items-start">
+                  <div className="md:col-span-4">
+                    <h3 className="font-serif text-[1.2rem] sm:text-[1.35rem] md:text-[1.55rem] tracking-[0.01em] text-neutral-900">
+                      Deer Park
+                    </h3>
+                  </div>
+
+                  <div className="md:col-span-8">
+                    <p className="text-[15px] sm:text-base md:text-[17px] leading-8 text-neutral-700">
+                      Inspired by nature and calmness, featuring organic textures
+                      and soft, balanced tones.
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <div className="py-6 md:py-8">
+                <div className="grid grid-cols-1 md:grid-cols-12 gap-4 md:gap-8 items-start">
+                  <div className="md:col-span-4">
+                    <h3 className="font-serif text-[1.2rem] sm:text-[1.35rem] md:text-[1.55rem] tracking-[0.01em] text-neutral-900">
+                      Eco
+                    </h3>
+                  </div>
+
+                  <div className="md:col-span-8">
+                    <p className="text-[15px] sm:text-base md:text-[17px] leading-8 text-neutral-700">
+                      Rooted in sustainability and material honesty, celebrating
+                      simplicity, natural finishes, and mindful design.
+                    </p>
+                  </div>
+                </div>
+              </div>
             </div>
           </div>
         </div>
 
-        {/* CONCEPT */}
-        <div className="mb-24">
-          <h2 className=" text-4xl font-serif mb-4">
-            The Stories We Tell
-            
-          </h2>
+        {/* Global Availability */}
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 pt-14 md:pt-20">
+          <div className="lg:col-span-4">
+            <p className="text-[11px] sm:text-xs uppercase tracking-[0.28em] text-neutral-500 mb-4">
+              Global Availability
+            </p>
 
-          <p className=" text-xl font-serif mb-12">
-            Each collection is inspired by environments, moods and ways of living.< br/>
-            Deer Park • Eco • Global Availability
-          </p>
+            <h2 className="font-serif text-[1.8rem] sm:text-[2.2rem] md:text-[2.8rem] leading-tight">
+              Global Availability
+            </h2>
+          </div>
 
-          {/* FLOW BOXES */}
-          <div className="flex flex-col md:flex-row items-center justify-between gap-10">
-            {/* CONCEPT 1 */}
-            <div className=" w-50 h-40 border-2 border-black rounded-xl flex items-center justify-center text-center text-sm px-3">
-              Deer Park — Inspired by nature and calmness, featuring organic
-              textures and soft, balanced tones.
-            </div>
-
-            <span className="text-3xl rotate-90 md:rotate-0">→</span>
-
-            {/* CONCEPT 2 */}
-            <div className=" w-50 h-40 border-2 border-black rounded-xl flex items-center justify-center text-center text-sm px-3">
-              Eco — Rooted in sustainability and material honesty, celebrating
-              simplicity, natural finishes, and mindful design.
-            </div>
-
-            <span className="text-3xl rotate-90 md:rotate-0">→</span>
-
-            {/* CONCEPT 3 */}
-            <div className=" w-50 h-40 border-2 border-black rounded-xl flex items-center justify-center text-center text-sm px-3">
-              Global Availability — Zynna Homes collections are available
-              worldwide through select premium showrooms, furniture stores, and
-              design studios aligned with our design values.
-            </div>
-
-            <span className="text-3xl rotate-90 md:rotate-0">→</span>
-
-            {/* CONCEPT 4 */}
-            <div className=" w-50 h-40 border-2 border-black rounded-xl flex items-center justify-center text-center text-sm px-3">
-              Each collection is inspired by environments, moods, and ways of
-              living—created to feel cohesive, intentional, and timeless.
-            </div>
+          <div className="lg:col-span-8">
+            <p className="max-w-3xl text-[15px] sm:text-base md:text-[17px] leading-8 text-neutral-700">
+              Zynna Homes collections are available worldwide through select
+              premium showrooms, furniture stores, and design studios aligned
+              with our design values.
+            </p>
           </div>
         </div>
       </div>

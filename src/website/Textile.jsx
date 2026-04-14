@@ -1,156 +1,179 @@
-import React, { useRef, useState } from "react";
-import { Link } from "react-router-dom";
+import React from "react";
+
+const internationalBrands = [
+  "Bini",
+  "Thevenon",
+  "Fabricut",
+  "Laguna",
+  "Pik",
+  "DZ Italia",
+  "Linder",
+  "Anaasa",
+];
+
+const homegrownBrands = [
+  "Rumi Zara",
+  "Zynna Palettes",
+  "Linen Library",
+  "Fabric Library",
+  "Thread Stories",
+  "Print Stories",
+];
 
 const Textile = () => {
-  const startY = useRef(0);
-  const [rotation, setRotation] = useState(0);
-
-  const handleStart = (e) => {
-    startY.current = e.touches ? e.touches[0].clientY : e.clientY;
-  };
-
-  const handleMove = (e) => {
-    if (!startY.current) return;
-
-    const currentY = e.touches ? e.touches[0].clientY : e.clientY;
-    const deltaY = startY.current - currentY;
-
-    setRotation((prev) => prev + deltaY * 0.2);
-    startY.current = currentY;
-  };
-
-  const handleEnd = () => {
-    startY.current = 0;
-  };
-
   return (
-    <>
-      {/* ZYNNA TEXTILES INTRO */}
-      <section className="w-full bg-white text-black px-6 md:px-16 py-24">
-        <div className="max-w-6xl mx-auto">
-          <div className="text-center mb-24">
-            <h2 className="animate-bounce text-4xl font-serif mb-6">
-              Zynna Textiles
-            </h2>
+    <section className="w-full bg-white text-black">
+      <div className="max-w-7xl mx-auto px-5 sm:px-8 md:px-12 lg:px-16 xl:px-20 py-14 sm:py-16 md:py-20 lg:py-24">
+        {/* Intro */}
+        <div className="border-b border-neutral-200 pb-14 md:pb-20">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 items-start">
+            <div className="lg:col-span-4">
+              <p className="text-[11px] sm:text-xs uppercase tracking-[0.28em] text-neutral-500 mb-4">
+                Zynna Textiles
+              </p>
 
-            <p className="animate-pulse text-sm text-gray-700 max-w-xl mx-auto mb-12">
-              Zynna Textiles is a curated destination for premium fabrics,
-              bringing together select international and homegrown brands.
-              Designed for residential, hospitality, and commercial spaces, our
-              collections balance design integrity, material quality, and
-              long-term performance.
-            </p>
-
-
-          </div>
-
-          {/* ZYNNA BRANDS */}
-          <div>
-            <h2 className="animate-bounce text-4xl font-serif mb-16 text-center md:text-left">
-              Zynna Brands
-            </h2>
-
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-20 text-center">
-              {/* INTERNATIONAL BRANDS */}
-              <div>
-                <h3 className="animate-bounce text-lg mb-6">
-                  International Brands <br />
-                  at Zynna
-                </h3>
-
-                <div className="space-y-4 animate-pulse text-sm text-gray-700">
-                  <p>
-                    Zynna Textiles represents some of the most respected
-                    international textile houses, known globally for their
-                    design heritage, innovation, and quality standards:
-                  </p>
-
-                  <p className="font-medium">
-                    Bini, Thevenon, Fabricut, Laguna, Pik, DZ Italia, Linder,
-                    Anaasa
-                  </p>
-
-                  <p>
-                    These brands bring global design sensibilities and technical
-                    expertise, offering fabrics that meet international standards
-                    of quality and performance.
-                  </p>
-                </div>
-              </div>
-
-              {/* HOMEGROWN BRANDS */}
-              <div>
-                <h3 className="animate-bounce text-lg mb-6">
-                  Homegrown Brands <br />
-                  at Zynna
-                </h3>
-
-                <div className="space-y-4 animate-pulse text-sm text-gray-700">
-                  <p>
-                    Alongside international collections, Zynna Textiles proudly
-                    showcases thoughtfully developed homegrown brands that
-                    reflect contemporary design, material honesty, and
-                    craftsmanship:
-                  </p>
-
-                  <p className="font-medium">
-                    Rumi Zara, Zynna Palettes, Linen Library, Fabric Library,
-                    Thread Stories, Print Stories
-                  </p>
-                </div>
-
-              </div>
-
+              <h1 className="font-serif text-[2rem] sm:text-[2.5rem] md:text-[3rem] lg:text-[3.6rem] leading-[1.03] tracking-tight">
+                Zynna Textiles
+              </h1>
             </div>
 
-          </div>
-          <br />  <br /><br />
-          <h2 className="font-medium text-lg">
-            Partner With Zynna Textiles
-          </h2>
+            <div className="lg:col-span-8">
+              <p className="text-[15px] sm:text-base md:text-[17px] leading-8 text-neutral-700">
+                Zynna Textile is the wholesale and distribution backbone of the
+                Zynna ecosystem, powering its strong presence across the Indian
+                market. As the brand’s B2B engine, it focuses on delivering
+                exclusive imported fabrics alongside thoughtfully developed
+                in-house collections. With a wide distribution network spanning
+                multi-brand outlets and boutique stores across India, Zynna
+                Textile ensures consistent access to premium materials and
+                design-forward collections.
+              </p>
 
-          <p className="text-sm text-gray-700 mt-2">
-            Zynna Textiles offers opportunities to retail and represent our brands worldwide.
-          </p>
-        </div>
-      </section>
-
-      {/* PARTNER CTA */}
-      <section className="w-full bg-white text-black px-6 md:px-16 py-24">
-        <div className="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
-          {/* DIRECTION ARROWS */}
-          <div className="flex flex-col items-center md:items-start animate-pulse">
-            <span className="text-4xl">↑</span>
-            <span className="text-4xl mt-6">↓</span>
-          </div>
-
-          {/* ROTATING CTA SHAPE */}
-          <div className="flex justify-center">
-            <div
-              onMouseDown={handleStart}
-              onMouseMove={handleMove}
-              onMouseUp={handleEnd}
-              onMouseLeave={handleEnd}
-              onTouchStart={handleStart}
-              onTouchMove={handleMove}
-              onTouchEnd={handleEnd}
-              className="animate-pulse bg-black text-white px-10 py-14 text-center max-w-sm cursor-grab active:cursor-grabbing transition-transform duration-100 select-none"
-              style={{
-                transform: `rotate(${rotation}deg)`,
-                borderRadius: "60% 40% 55% 45% / 50% 55% 45% 50%",
-              }}
-            >
-              <p className="font-serif text-lg leading-relaxed">
-                Partner With Zynna Textiles <br />
-                Retail & Represent <br />
-                Our Brands <br />
-                Worldwide
+              <p className="mt-6 text-[15px] sm:text-base md:text-[17px] leading-8 text-neutral-700">
+                Backed by direct global sourcing capabilities, it offers
+                international aesthetics at competitive wholesale pricing,
+                enabling retail partners to elevate their offerings and deliver
+                a truly world-class experience to their customers.
               </p>
             </div>
           </div>
         </div>
-      </section>
-    </>
+
+        {/* International Brands */}
+        <div className="py-14 md:py-20 border-b border-neutral-200">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 items-start">
+            <div className="lg:col-span-4">
+              <p className="text-[11px] sm:text-xs uppercase tracking-[0.28em] text-neutral-500 mb-4">
+                International Brands at Zynna
+              </p>
+
+              <h2 className="font-serif text-[1.8rem] sm:text-[2.2rem] md:text-[2.8rem] leading-tight">
+                International Brands at Zynna
+              </h2>
+            </div>
+
+            <div className="lg:col-span-8">
+              <p className="text-[15px] sm:text-base md:text-[17px] leading-8 text-neutral-700">
+                Zynna Textiles represents some of the most respected
+                international textile houses, known globally for their design
+                heritage, innovation, and quality standards:
+              </p>
+
+              <div className="mt-10 border-t border-neutral-200 pt-8">
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-y-5 gap-x-10">
+                  {internationalBrands.map((brand, index) => (
+                    <div
+                      key={index}
+                      className="flex items-center gap-4 pb-4 border-b border-neutral-100"
+                    >
+                      <span className="text-[11px] sm:text-xs tracking-[0.22em] uppercase text-neutral-400 min-w-[34px]">
+                        {String(index + 1).padStart(2, "0")}
+                      </span>
+                      <span className="font-serif text-[1.15rem] sm:text-[1.3rem] md:text-[1.45rem] tracking-[0.01em] text-neutral-900">
+                        {brand}
+                      </span>
+                    </div>
+                  ))}
+                </div>
+              </div>
+
+              <p className="mt-10 text-[15px] sm:text-base md:text-[17px] leading-8 text-neutral-700">
+                These brands bring global design sensibilities and technical
+                expertise, offering fabrics that meet international standards of
+                quality and performance.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        {/* Homegrown Brands */}
+        <div className="py-14 md:py-20 border-b border-neutral-200">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 items-start">
+            <div className="lg:col-span-4">
+              <p className="text-[11px] sm:text-xs uppercase tracking-[0.28em] text-neutral-500 mb-4">
+                Homegrown Brands at Zynna
+              </p>
+
+              <h2 className="font-serif text-[1.8rem] sm:text-[2.2rem] md:text-[2.8rem] leading-tight">
+                Homegrown Brands at Zynna
+              </h2>
+            </div>
+
+            <div className="lg:col-span-8">
+              <p className="text-[15px] sm:text-base md:text-[17px] leading-8 text-neutral-700">
+                Alongside international collections, Zynna Textiles proudly
+                showcases thoughtfully developed homegrown brands that reflect
+                contemporary design, material honesty, and craftsmanship:
+              </p>
+
+              <div className="mt-10 border-t border-neutral-200 pt-8">
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-y-5 gap-x-10">
+                  {homegrownBrands.map((brand, index) => (
+                    <div
+                      key={index}
+                      className="flex items-center gap-4 pb-4 border-b border-neutral-100"
+                    >
+                      <span className="text-[11px] sm:text-xs tracking-[0.22em] uppercase text-neutral-400 min-w-[34px]">
+                        {String(index + 1).padStart(2, "0")}
+                      </span>
+                      <span className="font-serif text-[1.15rem] sm:text-[1.3rem] md:text-[1.45rem] tracking-[0.01em] text-neutral-900">
+                        {brand}
+                      </span>
+                    </div>
+                  ))}
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        {/* Partner Section */}
+        <div className="pt-14 md:pt-20">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 items-start">
+            <div className="lg:col-span-4">
+              <p className="text-[11px] sm:text-xs uppercase tracking-[0.28em] text-neutral-500 mb-4">
+                Partner With Zynna Textiles
+              </p>
+
+              <h2 className="font-serif text-[1.8rem] sm:text-[2.2rem] md:text-[2.8rem] leading-tight">
+                Partner With Zynna Textiles
+              </h2>
+            </div>
+
+            <div className="lg:col-span-8">
+              <div className="max-w-3xl">
+                <p className="text-[15px] sm:text-base md:text-[17px] leading-8 text-neutral-700">
+                  Zynna Textiles offers opportunities to retail and represent our
+                  brands worldwide.
+                </p>
+
+                <div className="mt-8 w-24 h-[1px] bg-neutral-300" />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
   );
 };
 

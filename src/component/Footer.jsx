@@ -52,18 +52,18 @@ const Footer = () => {
 
           {/* RIGHT */}
           <div>
-            <h2 className="animate-bounce text-3xl font-semibold mb-3 text-[#832a32]">
+            <h2 className="text-3xl font-semibold mb-3 text-[#832a32]">
               Have a Query ?
             </h2>
 
-            <p className="animate-pulse text-[#1f1f1f]/70 mb-10">
+            <p className=" text-[#1f1f1f]/70 mb-10">
               Share Your Requirements and Our Team Will Connect With You.
               Let’s create spaces that feel intentional, refined, and enduring.
               Connect with Zynna to discuss projects, collaborations, or partnerships.
               Every inquiry is handled with discretion, care and professional attention.
             </p>
 
-            <form className="animate-pulse space-y-6">
+            <form className="space-y-6">
               {["Full Name", "Email Address", "Phone Number"].map((ph, i) => (
                 <input
                   key={i}
@@ -119,15 +119,15 @@ const Footer = () => {
 
           {/* CONTACT */}
           <address className="not-italic text-lg md:text-xl">
-            <p className="text-[#1f1f1f]/80 mb-5">
+            <p className="mb-5">
               S-56/20, DLF Phase-III<br />
               Gurgaon, India-122002
             </p>
 
-            <p className="text-[#9b9b9b]">Email</p>
-            <a href="mailto:admin@zynna.in" className="hover:text-[#832a32] transition">
+            <p className="text-bold">Email: <a href="mailto:admin@zynna.in" className="hover:text-[#832a32] transition">
               admin@zynna.in
-            </a>
+            </a></p>
+           
 
             <a
               href="tel:+918800361361"

@@ -13,8 +13,6 @@ import Banner from "./component/Banner";
 import ZynnaLoadPage from "./component/ZynnaLoadPage";
 
 import HomeBanner from "./website/home/HomeBanner";
-import Home from "./website/Home";
-import Contact from "./website/Contact";
 import Projects from "./website/Projects";
 import Zynna from "./website/Zynna";
 import Textile from "./website/Textile";
@@ -24,6 +22,7 @@ import FindUs from "./website/FindUs";
 import Foundation from "./website/Foundation";
 import ArtAndCraft from "./website/ArtAndCraft";
 import Affiliate from "./website/Affiliate";
+import Studio  from "./website/Studio"
 
 
 const AppContent = () => {
@@ -51,7 +50,7 @@ const AppContent = () => {
               element={<HomeBanner loaderFinished={!showLoader} />}
             />
 
-            <Route path="/home" element={<Home />} />
+         
             <Route path="/foundation" element={<Foundation />} />
             <Route path="/zynna" element={<Zynna />} />
             <Route path="/textile" element={<Textile />} />
@@ -59,7 +58,7 @@ const AppContent = () => {
             <Route path="/affiliate" element={<Affiliate />} />
             <Route path="/projects" element={<Projects />} />
             <Route path="/rsd" element={<RSD />} />
-            <Route path="/contact" element={<Contact />} />
+             <Route path="/studio" element={<Studio />} />
             <Route path="/find-us" element={<FindUs />} />
             <Route path="/art-and-craft" element={<ArtAndCraft />} />
           </Routes>

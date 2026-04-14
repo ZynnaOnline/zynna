@@ -8,7 +8,7 @@ const LeadForm = () => {
       {/* FLOATING BUTTON */}
       <button
         onClick={() => setOpen(true)}
-        className="animate-bounce text-[#832a32] fixed bottom-6 right-6 z-[9999] bg-white text-black px-5 py-3 rounded-full shadow-xl hover:scale-105 transition-all"
+        className="text-[#832a32] fixed bottom-6 right-6 z-[9999] bg-white text-black px-5 py-3 rounded-full shadow-xl hover:scale-105 transition-all"
       >
         Enquire Now
       </button>

@@ -1,171 +1,201 @@
 import React from "react";
 
+const processSteps = [
+  {
+    title: "Design Consultation",
+    text: "A personalised discussion to understand your style, space, and functional needs, guided by our design experts.",
+  },
+  {
+    title: "Quotation",
+    text: "Clear and detailed pricing outlining specifications and costs, ensuring complete transparency.",
+  },
+  {
+    title: "Measurement",
+    text: "Precise on-site measurements to guarantee a perfect fit and flawless execution.",
+  },
+  {
+    title: "Construction",
+    text: "Expertly crafted by skilled artisans using premium materials and meticulous detailing.",
+  },
+  {
+    title: "Installation",
+    text: "Professional installation ensures seamless functionality and a refined final finish.",
+  },
+];
+
+const clientTypes = [
+  {
+    title: "Hospitality & Corporate",
+    text: "We partner with hotels, offices, and commercial spaces, delivering durable, high-performance window solutions that balance functionality with refined aesthetics.",
+  },
+  {
+    title: "Design Fraternity & Patrons",
+    text: "We collaborate with architects, interior designers, and private patrons, offering bespoke solutions executed with precision while respecting the creative vision.",
+  },
+];
+
 const Zynna = () => {
   return (
-    <section className="w-full bg-white text-black py-20">
+    <section className="w-full bg-white text-black">
+      <div className="max-w-7xl mx-auto px-5 sm:px-8 md:px-12 lg:px-16 xl:px-20 py-14 sm:py-16 md:py-20 lg:py-24">
+        {/* Top Intro */}
+        <div className="border-b border-neutral-200 pb-12 md:pb-16">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-start">
+            <div className="lg:col-span-4">
+              <p className="text-[11px] sm:text-xs tracking-[0.28em] uppercase text-neutral-500 mb-4">
+                Zynna Curtains
+              </p>
 
-      <div className="max-w-6xl mx-auto px-6 md:px-16">
+              <h1 className="font-serif text-[2rem] sm:text-[2.5rem] md:text-[3rem] lg:text-[3.5rem] leading-[1.05] tracking-tight">
+                Zynna Curtains
+              </h1>
+            </div>
 
-        {/* OUR PHILOSOPHY */}
-        <div className="animate-pulse text-xl font-serif mb-12">
-          <p>
-            Zynna Window Dressings is the core of our design practice. We specialise
-            in bespoke curtains and blinds designed to soften architecture, control
-            light, and complete a space. Every solution is custom-created,
-            considering aesthetics, functionality, and proportion.
-          </p>
+            <div className="lg:col-span-8">
+              <p className="text-[15px] sm:text-base md:text-[17px] leading-8 text-neutral-700">
+                Zynna Curtains is the flagship retail and design arm of the Zynna
+                ecosystem, representing the brand’s couture approach to luxury
+                window solutions. It specialises in bespoke drapery, motorised
+                systems, and finely crafted window treatments tailored for premium
+                residences.
+              </p>
 
-          <br /><br /><br />
-
-          <h2 className=" text-4xl font-serif mb-2">
-            Our Philosophy – Bespoke Luxury
-          </h2>
-
-          <div className="mb-8">
-            <h3 className="font-semibold text-base mb-3">
-              Bespoke Luxury
-            </h3>
-            <p className=" text-sm text-gray-700 mb-4">
-              At Zynna, luxury is a tailored experience. Every space is unique, and
-              each solution is custom-designed with careful attention to
-              architecture, lifestyle, materials, and proportions, ensuring
-              timeless elegance over trends.
-            </p>
-          </div>
-
-          <div className="mb-12">
-            <h3 className=" font-semibold text-base mb-3">
-              Value-Driven Design
-            </h3>
-            <p className="text-sm text-gray-700 mb-4">
-              Our approach is built on clarity and trust. We guide clients through
-              informed design decisions by explaining materials, craftsmanship,
-              and long-term value, aligning aesthetics with functionality,
-              durability, and transparent budgeting.
-            </p>
+              <p className="mt-6 text-[15px] sm:text-base md:text-[17px] leading-8 text-neutral-700">
+                More than a retail offering, Zynna Curtains functions as a
+                design-led studio, bridging aesthetics with technical precision.
+                Led by NID alumnus Reteish Sharma, the brand works closely with
+                architects and interior designers as a trusted creative partner,
+                managing the entire journey from site measurements and concept
+                development to mood boards and seamless final installation.
+              </p>
+            </div>
           </div>
         </div>
 
-        {/* OUR CLIENTS */}
-        <div className="mt-20">
-          <h2 className=" text-4xl font-serif mb-12">Our Clients</h2>
-
-          <p className=" text-sm text-gray-700 max-w-2xl mb-16">
-            Zynna Window Dressings works with a discerning clientele who value
-            quality, craftsmanship, and reliability.
-          </p>
-
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-26 text-center">
-            <div>
-              <h4 className="text-lg mb-6">Hospitality & Corporate</h4>
-              <p className=" text-sm text-gray-700">
-                We partner with hotels, offices, and commercial spaces, delivering
-                durable, high-performance window solutions that balance
-                functionality with refined aesthetics.
+        {/* Philosophy */}
+        <div className="py-14 md:py-20 border-b border-neutral-200">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14">
+            <div className="lg:col-span-4">
+              <p className="text-[11px] sm:text-xs tracking-[0.28em] uppercase text-neutral-500 mb-4">
+                Our Philosophy – Bespoke Luxury
               </p>
+              <h2 className="font-serif text-[1.8rem] sm:text-[2.2rem] md:text-[2.7rem] leading-tight">
+                Our Philosophy – Bespoke Luxury
+              </h2>
             </div>
 
-            <div>
-              <h4 className="text-lg mb-6">
-                Design Fraternity & Patrons
-              </h4>
-              <p className="text-sm text-gray-700">
-                We collaborate with architects, interior designers, and private
-                patrons, offering bespoke solutions executed with precision while
-                respecting the creative vision.
-              </p>
-            </div>
+            <div className="lg:col-span-8 space-y-10">
+              <div className="border-l border-neutral-300 pl-5 sm:pl-6">
+                <h3 className="text-lg sm:text-xl font-medium mb-3">
+                  Bespoke Luxury
+                </h3>
+                <p className="text-[15px] sm:text-base leading-8 text-neutral-700">
+                  At Zynna, luxury is a tailored experience. Every space is
+                  unique, and each solution is custom-designed with careful
+                  attention to architecture, lifestyle, materials, and
+                  proportions, ensuring timeless elegance over trends.
+                </p>
+              </div>
 
-           
+              <div className="border-l border-neutral-300 pl-5 sm:pl-6">
+                <h3 className="text-lg sm:text-xl font-medium mb-3">
+                  Value-Driven Design
+                </h3>
+                <p className="text-[15px] sm:text-base leading-8 text-neutral-700">
+                  Our approach is built on clarity and trust. We guide clients
+                  through informed design decisions by explaining materials,
+                  craftsmanship, and long-term value, aligning aesthetics with
+                  functionality, durability, and transparent budgeting.
+                </p>
+              </div>
+            </div>
           </div>
         </div>
 
+        {/* Clients */}
+        <div className="py-14 md:py-20 border-b border-neutral-200">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14">
+            <div className="lg:col-span-4">
+              <p className="text-[11px] sm:text-xs tracking-[0.28em] uppercase text-neutral-500 mb-4">
+                Our Clients
+              </p>
+              <h2 className="font-serif text-[1.8rem] sm:text-[2.2rem] md:text-[2.7rem] leading-tight mb-5">
+                Our Clients
+              </h2>
+              <p className="text-[15px] sm:text-base leading-8 text-neutral-700">
+                Zynna Window Dressings works with a discerning clientele who
+                value quality, craftsmanship, and reliability.
+              </p>
+            </div>
+
+            <div className="lg:col-span-8 grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-8">
+              {clientTypes.map((item, index) => (
+                <div
+                  key={index}
+                  className="border border-neutral-200 rounded-none p-6 sm:p-8 hover:border-neutral-300 transition"
+                >
+                  <h3 className="text-lg sm:text-xl font-medium mb-4">
+                    {item.title}
+                  </h3>
+                  <p className="text-[15px] sm:text-base leading-8 text-neutral-700">
+                    {item.text}
+                  </p>
+                </div>
+              ))}
+            </div>
+          </div>
+        </div>
+
+        {/* Process */}
+        <div className="pt-14 md:pt-20">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14">
+            <div className="lg:col-span-4">
+              <p className="text-[11px] sm:text-xs tracking-[0.28em] uppercase text-neutral-500 mb-4">
+                Our Process
+              </p>
+              <h2 className="font-serif text-[1.8rem] sm:text-[2.2rem] md:text-[2.7rem] leading-tight mb-5">
+                Our Process
+              </h2>
+              <p className="text-[15px] sm:text-base leading-8 text-neutral-700">
+                Design Consultation → Quotation → Measurement → Construction →
+                Installation
+              </p>
+            </div>
+
+            <div className="lg:col-span-8">
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-10">
+                {processSteps.map((step, index) => (
+                  <div
+                    key={index}
+                    className={`pb-8 border-b border-neutral-200 ${
+                      index === processSteps.length - 1 ? "md:col-span-2" : ""
+                    }`}
+                  >
+                    <div className="flex items-start gap-4">
+                      <span className="text-sm text-neutral-400 min-w-[28px]">
+                        0{index + 1}
+                      </span>
+
+                      <div>
+                        <h3 className="text-lg sm:text-xl font-medium mb-3">
+                          {step.title}
+                        </h3>
+                        <p className="text-[15px] sm:text-base leading-8 text-neutral-700">
+                          {step.text}
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+                ))}
+              </div>
+
+              <p className="mt-10 text-[15px] sm:text-base leading-8 text-neutral-700">
+                Each step is handled with precision to ensure flawless execution.
+              </p>
+            </div>
+          </div>
+        </div>
       </div>
-
-      {/* OUR PROCESS */}
-      <section className="w-full bg-white text-black py-20">
-        <div className="max-w-6xl mx-auto px-6 md:px-16">
-          <h2 className="text-4xl font-serif mb-4">Our Process</h2>
-
-          <p className=" text-sm text-gray-700 max-w-2xl mb-16">
-            Design Consultation → Quotation → Measurement → Construction →
-            Installation
-          </p>
-
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-16 items-start">
-            <div className="flex flex-col items-center">
-              <h3 className=" text-lg mb-6">Design Consultation</h3>
-              <p className="text-sm text-gray-700 text-center max-w-sm">
-                A personalised discussion to understand your style, space, and
-                functional needs, guided by our design experts.
-              </p>
-            </div>
-
-            <div className="flex flex-col items-center">
-              <h3 className=" text-lg mb-6">Quotation</h3>
-              <p className=" text-sm text-gray-700 text-center max-w-sm">
-                Clear and detailed pricing outlining specifications and costs,
-                ensuring complete transparency.
-              </p>
-            </div>
-
-            <div className="flex flex-col items-center">
-              <h3 className="animate-pulse text-lg mb-6">Measurement</h3>
-              <p className="animate-pulse text-sm text-gray-700 text-center max-w-sm">
-                Precise on-site measurements to guarantee a perfect fit and
-                flawless execution.
-              </p>
-            </div>
-
-            <div className="flex flex-col items-center">
-              <h3 className="animate-pulse text-lg mb-6">Construction</h3>
-              <p className="animate-pulse text-sm text-gray-700 text-center max-w-sm">
-                Expertly crafted by skilled artisans using premium materials and
-                meticulous detailing.
-              </p>
-            </div>
-
-            <div className="flex flex-col items-center md:col-span-2">
-              <h3 className="animate-pulse text-lg mb-6">Installation</h3>
-              <p className="animate-pulse text-sm text-gray-700 text-center max-w-xl">
-                Professional installation ensuring seamless functionality and a
-                refined final finish.
-              </p>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* ALL OUR PROJECTS */}
-      <section className="w-full bg-white text-black py-20">
-        <div className="max-w-6xl mx-auto px-6 md:px-16">
-          <h2 className="animate-bounce text-4xl font-serif mb-16">
-            All Our Projects
-          </h2>
-
-          <p className="animate-pulse text-sm text-gray-700 max-w-2xl mb-16">
-            Zynna has successfully delivered bespoke curtain and window dressing
-            projects across major cities in India.
-          </p>
-
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-16 items-start">
-            <div className="flex flex-col items-center">
-              <p className="animate-pulse mt-6 text-base">South Delhi</p>
-            </div>
-
-            <div className="flex flex-col items-center">
-              <p className="animate-pulse mt-6 text-base">Kolkata</p>
-            </div>
-          </div>
-
-          <div className="flex justify-center mt-16">
-            <button className="animate-bounce bg-black text-white text-xs px-6 py-3 tracking-widest uppercase">
-              Explore More
-            </button>
-          </div>
-        </div>
-      </section>
-
     </section>
   );
 };
