@@ -23,14 +23,17 @@ const ZynnaLoadPage = ({ onFinish }) => {
   }, []);
 
   const handleAnimationEnd = (e) => {
-    if (e.animationName === "zynnaLogoPopOut") {
+    if (
+      e.animationName === "zynnaLogoPopOutDesktop" ||
+      e.animationName === "zynnaLogoPopOutMobile"
+    ) {
       onFinish();
     }
   };
 
   return (
     <div className="fixed inset-0 z-[99999] overflow-hidden pointer-events-none">
-      {/* actual banner image behind loader */}
+      {/* banner image behind loader */}
       <div
         className="absolute inset-0 z-[1]"
         style={{
@@ -48,9 +51,9 @@ const ZynnaLoadPage = ({ onFinish }) => {
         }`}
       />
 
-      {/* logo */}
+      {/* text logo */}
       {showLogo && (
-        <div className="absolute inset-0 z-[3] flex items-center justify-center px-2 overflow-hidden">
+        <div className="absolute inset-0 z-[3] flex items-center justify-center px-3 sm:px-4 overflow-hidden">
           <h1
             onAnimationEnd={handleAnimationEnd}
             className={`zynna-logo ${startPop ? "zynna-logo-pop" : ""}`}
@@ -71,32 +74,37 @@ const ZynnaLoadPage = ({ onFinish }) => {
           animation: zynnaWipe 0.38s cubic-bezier(0.77, 0, 0.175, 1) forwards;
         }
 
-        /* fully reveal banner behind */
         .zynna-black-fade {
-          animation: zynnaBlackFadeOut 1.15s ease forwards;
+          animation: zynnaBlackFadeOut 1.05s ease forwards;
         }
 
         .zynna-logo {
           margin: 0;
           padding: 0;
+          display: block;
           font-family: "Poppins", sans-serif;
           font-weight: 700;
           text-transform: uppercase;
           text-align: center;
-          line-height: 0.84;
+          line-height: 0.82;
           letter-spacing: 0.05em;
-          font-size: clamp(6rem, 26vw, 18rem);
+          font-size: clamp(5.8rem, 23vw, 15rem);
 
-          color: transparent;
-          -webkit-text-fill-color: transparent;
-          -webkit-background-clip: text;
-          background-clip: text;
+          /* fallback logo color */
+          color: #832a32;
+
+          /* image fill */
           background-repeat: no-repeat;
           background-position: center center;
           background-size: cover;
+          -webkit-background-clip: text;
+          background-clip: text;
+          -webkit-text-fill-color: transparent;
 
           opacity: 0;
-          transform: scale(2.25);
+          transform: scale(2.15);
+          will-change: transform, opacity;
+
           animation:
             zynnaFadeIn 0.18s ease forwards,
             zynnaSettle 1.05s cubic-bezier(0.16, 1, 0.3, 1) forwards;
@@ -104,75 +112,105 @@ const ZynnaLoadPage = ({ onFinish }) => {
         }
 
         .zynna-logo-pop {
-          animation: zynnaLogoPopOut 1.15s cubic-bezier(0.16, 1, 0.3, 1) forwards !important;
+          animation: zynnaLogoPopOutDesktop 1.08s cubic-bezier(0.16, 1, 0.3, 1) forwards !important;
+        }
+
+        /* fallback if clip is not supported */
+        @supports not ((-webkit-background-clip: text) or (background-clip: text)) {
+          .zynna-logo {
+            background: none !important;
+            color: #832a32 !important;
+            -webkit-text-fill-color: #832a32 !important;
+          }
         }
 
         @keyframes zynnaWipe {
-          from { transform: scaleX(0); }
-          to { transform: scaleX(1); }
+          from {
+            transform: scaleX(0);
+          }
+          to {
+            transform: scaleX(1);
+          }
         }
 
         @keyframes zynnaFadeIn {
           from {
             opacity: 0;
-            transform: scale(2.25);
+            transform: scale(2.15);
           }
           to {
             opacity: 1;
-            transform: scale(2.25);
+            transform: scale(2.15);
           }
         }
 
         @keyframes zynnaSettle {
           from {
-            transform: scale(2.25);
+            transform: scale(2.15);
           }
           to {
             transform: scale(1);
           }
         }
 
-        @keyframes zynnaLogoPopOut {
+        @keyframes zynnaLogoPopOutDesktop {
           from {
             opacity: 1;
             transform: scale(1);
           }
           to {
             opacity: 0;
-            transform: scale(3.2);
+            transform: scale(3.1);
           }
         }
 
-        /* black overlay fully disappears */
         @keyframes zynnaBlackFadeOut {
-          0% { opacity: 1; }
-          100% { opacity: 0; }
+          0% {
+            opacity: 1;
+          }
+          100% {
+            opacity: 0;
+          }
+        }
+
+        @media (max-width: 1024px) {
+          .zynna-logo {
+            font-size: clamp(4.8rem, 22vw, 10rem);
+            letter-spacing: 0.04em;
+            line-height: 0.84;
+          }
         }
 
         @media (max-width: 768px) {
           .zynna-logo {
-            font-size: clamp(3.8rem, 20vw, 7rem);
-            letter-spacing: 0.02em;
+            font-size: clamp(3.7rem, 20vw, 6.8rem);
+            letter-spacing: 0.025em;
             line-height: 0.9;
+            background-position: center center;
+            background-size: cover;
+          }
+
+          .zynna-logo-pop {
+            animation: zynnaLogoPopOutMobile 1s cubic-bezier(0.16, 1, 0.3, 1) forwards !important;
           }
         }
 
         @media (max-width: 480px) {
           .zynna-logo {
-            font-size: clamp(3.2rem, 22vw, 6rem);
-            letter-spacing: 0.01em;
-            line-height: 0.95;
+            font-size: clamp(3rem, 19vw, 5.3rem);
+            letter-spacing: 0.015em;
+            line-height: 0.94;
           }
+        }
 
-          @keyframes zynnaLogoPopOut {
-            from {
-              opacity: 1;
-              transform: scale(1);
-            }
-            to {
-              opacity: 0;
-              transform: scale(2.6);
-            }
+        @keyframes zynnaLogoPopOutMobile {
+          from {
+            opacity: 1;
+            transform: scale(1);
+          }
+          to {
+            opacity: 0;
+            transform: scale(2.45);
           }
         }
       `}</style>

@@ -12,6 +12,8 @@ const brandLinks = [
   { name: "Zynna", link: "/zynna" },
   { name: "Zynna Textiles", link: "/textiles" },
   { name: "Zynna Homes", link: "/homes" },
+  { name: "Zynna Affiliate", links: "/affiliate" },
+  { name: "Zynna Projects", links: "/projects" },
   { name: "RSD", link: "/rsd" },
 ];
 
@@ -41,7 +43,7 @@ const Content = () => {
 
             <p className="text-gray-800 leading-relaxed max-w-md ">
               Zynna is a premium custom curtain brand specialising in made-to-measure curtains, drapes, sheers, and blinds designed to elevate every space. We believe that curtains are more than just window coverings. They define light, enhance privacy, and complete the overall aesthetic of a room. That’s why every Zynna creation is thoughtfully crafted using high-quality fabrics, expert stitching, and precise measurements to ensure a flawless finish. From personalised fabric consultation to professional installation, Zynna offers an end-to- end experience focused on craftsmanship, customisation, and timeless design.
-<br /><br /><br />Think Curtains. Think Zynna.
+              <br /><br /><br />Think Curtains. Think Zynna.
             </p>
 
             <div className="mt-8 animate-scaleIn">

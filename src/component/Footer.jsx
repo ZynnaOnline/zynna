@@ -3,26 +3,34 @@ import {
   FaInstagram,
   FaFacebookF,
   FaWhatsapp,
-  FaLinkedinIn,
   FaPhoneAlt,
+  FaPinterest,
 } from "react-icons/fa";
 import { FaXTwitter } from "react-icons/fa6";
 
 const Footer = () => {
+
+  // ✅ SOCIAL LINKS (UPDATED WITH PINTEREST)
+  const socials = [
+    { Icon: FaInstagram, link: "https://www.instagram.com/zynnashowroom/" },
+    { Icon: FaFacebookF, link: "https://www.facebook.com/zynnashowroom" },
+    { Icon: FaWhatsapp, link: "https://wa.me/918800361361" },
+    { Icon: FaXTwitter, link: "https://x.com/zynnashowroom" },
+    { Icon: FaPinterest, link: "https://in.pinterest.com/zynnashowroom/" },
+  ];
+
   return (
     <>
       {/* QUERY SECTION */}
       <section className="w-full bg-[#fafaf9] py-20 border-t border-[#e5e2de]">
         <div className="max-w-6xl mx-auto px-6 grid grid-cols-1 md:grid-cols-2 gap-14 items-center">
 
-          {/* LEFT – VISUAL */}
+          {/* LEFT */}
           <div className="flex justify-center">
             <div className="relative w-64 h-80 bg-[#1f1f1f] rounded-xl flex flex-col justify-center px-8">
 
-              {/* CLIP */}
               <div className="absolute -top-5 left-1/2 -translate-x-1/2 w-24 h-10 bg-[#1f1f1f] rounded-t-xl"></div>
 
-              {/* CHECKLIST */}
               <div className="space-y-6">
                 {[1, 2, 3].map((item) => (
                   <div key={item} className="flex items-center gap-4">
@@ -34,24 +42,24 @@ const Footer = () => {
                 ))}
               </div>
 
-              {/* PERSON ICON */}
               <div className="absolute bottom-6 right-6">
                 <div className="w-10 h-10 bg-white rounded-full mb-2"></div>
                 <div className="w-14 h-6 bg-white rounded-full"></div>
               </div>
+
             </div>
           </div>
 
-          {/* RIGHT – FORM */}
+          {/* RIGHT */}
           <div>
             <h2 className="animate-bounce text-3xl font-semibold mb-3 text-[#832a32]">
               Have a Query ?
-
             </h2>
+
             <p className="animate-pulse text-[#1f1f1f]/70 mb-10">
               Share Your Requirements and Our Team Will Connect With You.
               Let’s create spaces that feel intentional, refined, and enduring.
-              Connect with Zynna to discuss projects, collaborations, or partnerships. 
+              Connect with Zynna to discuss projects, collaborations, or partnerships.
               Every inquiry is handled with discretion, care and professional attention.
             </p>
 
@@ -61,10 +69,8 @@ const Footer = () => {
                   key={i}
                   type="text"
                   placeholder={ph}
-                  className="w-full placeholder-[#9b9b9b]
-                             text-[#1f1f1f]
-                             border border-[#e5e2de]
-                             px-4 py-3 bg-transparent
+                  className="w-full border border-[#e5e2de] px-4 py-3 bg-transparent
+                             placeholder-[#9b9b9b] text-[#1f1f1f]
                              focus:outline-none focus:border-[#832a32]"
                 />
               ))}
@@ -72,18 +78,14 @@ const Footer = () => {
               <textarea
                 placeholder="Your Query"
                 rows="4"
-                className="w-full placeholder-[#9b9b9b]
-                           text-[#1f1f1f]
-                           border border-[#e5e2de]
-                           px-4 py-3 bg-transparent
+                className="w-full border border-[#e5e2de] px-4 py-3 bg-transparent
+                           placeholder-[#9b9b9b] text-[#1f1f1f]
                            focus:outline-none focus:border-[#832a32]"
               />
 
               <button
                 type="submit"
-                className="animate-bounce bg-[#832a32] text-white
-                           px-8 py-3 mt-2
-                           hover:bg-[#6f232a] transition"
+                className="animate-bounce bg-[#832a32] text-white px-8 py-3 mt-2 hover:bg-[#6f232a] transition"
               >
                 Submit Query
               </button>
@@ -96,16 +98,10 @@ const Footer = () => {
       {/* FOOTER */}
       <footer className="w-full bg-[#fafaf9] text-[#1f1f1f] border-t border-[#e5e2de]">
 
-        {/* TOP FOOTER */}
-        <div className="max-w-7xl mx-auto px-6 py-20
-                        grid grid-cols-1 md:grid-cols-3 gap-12 items-start">
+        <div className="max-w-7xl mx-auto px-6 py-20 grid grid-cols-1 md:grid-cols-3 gap-12">
 
-          {/* LEFT NAV */}
-          <nav
-            aria-label="Footer Navigation"
-            className="font-serif space-y-4 text-left
-                       text-xl sm:text-xl md:text-2xl leading-tight"
-          >
+          {/* NAV */}
+          <nav className="font-serif space-y-4 text-xl md:text-2xl">
             {[
               ["HOME", "/"],
               ["The Foundation", "/foundation"],
@@ -122,54 +118,43 @@ const Footer = () => {
           <div className="hidden md:block" />
 
           {/* CONTACT */}
-          <address className="not-italic flex flex-col text-left text-lg sm:text-xl">
-            <div className="space-y-5">
-              <p className="leading-snug text-[#1f1f1f]/80">
-                S-56/20, DLF Phase-III<br />
-                Gurgaon, India-122002
-              </p>
+          <address className="not-italic text-lg md:text-xl">
+            <p className="text-[#1f1f1f]/80 mb-5">
+              S-56/20, DLF Phase-III<br />
+              Gurgaon, India-122002
+            </p>
 
-              <div>
-                <p className="text-[#9b9b9b]">Email</p>
-                <a
-                  href="mailto:admin@zynna.in"
-                  className="hover:text-[#832a32] transition"
-                >
-                  admin@zynna.in
-                </a>
-              </div>
-            </div>
+            <p className="text-[#9b9b9b]">Email</p>
+            <a href="mailto:admin@zynna.in" className="hover:text-[#832a32] transition">
+              admin@zynna.in
+            </a>
 
             <a
               href="tel:+918800361361"
               className="flex items-center gap-3 mt-4 hover:text-[#832a32] transition"
             >
-              <FaPhoneAlt className="text-xl" />
+              <FaPhoneAlt />
               <span>8800361361</span>
             </a>
           </address>
 
         </div>
 
-        {/* BOTTOM BAR */}
+        {/* BOTTOM */}
         <div className="border-t border-[#e5e2de]">
-          <div className="max-w-7xl mx-auto px-6 py-6
-                          flex flex-col md:flex-row
-                          items-center justify-between gap-6">
-            <p className="text-base text-[#9b9b9b]">
-              Zynna.in © 2025
-            </p>
+          <div className="max-w-7xl mx-auto px-6 py-6 flex flex-col md:flex-row items-center justify-between gap-6">
 
-            <div className="flex gap-6 text-2xl text-[#1f1f1f]">
-              {[FaInstagram, FaFacebookF, FaWhatsapp, FaLinkedinIn, FaXTwitter].map(
-                (Icon, i) => (
-                  <Icon
-                    key={i}
-                    className="hover:text-[#832a32] cursor-pointer transition"
-                  />
-                )
-              )}
+            <p className="text-[#9b9b9b]">Zynna.in © 2026</p>
+
+            {/* ✅ SOCIAL ICONS (SAME TAB OPEN) */}
+            <div className="flex gap-6 text-2xl">
+              {socials.map(({ Icon, link }, i) => (
+                <a key={i} href={link}>
+                  <Icon className="hover:text-[#832a32] hover:scale-110 transition cursor-pointer" />
+                </a>
+              ))}
             </div>
+
           </div>
         </div>
 

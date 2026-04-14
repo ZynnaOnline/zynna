@@ -12,21 +12,19 @@ import LeadForm from "./component/LeadForm";
 import Banner from "./component/Banner";
 import ZynnaLoadPage from "./component/ZynnaLoadPage";
 
-import HomeBanner from "./website/HomeBanner";
+import HomeBanner from "./website/home/HomeBanner";
 import Home from "./website/Home";
-import About from "./website/About";
 import Contact from "./website/Contact";
 import Projects from "./website/Projects";
-import Studio from "./website/Studio";
-
 import Zynna from "./website/Zynna";
 import Textile from "./website/Textile";
 import ZynnaHomes from "./website/ZynnaHomes";
 import RSD from "./website/RSD";
-
 import FindUs from "./website/FindUs";
 import Foundation from "./website/Foundation";
 import ArtAndCraft from "./website/ArtAndCraft";
+import Affiliate from "./website/Affiliate";
+
 
 const AppContent = () => {
   const location = useLocation();
@@ -40,9 +38,8 @@ const AppContent = () => {
       )}
 
       <div
-        className={`font-poppins min-h-screen bg-black text-white flex flex-col ${
-          isHomeBannerPage && showLoader ? "h-screen overflow-hidden" : ""
-        }`}
+        className={`font-poppins min-h-screen bg-black text-white flex flex-col ${isHomeBannerPage && showLoader ? "h-screen overflow-hidden" : ""
+          }`}
       >
         {!isHomeBannerPage && <Header />}
         {!isHomeBannerPage && <Banner />}
@@ -55,21 +52,19 @@ const AppContent = () => {
             />
 
             <Route path="/home" element={<Home />} />
-            <Route path="/about" element={<About />} />
-            <Route path="/contact" element={<Contact />} />
-            <Route path="/projects" element={<Projects />} />
-            <Route path="/studio" element={<Studio />} />
-
+            <Route path="/foundation" element={<Foundation />} />
             <Route path="/zynna" element={<Zynna />} />
             <Route path="/textile" element={<Textile />} />
             <Route path="/homes" element={<ZynnaHomes />} />
+            <Route path="/affiliate" element={<Affiliate />} />
+            <Route path="/projects" element={<Projects />} />
             <Route path="/rsd" element={<RSD />} />
-
+            <Route path="/contact" element={<Contact />} />
             <Route path="/find-us" element={<FindUs />} />
-            <Route path="/foundation" element={<Foundation />} />
             <Route path="/art-and-craft" element={<ArtAndCraft />} />
           </Routes>
         </main>
+        
 
         {!isHomeBannerPage && <LeadForm />}
         {!isHomeBannerPage && <Footer />}

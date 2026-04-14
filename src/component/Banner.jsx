@@ -1,10 +1,8 @@
 import React, { useEffect, useRef, useState } from "react";
 
 const videos = [
-  "https://www.w3schools.com/html/mov_bbb.mp4",
-  "https://www.w3schools.com/html/movie.mp4",
-  "https://www.w3schools.com/html/mov_bbb.mp4",
-  "https://www.w3schools.com/html/movie.mp4",
+  "https://res.cloudinary.com/dbkji7rbd/video/upload/v1776164329/vecteezy_red-curtain-open-animation-black-background-theater_49296774_tfeiow.mp4",
+  
 ];
 
 const Banner = () => {

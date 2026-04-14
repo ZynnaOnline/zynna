@@ -57,6 +57,8 @@ const Header = () => {
           <li><a href="/zynna" className="hover:opacity-70">Zynna</a></li>
           <li><a href="/textile" className="hover:opacity-70">Zynna Textiles</a></li>
           <li><a href="/homes" className="hover:opacity-70">Zynna Homes</a></li>
+           <li><a href="/affiliate" className="hover:opacity-70">Zynna Affiliate</a></li>
+            <li><a href="/projects" className="hover:opacity-70">Zynna Projects </a></li>
           <li><a href="/rsd" className="hover:opacity-70">RSD</a></li>
         </ul>
       </nav>
