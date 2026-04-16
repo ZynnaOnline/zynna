@@ -2,129 +2,182 @@ import React, { useEffect, useState } from "react";
 
 const ZynnaLoadPage = ({ onFinish }) => {
   const [showLogo, setShowLogo] = useState(false);
-  const [startPop, setStartPop] = useState(false);
+  const [showImageInsideText, setShowImageInsideText] = useState(false);
+  const [startExit, setStartExit] = useState(false);
 
   const firstBannerImage =
     "https://res.cloudinary.com/dp5koojwa/image/upload/v1774349304/Classical_Ivory_Royale_ced54w.jpg";
 
   useEffect(() => {
-    const wipeTimer = setTimeout(() => {
+    const t1 = setTimeout(() => {
       setShowLogo(true);
-    }, 380);
+    }, 800); // after wipe starts, show logo
 
-    const popTimer = setTimeout(() => {
-      setStartPop(true);
-    }, 1750);
+    const t2 = setTimeout(() => {
+      setShowImageInsideText(true);
+    }, 1600); // banner visible inside zynna
+
+    const t3 = setTimeout(() => {
+      setStartExit(true);
+    }, 3600); // keep banner inside text for ~2 sec
+
+    const t4 = setTimeout(() => {
+      onFinish();
+    }, 4300); // immediately open actual banner page
 
     return () => {
-      clearTimeout(wipeTimer);
-      clearTimeout(popTimer);
+      clearTimeout(t1);
+      clearTimeout(t2);
+      clearTimeout(t3);
+      clearTimeout(t4);
     };
-  }, []);
-
-  const handleAnimationEnd = (e) => {
-    if (
-      e.animationName === "zynnaLogoPopOutDesktop" ||
-      e.animationName === "zynnaLogoPopOutMobile"
-    ) {
-      onFinish();
-    }
-  };
+  }, [onFinish]);
 
   return (
     <div className="fixed inset-0 z-[99999] overflow-hidden pointer-events-none">
-      {/* banner image behind loader */}
+      {/* white first bg */}
+      <div className="absolute inset-0 z-[0] bg-white" />
+
+      {/* actual banner already behind */}
       <div
         className="absolute inset-0 z-[1]"
         style={{
           backgroundImage: `url(${firstBannerImage})`,
           backgroundSize: "cover",
-          backgroundPosition: "center",
+          backgroundPosition: "center center",
           backgroundRepeat: "no-repeat",
         }}
       />
 
-      {/* black overlay */}
+      {/* black wipe overlay */}
       <div
-        className={`absolute inset-0 z-[2] zynna-black ${
-          startPop ? "zynna-black-fade" : ""
+        className={`absolute inset-0 z-[2] bg-black ${
+          startExit ? "zynna-black-hide" : "zynna-black-wipe"
         }`}
       />
 
-      {/* text logo */}
+      {/* logo */}
       {showLogo && (
-        <div className="absolute inset-0 z-[3] flex items-center justify-center px-3 sm:px-4 overflow-hidden">
-          <h1
-            onAnimationEnd={handleAnimationEnd}
-            className={`zynna-logo ${startPop ? "zynna-logo-pop" : ""}`}
-            style={{
-              backgroundImage: `url(${firstBannerImage})`,
-            }}
+        <div className="absolute inset-0 z-[3] flex items-center justify-center px-3 sm:px-4">
+          <div
+            className={`relative flex items-center justify-center ${
+              startExit ? "zynna-logo-exit" : "zynna-logo-enter"
+            }`}
           >
-            ZYNNA
-          </h1>
+            {/* base white text */}
+            <h1
+              className={`zynna-text-base ${
+                showImageInsideText ? "zynna-text-fade" : ""
+              }`}
+            >
+              ZYNNA
+            </h1>
+
+            {/* image inside text */}
+            <svg
+              className={`absolute inset-0 h-full w-full overflow-visible ${
+                showImageInsideText ? "zynna-text-image-show" : "zynna-text-image"
+              }`}
+              viewBox="0 0 1200 320"
+              preserveAspectRatio="xMidYMid meet"
+              aria-hidden="true"
+            >
+              <defs>
+                <mask id="zynnaTextMask">
+                  <rect width="100%" height="100%" fill="black" />
+                  <text
+                    x="50%"
+                    y="54%"
+                    textAnchor="middle"
+                    dominantBaseline="middle"
+                    fill="white"
+                    className="zynna-svg-text"
+                    style={{
+                      fontFamily: "Poppins, sans-serif",
+                      fontWeight: 600,
+                    }}
+                  >
+                    ZYNNA
+                  </text>
+                </mask>
+              </defs>
+
+              <image
+                href={firstBannerImage}
+                x="0"
+                y="0"
+                width="1200"
+                height="320"
+                preserveAspectRatio="xMidYMid slice"
+                mask="url(#zynnaTextMask)"
+              />
+            </svg>
+          </div>
         </div>
       )}
 
       <style>{`
-        .zynna-black {
-          background: #000;
+        .zynna-black-wipe {
           transform: scaleX(0);
           transform-origin: left center;
-          animation: zynnaWipe 0.38s cubic-bezier(0.77, 0, 0.175, 1) forwards;
+          animation: zynnaWipeBlack 0.9s cubic-bezier(0.77, 0, 0.175, 1) forwards;
         }
 
-        .zynna-black-fade {
-          animation: zynnaBlackFadeOut 1.05s ease forwards;
+        .zynna-black-hide {
+          animation: zynnaBlackHide 0.45s ease forwards;
         }
 
-        .zynna-logo {
+        .zynna-logo-enter {
+          opacity: 0;
+          transform: scale(1.06);
+          animation: zynnaLogoEnter 0.55s ease forwards;
+        }
+
+        .zynna-logo-exit {
+          opacity: 1;
+          transform: scale(1);
+          animation: zynnaLogoExit 0.55s ease forwards;
+        }
+
+        .zynna-text-base {
           margin: 0;
           padding: 0;
-          display: block;
           font-family: "Poppins", sans-serif;
-          font-weight: 700;
+          font-weight: 600;
           text-transform: uppercase;
           text-align: center;
-          line-height: 0.82;
-          letter-spacing: 0.05em;
-          font-size: clamp(5.8rem, 23vw, 15rem);
+          line-height: 0.86;
+          white-space: nowrap;
+          color: #ffffff;
+          font-size: clamp(6rem, 22vw, 16rem);
+          letter-spacing: 0.045em;
+          position: relative;
+          z-index: 2;
+          transition: opacity 0.45s ease;
+        }
 
-          /* fallback logo color */
-          color: #832a32;
-
-          /* image fill */
-          background-repeat: no-repeat;
-          background-position: center center;
-          background-size: cover;
-          -webkit-background-clip: text;
-          background-clip: text;
-          -webkit-text-fill-color: transparent;
-
+        .zynna-text-fade {
           opacity: 0;
-          transform: scale(2.15);
-          will-change: transform, opacity;
-
-          animation:
-            zynnaFadeIn 0.18s ease forwards,
-            zynnaSettle 1.05s cubic-bezier(0.16, 1, 0.3, 1) forwards;
-          animation-delay: 0s, 0.18s;
         }
 
-        .zynna-logo-pop {
-          animation: zynnaLogoPopOutDesktop 1.08s cubic-bezier(0.16, 1, 0.3, 1) forwards !important;
+        .zynna-text-image {
+          opacity: 0;
+          transition: opacity 0.45s ease;
+          z-index: 3;
         }
 
-        /* fallback if clip is not supported */
-        @supports not ((-webkit-background-clip: text) or (background-clip: text)) {
-          .zynna-logo {
-            background: none !important;
-            color: #832a32 !important;
-            -webkit-text-fill-color: #832a32 !important;
-          }
+        .zynna-text-image-show {
+          opacity: 1;
+          transition: opacity 0.45s ease;
+          z-index: 3;
         }
 
-        @keyframes zynnaWipe {
+        .zynna-svg-text {
+          font-size: 220px;
+          letter-spacing: 18px;
+        }
+
+        @keyframes zynnaWipeBlack {
           from {
             transform: scaleX(0);
           }
@@ -133,84 +186,81 @@ const ZynnaLoadPage = ({ onFinish }) => {
           }
         }
 
-        @keyframes zynnaFadeIn {
+        @keyframes zynnaBlackHide {
           from {
-            opacity: 0;
-            transform: scale(2.15);
+            opacity: 1;
           }
           to {
-            opacity: 1;
-            transform: scale(2.15);
+            opacity: 0;
           }
         }
 
-        @keyframes zynnaSettle {
+        @keyframes zynnaLogoEnter {
           from {
-            transform: scale(2.15);
+            opacity: 0;
+            transform: scale(1.06);
           }
           to {
+            opacity: 1;
             transform: scale(1);
           }
         }
 
-        @keyframes zynnaLogoPopOutDesktop {
+        @keyframes zynnaLogoExit {
           from {
             opacity: 1;
             transform: scale(1);
           }
           to {
             opacity: 0;
-            transform: scale(3.1);
+            transform: scale(1.45);
           }
         }
 
-        @keyframes zynnaBlackFadeOut {
-          0% {
-            opacity: 1;
+        @media (max-width: 1200px) {
+          .zynna-text-base {
+            font-size: clamp(5.2rem, 20vw, 13rem);
           }
-          100% {
-            opacity: 0;
-          }
-        }
 
-        @media (max-width: 1024px) {
-          .zynna-logo {
-            font-size: clamp(4.8rem, 22vw, 10rem);
-            letter-spacing: 0.04em;
-            line-height: 0.84;
+          .zynna-svg-text {
+            font-size: 190px;
+            letter-spacing: 14px;
           }
         }
 
         @media (max-width: 768px) {
-          .zynna-logo {
-            font-size: clamp(3.7rem, 20vw, 6.8rem);
-            letter-spacing: 0.025em;
-            line-height: 0.9;
-            background-position: center center;
-            background-size: cover;
+          .zynna-text-base {
+            font-size: clamp(3.8rem, 19vw, 7.2rem);
+            letter-spacing: 0.02em;
+            line-height: 0.92;
           }
 
-          .zynna-logo-pop {
-            animation: zynnaLogoPopOutMobile 1s cubic-bezier(0.16, 1, 0.3, 1) forwards !important;
+          .zynna-svg-text {
+            font-size: 118px;
+            letter-spacing: 8px;
+          }
+
+          @keyframes zynnaLogoExit {
+            from {
+              opacity: 1;
+              transform: scale(1);
+            }
+            to {
+              opacity: 0;
+              transform: scale(1.28);
+            }
           }
         }
 
         @media (max-width: 480px) {
-          .zynna-logo {
-            font-size: clamp(3rem, 19vw, 5.3rem);
-            letter-spacing: 0.015em;
-            line-height: 0.94;
+          .zynna-text-base {
+            font-size: clamp(3rem, 18vw, 5.5rem);
+            letter-spacing: 0.01em;
           }
-        }
 
-        @keyframes zynnaLogoPopOutMobile {
-          from {
-            opacity: 1;
-            transform: scale(1);
-          }
-          to {
-            opacity: 0;
-            transform: scale(2.45);
+          .zynna-svg-text {
+            font-size: 94px;
+            letter-spacing: 5px;
           }
         }
       `}</style>
