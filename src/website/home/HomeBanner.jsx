@@ -107,7 +107,6 @@ const HomeBanner = ({ loaderFinished }) => {
                   : "opacity-0 z-0 pointer-events-none"
               }`}
             >
-              {/* ✅ UPDATED IMAGE PART ONLY */}
               <picture>
                 <source
                   media="(max-width: 768px)"
@@ -166,6 +165,174 @@ const HomeBanner = ({ loaderFinished }) => {
                 }`}
               />
             ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="w-full bg-white text-[#1f1f1f]">
+        <div className="max-w-7xl mx-auto px-5 sm:px-6 lg:px-10 py-14 sm:py-16 lg:py-20">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-start">
+            <div className="lg:col-span-4">
+              <p className="text-[11px] tracking-[0.28em] uppercase text-[#832a32] mb-4">
+                About Zynna
+              </p>
+
+              <h2 className="font-serif text-2xl sm:text-3xl lg:text-4xl leading-tight">
+                A luxury furnishing ecosystem shaped by heritage, craft, and scale.
+              </h2>
+            </div>
+
+            <div className="lg:col-span-8">
+              <p className="text-sm sm:text-base lg:text-[17px] leading-7 sm:leading-8 text-[#1f1f1f]/80">
+                Zynna is a high-end, vertically integrated textile and home decor ecosystem that has evolved from a 1970s heritage retail business into one of India’s most comprehensive luxury furnishing platforms. Its strength lies in a closed-loop model that controls every stage of the value chain—from exclusive global sourcing and in-house manufacturing to bespoke retail, commercial projects, and a scalable affiliate network.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div className="border-t border-[#e5e2de]">
+          <div className="max-w-6xl mx-auto px-5 sm:px-6 lg:px-10 py-14 sm:py-16">
+            <div className="space-y-10">
+              {[
+                {
+                  title: "Zynna Curtains",
+                  text: "The couture face of the company, focused on bespoke luxury curtains and made-to-measure drapery solutions.",
+                },
+                {
+                  title: "Zynna Textile",
+                  text: "The B2B engine of the ecosystem, supplying materials and driving reach across the Indian furnishing market.",
+                },
+                {
+                  title: "Zynna Projects",
+                  text: "The contract and institutional division, built for large-scale hospitality, commercial, and residential execution.",
+                },
+                {
+                  title: "Zynna Homes",
+                  text: "A lifestyle-driven expansion into the broader home décor segment, bringing refinement into everyday interiors.",
+                },
+                {
+                  title: "Zynna Affiliate",
+                  text: "The growth and expansion arm, designed to scale the brand efficiently through strategic partnerships and networks.",
+                },
+                {
+                  title: "RSD",
+                  text: "A specialised division dedicated to design strategy, detailing, and execution excellence across premium spaces.",
+                },
+              ].map((item, index) => (
+                <div key={index} className="border-b border-[#e5e2de] pb-6">
+                  <h3 className="font-serif text-xl sm:text-2xl mb-2">
+                    {item.title}
+                  </h3>
+
+                  <p className="text-sm sm:text-base leading-7 text-[#1f1f1f]/75">
+                    {item.text}
+                  </p>
+                </div>
+              ))}
+            </div>
+          </div>
+        </div>
+
+        <div className="border-t border-[#e5e2de]">
+          <div className="max-w-7xl mx-auto px-5 sm:px-6 lg:px-10 py-14 sm:py-16 lg:py-20 space-y-14 sm:space-y-16 lg:space-y-20">
+            <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-14">
+              <div className="lg:col-span-4">
+                <p className="text-[11px] tracking-[0.28em] uppercase text-[#832a32] mb-4">
+                  The Foundation
+                </p>
+                <h3 className="font-serif text-2xl sm:text-3xl lg:text-4xl leading-tight">
+                  The core infrastructure behind the Zynna standard.
+                </h3>
+              </div>
+
+              <div className="lg:col-span-8 space-y-8">
+                <div>
+                  <h4 className="text-lg sm:text-xl font-medium mb-2">
+                    The Global Sourcing Hub
+                  </h4>
+                  <p className="text-sm sm:text-base leading-7 text-[#1f1f1f]/80">
+                    Zynna maintains exclusive partnerships with iconic international editors such as Thevenon and Linder Fabrics in France. Combined with sourcing from China and domestic mills, this enables access to over 30,000 unique fabrics, many of which remain unavailable elsewhere in the Indian market.
+                  </p>
+                </div>
+
+                <div>
+                  <h4 className="text-lg sm:text-xl font-medium mb-2">
+                    The Central Manufacturing Unit
+                  </h4>
+                  <p className="text-sm sm:text-base leading-7 text-[#1f1f1f]/80">
+                    At the heart of the ecosystem lies a dedicated stitching and finishing facility. Unlike luxury retailers that often outsource, Zynna ensures precision tailoring, hand-finished detailing, steam ironing, and quality consistency across every vertical.
+                  </p>
+                </div>
+
+                <div>
+                  <h4 className="text-lg sm:text-xl font-medium mb-2">
+                    The Logistics Engine
+                  </h4>
+                  <p className="text-sm sm:text-base leading-7 text-[#1f1f1f]/80">
+                    Through a hybrid supply chain, the business balances zero-stock air sourcing for ultra-exclusive order-on-cut fabrics with smart-stock sea movement for high-volume collections, supporting growth while protecting margins and timelines.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div className="border-t border-[#e5e2de] pt-14 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-14">
+              <div className="lg:col-span-4">
+                <p className="text-[11px] tracking-[0.28em] uppercase text-[#832a32] mb-4">
+                  The Studio
+                </p>
+                <h3 className="font-serif text-2xl sm:text-3xl lg:text-4xl leading-tight">
+                  A collaborative design destination where ideas take shape.
+                </h3>
+              </div>
+
+              <div className="lg:col-span-8">
+                <p className="text-sm sm:text-base leading-7 text-[#1f1f1f]/80">
+                  Located at the S-56/20, DLF Phase-III, Gurgaon, India–122002, Zynna’s 20,000 sq. ft. experience and design centre is a collaborative environment where ideas take shape. Clients can experience fabrics in motion, explore materials, and develop design concepts alongside our experts.
+                </p>
+              </div>
+            </div>
+
+            <div className="border-t border-[#e5e2de] pt-14 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-14">
+              <div className="lg:col-span-4">
+                <p className="text-[11px] tracking-[0.28em] uppercase text-[#832a32] mb-4">
+                  Art & Craft
+                </p>
+                <h3 className="font-serif text-2xl sm:text-3xl lg:text-4xl leading-tight">
+                  Curtains designed as functional works of art.
+                </h3>
+              </div>
+
+              <div className="lg:col-span-8">
+                <p className="text-sm sm:text-base leading-7 text-[#1f1f1f]/80">
+                  At Zynna, every curtain is crafted as a functional work of art, blending elegance with precision. Through thoughtful fabric selection, perfect fall, and expert craftsmanship, we create bespoke curtains that feel timeless and refined.
+                </p>
+              </div>
+            </div>
+
+            <div className="border-t border-[#e5e2de] pt-14 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-14">
+              <div className="lg:col-span-4">
+                <p className="text-[11px] tracking-[0.28em] uppercase text-[#832a32] mb-4">
+                  Find Us
+                </p>
+                <h3 className="font-serif text-2xl sm:text-3xl lg:text-4xl leading-tight">
+                  Experience the brand through our design centre and partner network.
+                </h3>
+              </div>
+
+              <div className="lg:col-span-8 space-y-5">
+                <p className="text-sm sm:text-base leading-7 text-[#1f1f1f]/80">
+                  <span className="font-medium text-[#1f1f1f]">
+                    Zynna Experience & Design Centre
+                  </span>
+                  <br />
+                  S-56/20, DLF Phase-III, Gurgaon – 122002, India
+                </p>
+
+                <p className="text-sm sm:text-base leading-7 text-[#1f1f1f]/80">
+                  Zynna’s custom curtain collections are also available through select premium drapery showrooms and trusted design partners across key markets. Our growing presence ensures that Zynna’s craftsmanship, fabrics, and bespoke expertise remain accessible to clients seeking refined, made-to-measure window solutions.
+                </p>
+              </div>
+            </div>
           </div>
         </div>
       </section>
