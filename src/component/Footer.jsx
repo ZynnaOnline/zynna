@@ -22,7 +22,7 @@ const Footer = () => {
   return (
     <>
       {/* QUERY SECTION */}
-      <section className="w-full bg-[#fafaf9] py-20 border-t border-[#e5e2de]">
+      <section className="w-full bg-white py-20 border-t border-[#e5e2de]">
         <div className="max-w-6xl mx-auto px-6 grid grid-cols-1 md:grid-cols-2 gap-14 items-center">
 
           {/* LEFT */}

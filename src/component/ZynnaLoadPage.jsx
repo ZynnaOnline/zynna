@@ -6,7 +6,7 @@ const ZynnaLoadPage = ({ onFinish }) => {
   const [startPop, setStartPop] = useState(false);
 
   const firstBannerImage =
-    "https://res.cloudinary.com/dbkji7rbd/image/upload/v1775033269/Classical_Ivory_Royale_ced54w_otnzbh.jpg";
+    "https://res.cloudinary.com/dbkji7rbd/image/upload/v1777273879/zynna_curtain_1_tbqasg.png";
 
   useEffect(() => {
     // black wipe finishes, then white logo appears
