@@ -20,8 +20,39 @@ const homegrownBrands = [
   "Print Stories",
 ];
 
+const banners = [
+ {
+    desktopImage:
+      "https://res.cloudinary.com/dbkji7rbd/image/upload/v1777526095/WhatsApp_Image_2026-04-29_at_4.08.44_PM_gt4tlh.jpg",
+    mobileImage:
+      "https://res.cloudinary.com/dbkji7rbd/image/upload/v1777273873/textile_m_size_ubonin.png",
+  
+  },
+];
+
 const Textile = () => {
   return (
+
+    <>
+
+     <section className="w-full h-[60vh] sm:h-[65vh] md:h-[70vh] lg:h-[100vh] overflow-hidden bg-black">
+        <div className="w-full h-full relative">
+          {banners.map((item, index) => (
+            <picture key={index}>
+              <source
+                media="(max-width: 768px)"
+                srcSet={item.mobileImage}
+              />
+              <img
+                src={item.desktopImage}
+                alt="Affiliate Banner"
+                className="w-full h-full object-cover"
+              />
+            </picture>
+          ))}
+        </div>
+      </section>
+      
     <section className="w-full bg-white text-black">
       <div className="max-w-7xl mx-auto px-5 sm:px-8 md:px-12 lg:px-16 xl:px-20 py-14 sm:py-16 md:py-20 lg:py-24">
         {/* Intro */}
@@ -174,6 +205,8 @@ const Textile = () => {
         </div>
       </div>
     </section>
+
+    </>
   );
 };
 

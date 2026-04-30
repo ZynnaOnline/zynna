@@ -34,8 +34,37 @@ const clientTypes = [
   },
 ];
 
-const Zynna = () => {
+const banners = [
+  {
+    desktopImage:
+      "https://res.cloudinary.com/dbkji7rbd/image/upload/v1777273879/zynna_curtain_1_tbqasg.png",
+    mobileImage:
+      "https://res.cloudinary.com/dbkji7rbd/image/upload/v1777273873/curtain_m_size_dvwv7i.png", 
+   
+  }
+];
+
+const Curtain = () => {
   return (
+    <>
+    <section className="w-full h-[60vh] sm:h-[65vh] md:h-[70vh] lg:h-[100vh] overflow-hidden bg-black">
+        <div className="w-full h-full relative">
+          {banners.map((item, index) => (
+            <picture key={index}>
+              <source
+                media="(max-width: 768px)"
+                srcSet={item.mobileImage}
+              />
+              <img
+                src={item.desktopImage}
+                alt="Affiliate Banner"
+                className="w-full h-full object-cover"
+              />
+            </picture>
+          ))}
+        </div>
+      </section>
+
     <section className="w-full bg-white text-black">
       <div className="max-w-7xl mx-auto px-5 sm:px-8 md:px-12 lg:px-16 xl:px-20 py-14 sm:py-16 md:py-20 lg:py-24">
         {/* Top Intro */}
@@ -197,7 +226,8 @@ const Zynna = () => {
         </div>
       </div>
     </section>
+    </>
   );
 };
 
-export default Zynna;
+export default Curtain;

@@ -53,12 +53,13 @@ const Header = () => {
         </button>
 
         {/* MENU LINKS */}
-        <ul className="mt-24 px-8 space-y-6 text-lg">
-          <li><a href="/zynna" className="hover:opacity-70">Zynna</a></li>
-          <li><a href="/textile" className="hover:opacity-70">Zynna Textiles</a></li>
-          <li><a href="/homes" className="hover:opacity-70">Zynna Homes</a></li>
+        <ul className="mt-20 px-8 space-y-6 text-lg">
+           <li><a href="/" className="hover:opacity-70">Zynna</a></li>
+          <li><a href="/curtain" className="hover:opacity-70">Zynna Curtain</a></li>
+          <li><a href="/textile" className="hover:opacity-70">Zynna Textile</a></li>
+          <li><a href="/home" className="hover:opacity-70">Zynna Home</a></li>
            <li><a href="/affiliate" className="hover:opacity-70">Zynna Affiliate</a></li>
-            <li><a href="/projects" className="hover:opacity-70">Zynna Projects </a></li>
+            <li><a href="/project" className="hover:opacity-70">Zynna Project</a></li>
           <li><a href="/rsd" className="hover:opacity-70">RSD</a></li>
         </ul>
       </nav>

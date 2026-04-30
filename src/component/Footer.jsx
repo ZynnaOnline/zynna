@@ -103,11 +103,13 @@ const Footer = () => {
           {/* NAV */}
           <nav className="font-serif space-y-4 text-xl md:text-2xl">
             {[
-              ["HOME", "/"],
-              ["The Foundation", "/foundation"],
-              ["The Studio", "/studio"],
-              ["Art and Craft", "/art-and-craft"],
-              ["Find Us", "/find-us"],
+               ["Zynna", "/"],
+              ["Zynna Curtain", "/curtain"],
+              ["Zynna Textile", "/textile"],
+              ["Zynna Home", "/home"],
+              ["Zynna Affiliate", "/affiliate"],
+              ["Zynna Project", "/project"],
+              ["RSD", "/rsd"],
             ].map(([label, link]) => (
               <a key={label} href={link} className="block hover:text-[#832a32] transition">
                 {label}
@@ -125,7 +127,7 @@ const Footer = () => {
             </p>
 
             <p className="text-bold">Email: <a href="mailto:admin@zynna.in" className="hover:text-[#832a32] transition">
-              admin@zynna.in
+              info@zynna.in 
             </a></p>
            
 

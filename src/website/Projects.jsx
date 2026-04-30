@@ -49,8 +49,39 @@ const whyChoose = [
   "Focus on durability, compliance, and aesthetics",
 ];
 
+const banners = [
+
+ {
+    desktopImage:
+      "https://res.cloudinary.com/dbkji7rbd/image/upload/v1777273878/zynna_project_oqhozr.png",
+    mobileImage:
+      "https://res.cloudinary.com/dbkji7rbd/image/upload/v1777273873/project_m_size_i7mkqk.png",
+
+  },
+  ];
+
 const Projects = () => {
   return (
+    <>
+
+    <section className="w-full h-[60vh] sm:h-[65vh] md:h-[70vh] lg:h-[100vh] overflow-hidden bg-black">
+        <div className="w-full h-full relative">
+          {banners.map((item, index) => (
+            <picture key={index}>
+              <source
+                media="(max-width: 768px)"
+                srcSet={item.mobileImage}
+              />
+              <img
+                src={item.desktopImage}
+                alt="Affiliate Banner"
+                className="w-full h-full object-cover"
+              />
+            </picture>
+          ))}
+        </div>
+      </section>
+
     <section className="bg-white text-[#1a1a1a] min-h-screen pt-24 md:pt-32 pb-20 md:pb-28">
       <div className="max-w-[1400px] mx-auto px-5 sm:px-6 md:px-10 lg:px-16">
         {/* HERO */}
@@ -242,6 +273,8 @@ const Projects = () => {
         </div>
       </div>
     </section>
+
+    </>
   );
 };
 

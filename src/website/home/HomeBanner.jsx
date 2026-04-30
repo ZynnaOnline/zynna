@@ -1,23 +1,24 @@
 import React, { useEffect, useState, useRef } from "react";
 import { Link } from "react-router-dom";
 
+
+
 const bannerImages = [
   {
     desktopImage:
       "https://res.cloudinary.com/dbkji7rbd/image/upload/v1777273879/zynna_curtain_1_tbqasg.png",
     mobileImage:
       "https://res.cloudinary.com/dbkji7rbd/image/upload/v1777273873/curtain_m_size_dvwv7i.png",
-    link: "/zynna",
-    title: "Zynna",
-    subtitle: "Zynna",
+    link: "/curtain",
+    subtitle: "Zynna Curtain",
+   
   },
   {
     desktopImage:
-      "https://res.cloudinary.com/dbkji7rbd/image/upload/v1777273878/zynna_project_oqhozr.png",
+      "https://res.cloudinary.com/dbkji7rbd/image/upload/v1777526095/WhatsApp_Image_2026-04-29_at_4.08.44_PM_gt4tlh.jpg",
     mobileImage:
       "https://res.cloudinary.com/dbkji7rbd/image/upload/v1777273873/textile_m_size_ubonin.png",
     link: "/textile",
-    title: "Zynna Textile",
     subtitle: "Zynna Textile",
   },
   {
@@ -25,18 +26,16 @@ const bannerImages = [
       "https://res.cloudinary.com/dbkji7rbd/image/upload/v1777273878/zynna_affililate_2_ddxe5m.png",
     mobileImage:
       "https://res.cloudinary.com/dbkji7rbd/image/upload/v1777273873/Affiliate_m_size_baentq.png",
-    link: "/homes",
-    title: "Zynna Homes",
-    subtitle: "Zynna Homes",
+    link: "/affililate",
+    subtitle: "Zynna Affililate",
   },
   {
     desktopImage:
-      "https://res.cloudinary.com/dbkji7rbd/image/upload/v1777273877/WhatsApp_Image_2026-04-27_at_12.27.12_PM_nksegy.jpg",
+      "https://res.cloudinary.com/dbkji7rbd/image/upload/v1777273878/zynna_project_oqhozr.png",
     mobileImage:
       "https://res.cloudinary.com/dbkji7rbd/image/upload/v1777273873/project_m_size_i7mkqk.png",
-    link: "/rsd",
-    title: "Zynna RSD",
-    subtitle: "Zynna RSD",
+    link: "/project",
+    subtitle: "Zynna Project",
   },
 ];
 
@@ -197,6 +196,7 @@ const HomeBanner = ({ loaderFinished }) => {
                 {
                   title: "Zynna Curtains",
                   text: "The couture face of the company, focused on bespoke luxury curtains and made-to-measure drapery solutions.",
+                  link: "/zynna",
                 },
                 {
                   title: "Zynna Textile",

@@ -9,20 +9,16 @@ import {
 import Header from "./component/Header";
 import Footer from "./component/Footer";
 import LeadForm from "./component/LeadForm";
-import Banner from "./component/Banner";
 import ZynnaLoadPage from "./component/ZynnaLoadPage";
 
 import HomeBanner from "./website/home/HomeBanner";
 import Projects from "./website/Projects";
-import Zynna from "./website/Zynna";
+import Curtain from "./website/Curtain";
 import Textile from "./website/Textile";
-import ZynnaHomes from "./website/ZynnaHomes";
+import Home from "./website/Home";
 import RSD from "./website/RSD";
-import FindUs from "./website/FindUs";
-import Foundation from "./website/Foundation";
-import ArtAndCraft from "./website/ArtAndCraft";
 import Affiliate from "./website/Affiliate";
-import Studio  from "./website/Studio"
+
 
 
 const AppContent = () => {
@@ -41,7 +37,7 @@ const AppContent = () => {
           }`}
       >
         {!isHomeBannerPage && <Header />}
-        {!isHomeBannerPage && <Banner />}
+        
 
         <main className={`flex-1 ${isHomeBannerPage ? "m-0 p-0" : ""}`}>
           <Routes>
@@ -51,16 +47,14 @@ const AppContent = () => {
             />
 
          
-            <Route path="/foundation" element={<Foundation />} />
-            <Route path="/zynna" element={<Zynna />} />
+         
+            <Route path="/curtain" element={<Curtain />} />
             <Route path="/textile" element={<Textile />} />
-            <Route path="/homes" element={<ZynnaHomes />} />
+            <Route path="/home" element={<Home />} />
             <Route path="/affiliate" element={<Affiliate />} />
-            <Route path="/projects" element={<Projects />} />
+            <Route path="/project" element={<Projects />} />
             <Route path="/rsd" element={<RSD />} />
-             <Route path="/studio" element={<Studio />} />
-            <Route path="/find-us" element={<FindUs />} />
-            <Route path="/art-and-craft" element={<ArtAndCraft />} />
+            
           </Routes>
         </main>
         
