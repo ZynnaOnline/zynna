@@ -1,11 +1,17 @@
 import React, { useEffect, useState }  from "react";
 
 
+
 const banners = [
   "https://res.cloudinary.com/dbkji7rbd/image/upload/v1777273877/WhatsApp_Image_2026-04-27_at_12.27.12_PM_nksegy.jpg",
 ];
 
 const Home = () => {
+
+    useEffect(() => {
+      window.scrollTo(0, 0);
+    }, []);
+    
   const [currentIndex, setCurrentIndex] = useState(0);
   
     useEffect(() => {

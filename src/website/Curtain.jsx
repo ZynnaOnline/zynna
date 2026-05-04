@@ -1,4 +1,5 @@
 import React from "react";
+import { useEffect } from "react";
 
 const processSteps = [
   {
@@ -45,6 +46,11 @@ const banners = [
 ];
 
 const Curtain = () => {
+
+    useEffect(() => {
+    window.scrollTo(0, 0);
+  }, []);
+  
   return (
     <>
     <section className="w-full h-[60vh] sm:h-[65vh] md:h-[70vh] lg:h-[100vh] overflow-hidden bg-black">

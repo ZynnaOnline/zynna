@@ -1,4 +1,5 @@
-import React from "react";
+import React , { useEffect } from "react";
+
 
 const affiliateTiers = [
   {
@@ -53,6 +54,10 @@ const banners = [
 ];
 
 const Affiliate = () => {
+
+  useEffect(() => {
+  window.scrollTo(0, 0);
+}, []);
     
   return (
     <>

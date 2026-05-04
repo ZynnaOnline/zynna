@@ -1,4 +1,5 @@
-import React from "react";
+import React , { useEffect } from "react";
+
 
 const journeySteps = [
   {
@@ -27,6 +28,12 @@ const journeySteps = [
 ];
 
 const RSD = () => {
+
+    useEffect(() => {
+      window.scrollTo(0, 0);
+    }, []);
+
+
   return (
     <section className="bg-white text-[#1a1a1a] min-h-screen pt-24 md:pt-28 pb-20 md:pb-24">
       <div className="max-w-[1280px] mx-auto px-5 sm:px-6 md:px-10 lg:px-16">

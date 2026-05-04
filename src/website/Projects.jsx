@@ -1,4 +1,5 @@
-import React from "react";
+import React , { useEffect } from "react";
+
 
 const projects = [
   {
@@ -61,6 +62,11 @@ const banners = [
   ];
 
 const Projects = () => {
+
+    useEffect(() => {
+    window.scrollTo(0, 0);
+  }, []);
+
   return (
     <>
 
