@@ -1,8 +1,39 @@
 import React, { useState } from "react";
+import { Link, useLocation } from "react-router-dom";
 import { FaBars, FaTimes } from "react-icons/fa";
 
 const Header = () => {
   const [open, setOpen] = useState(false);
+
+  // USELOCATION HERE
+  const location = useLocation();
+
+  // DYNAMIC LOGOS
+  const logos = {
+    "/":
+      "https://res.cloudinary.com/dbkji7rbd/image/upload/v1777882973/Zynna_Think_curtain.jpg_vgcrjk.jpg",
+
+    "/curtain":
+      "https://res.cloudinary.com/dbkji7rbd/image/upload/v1777882973/Zynna_Think_curtain.jpg_vgcrjk.jpg",
+
+    "/textile":
+      "https://res.cloudinary.com/dbkji7rbd/image/upload/v1777882973/Zynna_Textiles.jpg_cb1ycl.jpg",
+
+    "/home":
+      "https://res.cloudinary.com/dbkji7rbd/image/upload/v1777882973/Zynna_Home.jpg_kxsnlv.jpg",
+
+    "/affiliate":
+      "https://res.cloudinary.com/dbkji7rbd/image/upload/v1777882973/Zynna_Affiliate_program.jpg_zqwutt.jpg",
+
+    "/project":
+      "https://res.cloudinary.com/dbkji7rbd/image/upload/v1777882973/Zynna_Projects.jpg_enmxdn.jpg",
+
+    "/rsd":
+      "https://res.cloudinary.com/dbkji7rbd/image/upload/v1777882973/Zynna_Think_curtain.jpg_vgcrjk.jpg",
+  };
+
+  // CURRENT PAGE LOGO
+  const currentLogo = logos[location.pathname] || logos["/"];
 
   return (
     <>
@@ -14,7 +45,7 @@ const Header = () => {
           <a href="/" aria-label="Zynna Home" className="block">
             <div className="h-25 w-50">
               <img
-                src="https://res.cloudinary.com/dbkji7rbd/image/upload/v1775033275/zynna-logo-redv4_teqsfn_u7a29p.png"
+                src={currentLogo}
                 alt="Zynna"
                 className="h-full w-full object-contain"
               />
