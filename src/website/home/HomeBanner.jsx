@@ -24,7 +24,7 @@ const bannerImages = [
       "https://res.cloudinary.com/dbkji7rbd/image/upload/v1777273878/zynna_affililate_2_ddxe5m.png",
     mobileImage:
       "https://res.cloudinary.com/dbkji7rbd/image/upload/v1777273873/Affiliate_m_size_baentq.png",
-    link: "/affililate",
+    link: "/affiliate",
     logo: "https://res.cloudinary.com/dbkji7rbd/image/upload/v1777882973/Zynna_Affiliate_program.jpg_zqwutt.jpg",
   },
   {
