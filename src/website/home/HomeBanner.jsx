@@ -167,7 +167,7 @@ const HomeBanner = ({ loaderFinished }) => {
                 About Zynna
               </p>
 
-              <h2 className="font-serif text-2xl sm:text-3xl lg:text-4xl leading-tight">
+              <h2 className="text-2xl sm:text-3xl lg:text-4xl leading-tight">
                 A luxury furnishing ecosystem shaped by heritage, craft, and scale.
               </h2>
             </div>
@@ -220,7 +220,7 @@ const HomeBanner = ({ loaderFinished }) => {
                   key={index}
                   className="block border-b border-[#e5e2de] pb-6 cursor-pointer"
                 >
-                  <h3 className="font-serif text-xl sm:text-2xl mb-2">
+                  <h3 className=" text-xl sm:text-2xl mb-2">
                     {item.title}
                   </h3>
 
@@ -237,7 +237,7 @@ const HomeBanner = ({ loaderFinished }) => {
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-14">
               <div className="lg:col-span-4">
                 <p className="text-[11px] tracking-[0.28em] uppercase text-[#832a32] mb-4"> The Foundation </p>
-                <h3 className="font-serif text-2xl sm:text-3xl lg:text-4xl leading-tight"> The core infrastructure behind the Zynna standard. </h3>
+                <h3 className=" text-2xl sm:text-3xl lg:text-4xl leading-tight"> The core infrastructure behind the Zynna standard. </h3>
               </div>
               <div className="lg:col-span-8 space-y-8"> <div>
                 <h4 className="text-lg sm:text-xl font-medium mb-2"> The Global Sourcing Hub </h4>
@@ -262,7 +262,7 @@ const HomeBanner = ({ loaderFinished }) => {
             <div className="border-t border-[#e5e2de] pt-14 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-14">
               <div className="lg:col-span-4">
                 <p className="text-[11px] tracking-[0.28em] uppercase text-[#832a32] mb-4"> The Studio </p>
-                <h3 className="font-serif text-2xl sm:text-3xl lg:text-4xl leading-tight"> A collaborative design destination where ideas take shape. </h3>
+                <h3 className="text-2xl sm:text-3xl lg:text-4xl leading-tight"> A collaborative design destination where ideas take shape. </h3>
               </div>
               <div className="lg:col-span-8">
                 <p className="text-sm sm:text-base leading-7 text-[#1f1f1f]/80"> Located at the S-56/20, DLF Phase-III, Gurgaon, India–122002,
@@ -274,7 +274,7 @@ const HomeBanner = ({ loaderFinished }) => {
             <div className="border-t border-[#e5e2de] pt-14 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-14">
               <div className="lg:col-span-4">
                 <p className="text-[11px] tracking-[0.28em] uppercase text-[#832a32] mb-4"> Art & Craft </p>
-                <h3 className="font-serif text-2xl sm:text-3xl lg:text-4xl leading-tight"> Curtains designed as functional works of art. </h3>
+                <h3 className="text-2xl sm:text-3xl lg:text-4xl leading-tight"> Curtains designed as functional works of art. </h3>
               </div>
               <div className="lg:col-span-8">
                 <p className="text-sm sm:text-base leading-7 text-[#1f1f1f]/80"> At Zynna, every curtain is crafted as a functional work of art, blending elegance with precision.
@@ -284,7 +284,7 @@ const HomeBanner = ({ loaderFinished }) => {
             <div className="border-t border-[#e5e2de] pt-14 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-14">
               <div className="lg:col-span-4">
                 <p className="text-[11px] tracking-[0.28em] uppercase text-[#832a32] mb-4"> Find Us </p>
-                <h3 className="font-serif text-2xl sm:text-3xl lg:text-4xl leading-tight"> Experience the brand through our design centre and partner network.
+                <h3 className="text-2xl sm:text-3xl lg:text-4xl leading-tight"> Experience the brand through our design centre and partner network.
                 </h3>
               </div>
               <div className="lg:col-span-8 space-y-5">

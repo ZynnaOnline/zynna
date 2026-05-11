@@ -1,128 +1,14 @@
-/* ======================
-   TAILWIND v4
-====================== */
+
 @import "tailwindcss";
 
-/* ======================
-   GOOGLE FONT
-====================== */
-@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap");
 
-/* ======================
-   BASE FONT
-====================== */
-body {
-  font-family: "Poppins", sans-serif;
-}
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800&display=swap");
 
-/* ======================
-   TRANSFORM COMPOSITION
-====================== */
-:root {
-  --tx: 0px;
-  --ty: 0px;
-  --scale: 1;
-}
-
-.motion {
-  transform: translate(var(--tx), var(--ty)) scale(var(--scale));
-}
-
-/* ======================
-   ENTRANCE ANIMATIONS
-====================== */
-
-@keyframes fadeUp {
-  from {
-    opacity: 0;
-    --ty: 24px;
-  }
-  to {
-    opacity: 1;
-    --ty: 0px;
-  }
-}
-
-@keyframes fadeIn {
-  from { opacity: 0; }
-  to { opacity: 1; }
-}
-
-@keyframes textReveal {
-  from {
-    opacity: 0;
-    --ty: 12px;
-  }
-  to {
-    opacity: 1;
-    --ty: 0px;
-  }
-}
-
-@keyframes scaleIn {
-  from {
-    opacity: 0;
-    --scale: 0.96;
-  }
-  to {
-    opacity: 1;
-    --scale: 1;
-  }
-}
-
-@keyframes softRise {
-  from {
-    opacity: 0;
-    --ty: 16px;
-  }
-  to {
-    opacity: 1;
-    --ty: 0px;
-  }
-}
-
-/* ======================
-   CONTINUOUS MOTION
-====================== */
-
-@keyframes floatSlow {
-  0%   { --ty: 0px; }
-  50%  { --ty: -10px; }
-  100% { --ty: 0px; }
-}
-
-/* ======================
-   UTILITY CLASSES
-====================== */
-
-/* Entrance (run once) */
-.animate-fadeUp {
-  animation: fadeUp 0.7s ease-out forwards;
-}
-
-.animate-fadeIn {
-  animation: fadeIn 0.5s ease-out forwards;
-}
-
-.animate-textReveal {
-  animation: textReveal 0.6s ease-out forwards;
-}
-
-.animate-scaleIn {
-  animation: scaleIn 0.6s ease-out forwards;
-}
-
-.animate-softRise {
-  animation: softRise 0.5s ease-out forwards;
-}
-
-/* Continuous (never stops) */
-.animate-floatSlow {
-  animation: floatSlow 6s ease-in-out infinite;
-}
-@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap");
-@import "tailwindcss";
 
 body {
-  font-family: "Poppins", sans-serif;
+  font-family: "Playfair Display", serif;
+}
+
+.playfair {
+  font-family: "Playfair Display", serif;
 }

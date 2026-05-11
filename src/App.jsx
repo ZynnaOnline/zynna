@@ -31,6 +31,7 @@ const ScrollToTop = () => {
 
 const AppContent = () => {
   const location = useLocation();
+
   const isHomeBannerPage = location.pathname === "/";
   const [showLoader, setShowLoader] = useState(isHomeBannerPage);
 
@@ -38,24 +39,32 @@ const AppContent = () => {
     <>
       <ScrollToTop />
 
+      {/* Loader */}
       {isHomeBannerPage && showLoader && (
         <ZynnaLoadPage onFinish={() => setShowLoader(false)} />
       )}
 
+      {/* Main Layout */}
       <div
-        className={`font-poppins min-h-screen bg-black text-white flex flex-col ${
-          isHomeBannerPage && showLoader ? "h-screen overflow-hidden" : ""
+        className={`min-h-screen bg-black text-white flex flex-col ${
+          isHomeBannerPage && showLoader
+            ? "h-screen overflow-hidden"
+            : ""
         }`}
       >
+        {/* Header */}
         {!isHomeBannerPage && <Header />}
 
+        {/* Main Content */}
         <main className={`flex-1 ${isHomeBannerPage ? "m-0 p-0" : ""}`}>
           <Routes>
+            {/* Home Banner */}
             <Route
               path="/"
               element={<HomeBanner loaderFinished={!showLoader} />}
             />
 
+            {/* Other Pages */}
             <Route path="/curtain" element={<Curtain />} />
             <Route path="/textile" element={<Textile />} />
             <Route path="/home" element={<Home />} />
@@ -65,6 +74,7 @@ const AppContent = () => {
           </Routes>
         </main>
 
+        {/* Footer + Lead Form */}
         {!isHomeBannerPage && <LeadForm />}
         {!isHomeBannerPage && <Footer />}
       </div>

@@ -98,7 +98,7 @@ const ZynnaLoadPage = ({ onFinish }) => {
         .zynna-logo {
           margin: 0;
           padding: 0;
-          font-family: "Poppins", sans-serif;
+          font-family: "Playfair Display", serif;
           font-weight: 700;
           text-transform: uppercase;
           text-align: center;
