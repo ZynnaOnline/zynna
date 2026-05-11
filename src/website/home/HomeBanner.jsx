@@ -21,6 +21,15 @@ const bannerImages = [
   },
   {
     desktopImage:
+    " https://res.cloudinary.com/dbkji7rbd/image/upload/v1778502579/zynna_home.._kvwaka.png",
+        mobileImage:
+        "https://res.cloudinary.com/dbkji7rbd/image/upload/v1778502578/zynna_home_mobile_formate_vth8id.jpg",
+         link: "/home",
+    logo: "https://res.cloudinary.com/dbkji7rbd/image/upload/v1777882973/Zynna_Home.jpg_kxsnlv.jpg",
+
+  },
+  {
+    desktopImage:
       "https://res.cloudinary.com/dbkji7rbd/image/upload/v1777273878/zynna_affililate_2_ddxe5m.png",
     mobileImage:
       "https://res.cloudinary.com/dbkji7rbd/image/upload/v1777273873/Affiliate_m_size_baentq.png",
@@ -35,6 +44,7 @@ const bannerImages = [
     link: "/project",
     logo: "https://res.cloudinary.com/dbkji7rbd/image/upload/v1777882973/Zynna_Projects.jpg_enmxdn.jpg",
   },
+  
 ];
 
 const HomeBanner = ({ loaderFinished }) => {
@@ -50,7 +60,7 @@ const HomeBanner = ({ loaderFinished }) => {
 
     const interval = setInterval(() => {
       setCurrentSlide((prev) => (prev + 1) % bannerImages.length);
-    }, 4000);
+    }, 5000);
 
     return () => clearInterval(interval);
   }, [loaderFinished]);
