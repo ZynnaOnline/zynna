@@ -93,7 +93,7 @@ const Footer = () => {
       </section>
 
       {/* FOOTER */}
-      <footer className="w-full bg-[#fafaf9] text-[#1f1f1f] border-t border-[#e5e2de]">
+      <footer className="w-full bg-[#e8dfd2]/90 text-[#1f1f1f] border-t border-[#e5e2de]">
 
         <div className="max-w-7xl mx-auto px-6 py-20 grid grid-cols-1 md:grid-cols-3 gap-12">
 
