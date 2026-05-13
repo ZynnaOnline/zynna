@@ -139,10 +139,10 @@ const Footer = () => {
         </div>
 
         {/* BOTTOM */}
-        <div className="border-t border-[#e5e2de]">
+        <div className="border-t border-black">
           <div className="max-w-7xl mx-auto px-6 py-6 flex flex-col md:flex-row items-center justify-between gap-6">
 
-            <p className="text-[#9b9b9b]">Zynna.in © 2026</p>
+            <p className="text-black">Zynna.in © 2026</p>
 
             {/* ✅ UPDATED SOCIAL ICONS */}
             <div className="flex gap-6 text-2xl">
