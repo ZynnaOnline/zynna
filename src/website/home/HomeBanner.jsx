@@ -8,24 +8,24 @@ const bannerImages = [
       "https://res.cloudinary.com/dbkji7rbd/image/upload/v1777273879/zynna_curtain_1_tbqasg.png",
     mobileImage:
       "https://res.cloudinary.com/dbkji7rbd/image/upload/v1777273873/curtain_m_size_dvwv7i.png",
-    link: "/curtain",
-    logo: "https://res.cloudinary.com/dbkji7rbd/image/upload/v1777882973/Zynna_Think_curtain.jpg_vgcrjk.jpg",
+    link: "/curtains",
+    logo: "https://res.cloudinary.com/dbkji7rbd/image/upload/v1778668792/Curtains-removebg-preview_i2hol5.png",
   },
   {
     desktopImage:
       "https://res.cloudinary.com/dbkji7rbd/image/upload/v1777526095/WhatsApp_Image_2026-04-29_at_4.08.44_PM_gt4tlh.jpg",
     mobileImage:
       "https://res.cloudinary.com/dbkji7rbd/image/upload/v1777273873/textile_m_size_ubonin.png",
-    link: "/textile",
-    logo: "https://res.cloudinary.com/dbkji7rbd/image/upload/v1777882973/Zynna_Textiles.jpg_cb1ycl.jpg",
+    link: "/textiles",
+    logo: "https://res.cloudinary.com/dbkji7rbd/image/upload/v1778668804/Textiles-removebg-preview_bluxsj.png",
   },
   {
     desktopImage:
-    " https://res.cloudinary.com/dbkji7rbd/image/upload/v1778502579/zynna_home.._kvwaka.png",
-        mobileImage:
-        "https://res.cloudinary.com/dbkji7rbd/image/upload/v1778502578/zynna_home_mobile_formate_vth8id.jpg",
-         link: "/home",
-    logo: "https://res.cloudinary.com/dbkji7rbd/image/upload/v1777882973/Zynna_Home.jpg_kxsnlv.jpg",
+      " https://res.cloudinary.com/dbkji7rbd/image/upload/v1778502579/zynna_home.._kvwaka.png",
+    mobileImage:
+      "https://res.cloudinary.com/dbkji7rbd/image/upload/v1778502578/zynna_home_mobile_formate_vth8id.jpg",
+    link: "/home",
+    logo: "https://res.cloudinary.com/dbkji7rbd/image/upload/v1778668792/Home-removebg-preview_kg19tu.png",
 
   },
   {
@@ -34,7 +34,7 @@ const bannerImages = [
     mobileImage:
       "https://res.cloudinary.com/dbkji7rbd/image/upload/v1777273873/Affiliate_m_size_baentq.png",
     link: "/affiliate",
-    logo: "https://res.cloudinary.com/dbkji7rbd/image/upload/v1777882973/Zynna_Affiliate_program.jpg_zqwutt.jpg",
+    logo: "https://res.cloudinary.com/dbkji7rbd/image/upload/v1778668792/Affiliate-removebg-preview_eeldia.png",
   },
   {
     desktopImage:
@@ -42,9 +42,9 @@ const bannerImages = [
     mobileImage:
       "https://res.cloudinary.com/dbkji7rbd/image/upload/v1777273873/project_m_size_i7mkqk.png",
     link: "/project",
-    logo: "https://res.cloudinary.com/dbkji7rbd/image/upload/v1777882973/Zynna_Projects.jpg_enmxdn.jpg",
+    logo: "https://res.cloudinary.com/dbkji7rbd/image/upload/v1778668799/Projects-removebg-preview_wvgy9l.png",
   },
-  
+
 ];
 
 const HomeBanner = ({ loaderFinished }) => {
@@ -127,17 +127,23 @@ const HomeBanner = ({ loaderFinished }) => {
 
               <div className="absolute inset-0 bg-black/20" />
 
-              <div className="absolute inset-0 flex items-end justify-center pb-16 sm:pb-20 md:pb-24">
+              <div className="absolute inset-0 flex items-end justify-center pb-20 sm:pb-24 md:pb-28">
                 <div className="flex justify-center items-center w-full">
-                  <div className="h-[60px] sm:h-[120px] md:h-[100px] lg:h-[120px] w-[100px] sm:w-[200px] md:w-[250px] lg:w-[300px] object-contain opacity-50">
-                    <img
-                      src={item.logo}
-                      alt="Zynna Logo"
-                      className="w-full h-full " />
+
+                  <div className="bg-white/30 backdrop-blur-sm px-4 py-3 sm:px-4 sm:py-3 rounded-md shadow-lg">
+
+                    <div className="w-[140px] sm:w-[220px] md:w-[280px] lg:w-[340px] flex items-center justify-center">
+                      <img
+                        src={item.logo}
+                        alt="Zynna Logo"
+                        className="w-full h-auto object-contain opacity-100"
+                      />
+                    </div>
+
                   </div>
+
                 </div>
               </div>
-
 
             </Link>
           ))}
@@ -197,20 +203,20 @@ const HomeBanner = ({ loaderFinished }) => {
                 {
                   title: "Zynna Curtains",
                   text: "The couture face of the company, focused on bespoke luxury curtains and made-to-measure drapery solutions.",
-                  link: "/curtain",
+                  link: "/curtains",
                 },
                 {
-                  title: "Zynna Textile",
+                  title: "Zynna Textiles",
                   text: "The B2B engine of the ecosystem, supplying materials and driving reach across the Indian furnishing market.",
-                  link: "/textile",
+                  link: "/textiles",
                 },
                 {
                   title: "Zynna Projects",
                   text: "The contract and institutional division, built for large-scale hospitality, commercial, and residential execution.",
-                  link: "/project",
+                  link: "/projects",
                 },
                 {
-                  title: "Zynna Homes",
+                  title: "Zynna Home",
                   text: "A lifestyle-driven expansion into the broader home décor segment, bringing refinement into everyday interiors.",
                   link: "/home",
                 },

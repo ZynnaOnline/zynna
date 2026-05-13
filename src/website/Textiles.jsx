@@ -32,7 +32,7 @@ const banners = [
   },
 ];
 
-const Textile = () => {
+const Textiles = () => {
 
     useEffect(() => {
       window.scrollTo(0, 0);
@@ -43,7 +43,7 @@ const Textile = () => {
 
     <>
 
-     <section className="w-full h-[60vh] sm:h-[65vh] md:h-[70vh] lg:h-[100vh] overflow-hidden bg-black">
+     <section className="w-full h-[80vh] sm:h-[65vh] md:h-[70vh] lg:h-[100vh] overflow-hidden bg-black">
         <div className="w-full h-full relative">
           {banners.map((item, index) => (
             <picture key={index}>
@@ -218,4 +218,4 @@ const Textile = () => {
   );
 };
 
-export default Textile;
+export default Textiles;

@@ -32,7 +32,7 @@ const Home = () => {
 
   return (
     <>
-    <section className="w-full h-[60vh] sm:h-[65vh] md:h-[70vh] lg:h-[100vh] overflow-hidden bg-black">
+    <section className="w-full h-[80vh] sm:h-[65vh] md:h-[70vh] lg:h-[100vh] overflow-hidden bg-black">
         <div className="w-full h-full relative">
           {banners.map((item, index) => (
             <picture key={index}>
@@ -56,17 +56,17 @@ const Home = () => {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 border-b border-neutral-200 pb-14 md:pb-20">
           <div className="lg:col-span-4">
             <p className="text-[11px] sm:text-xs uppercase tracking-[0.28em] text-neutral-500 mb-4">
-              Zynna Homes
+              Zynna Home
             </p>
 
             <h1 className="font-serif text-[2rem] sm:text-[2.5rem] md:text-[3rem] lg:text-[3.7rem] leading-[1.02] tracking-tight">
-              Zynna Homes
+              Zynna Home
             </h1>
           </div>
 
           <div className="lg:col-span-8">
             <p className="text-[15px] sm:text-base md:text-[17px] leading-8 text-neutral-700">
-              Zynna Homes represents Zynna’s expansion into the broader home
+              Zynna Home represents Zynna’s expansion into the broader home
               lifestyle segment, offering a curated range of bed and bath
               linens, décor pieces, and refined home accessories.
             </p>

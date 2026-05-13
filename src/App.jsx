@@ -13,8 +13,8 @@ import ZynnaLoadPage from "./component/ZynnaLoadPage";
 
 import HomeBanner from "./website/home/HomeBanner";
 import Projects from "./website/Projects";
-import Curtain from "./website/Curtain";
-import Textile from "./website/Textile";
+import Curtains from "./website/Curtains";
+import Textiles from "./website/Textiles";
 import Home from "./website/Home";
 import RSD from "./website/RSD";
 import Affiliate from "./website/Affiliate";
@@ -65,11 +65,11 @@ const AppContent = () => {
             />
 
             {/* Other Pages */}
-            <Route path="/curtain" element={<Curtain />} />
-            <Route path="/textile" element={<Textile />} />
+            <Route path="/curtains" element={<Curtains />} />
+            <Route path="/textiles" element={<Textiles />} />
             <Route path="/home" element={<Home />} />
             <Route path="/affiliate" element={<Affiliate />} />
-            <Route path="/project" element={<Projects />} />
+            <Route path="/projects" element={<Projects />} />
             <Route path="/rsd" element={<RSD />} />
           </Routes>
         </main>

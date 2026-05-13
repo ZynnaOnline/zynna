@@ -12,11 +12,11 @@ import { FaXTwitter } from "react-icons/fa6";
 const Footer = () => {
 
   const socials = [
-    { Icon: FaInstagram, link: "https://www.instagram.com/zynnashowroom/" },
+    { Icon: FaInstagram, link: "https://www.instagram.com/zynnashowroom" },
     { Icon: FaFacebookF, link: "https://www.facebook.com/zynnashowroom" },
     { Icon: FaWhatsapp, link: "https://wa.me/918800361361" },
     { Icon: FaXTwitter, link: "https://x.com/zynnashowroom" },
-    { Icon: FaPinterest, link: "https://in.pinterest.com/zynnashowroom/" },
+    { Icon: FaPinterest, link: "https://in.pinterest.com/zynnashowroom" },
     { Icon: FaLinkedinIn, link: "https://www.linkedin.com/company/zynna" }
   ];
 
@@ -100,11 +100,11 @@ const Footer = () => {
           <nav className=" space-y-4 text-xl md:text-2xl">
             {[
               ["Zynna", "/"],
-              ["Zynna Curtain", "/curtain"],
-              ["Zynna Textile", "/textile"],
+              ["Zynna Curtains", "/curtains"],
+              ["Zynna Textiles", "/textiles"],
               ["Zynna Home", "/home"],
               ["Zynna Affiliate", "/affiliate"],
-              ["Zynna Project", "/project"],
+              ["Zynna Projects", "/projects"],
               ["RSD", "/rsd"],
             ].map(([label, link]) => (
               <a key={label} href={link} className="block hover:text-[#832a32] transition">

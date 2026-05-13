@@ -13,10 +13,10 @@ const Header = () => {
     "/":
       "https://res.cloudinary.com/dbkji7rbd/image/upload/v1777882973/Zynna_Think_curtain.jpg_vgcrjk.jpg",
 
-    "/curtain":
+    "/curtains":
       "https://res.cloudinary.com/dbkji7rbd/image/upload/v1777882973/Zynna_Think_curtain.jpg_vgcrjk.jpg",
 
-    "/textile":
+    "/textiles":
       "https://res.cloudinary.com/dbkji7rbd/image/upload/v1777882973/Zynna_Textiles.jpg_cb1ycl.jpg",
 
     "/home":
@@ -25,7 +25,7 @@ const Header = () => {
     "/affiliate":
       "https://res.cloudinary.com/dbkji7rbd/image/upload/v1777882973/Zynna_Affiliate_program.jpg_zqwutt.jpg",
 
-    "/project":
+    "/projects":
       "https://res.cloudinary.com/dbkji7rbd/image/upload/v1777882973/Zynna_Projects.jpg_enmxdn.jpg",
 
     "/rsd":
@@ -86,11 +86,11 @@ const Header = () => {
         {/* MENU LINKS */}
         <ul className="mt-20 px-8 space-y-6 text-lg">
            <li><a href="/" className="hover:opacity-70">Zynna</a></li>
-          <li><a href="/curtain" className="hover:opacity-70">Zynna Curtain</a></li>
-          <li><a href="/textile" className="hover:opacity-70">Zynna Textile</a></li>
+          <li><a href="/curtains" className="hover:opacity-70">Zynna Curtains</a></li>
+          <li><a href="/textiles" className="hover:opacity-70">Zynna Textiles</a></li>
           <li><a href="/home" className="hover:opacity-70">Zynna Home</a></li>
            <li><a href="/affiliate" className="hover:opacity-70">Zynna Affiliate</a></li>
-            <li><a href="/project" className="hover:opacity-70">Zynna Project</a></li>
+            <li><a href="/projects" className="hover:opacity-70">Zynna Projects</a></li>
           <li><a href="/rsd" className="hover:opacity-70">RSD</a></li>
         </ul>
       </nav>
