@@ -207,12 +207,12 @@ const HomeBanner = ({ loaderFinished }) => {
                 },
                 {
                   title: "Zynna Textiles",
-                  text: "The B2B engine of the ecosystem, supplying materials and driving reach across the Indian furnishing market.",
+                  text: "The B2B engine of the ecosystem, supplying materials and driving reach across the Indian furnishing market. Supply fabric and trims and more....",
                   link: "/textiles",
                 },
                 {
                   title: "Zynna Projects",
-                  text: "The contract and institutional division, built for large-scale hospitality, commercial, and residential execution.",
+                  text: "The contract and institutional division, built for large-scale hospitality and commercial.",
                   link: "/projects",
                 },
                 {
@@ -258,7 +258,7 @@ const HomeBanner = ({ loaderFinished }) => {
               <div className="lg:col-span-8 space-y-8"> <div>
                 <h4 className="text-lg sm:text-xl font-medium mb-2"> The Global Sourcing Hub </h4>
                 <p className="text-sm sm:text-base leading-7 text-[#1f1f1f]/80"> Zynna maintains exclusive partnerships
-                  with iconic international editors such as Thevenon and Linder Fabrics in France. Combined with sourcing from
+                  with iconic international editors such as Thevenon and Linder. Combined with sourcing from
                   China and domestic mills, this enables access to over 30,000 unique fabrics, many of which remain unavailable elsewhere
                   in the Indian market. </p> </div>
                 <div>

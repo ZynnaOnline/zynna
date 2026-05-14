@@ -201,23 +201,6 @@ const Affiliate = () => {
           </div>
         </div>
 
-        {/* Let’s Build Together */}
-        <div className="pt-14 md:pt-20">
-          <div className="max-w-4xl mb-8">
-            <p className="text-[11px] sm:text-xs uppercase tracking-[0.28em] text-neutral-500 mb-4">
-              Let’s Build Together
-            </p>
-
-            <h2 className="font-serif text-[1.8rem] sm:text-[2.2rem] md:text-[2.8rem] leading-tight">
-              Let’s Build Together
-            </h2>
-          </div>
-
-          <p className="max-w-4xl text-[15px] sm:text-base md:text-[17px] leading-8 text-neutral-700">
-            Join Zynna Affiliate and become part of a growing luxury ecosystem
-            built on Art & Craft, design excellence, and innovation.
-          </p>
-        </div>
       </div>
     </section>
     </>
