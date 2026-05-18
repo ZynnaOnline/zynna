@@ -12,7 +12,7 @@ import { FaXTwitter } from "react-icons/fa6";
 const Footer = () => {
 
   const socials = [
-    { Icon: FaInstagram, link: "https://www.instagram.com/zynnashowroom" },
+    { Icon: FaInstagram, link: "https://www.instagram.com/zynnaofficial" },
     { Icon: FaFacebookF, link: "https://www.facebook.com/zynnashowroom" },
     { Icon: FaWhatsapp, link: "https://wa.me/918800361361" },
     { Icon: FaXTwitter, link: "https://x.com/zynnashowroom" },
@@ -93,11 +93,15 @@ const Footer = () => {
       </section>
 
       {/* FOOTER */}
+
       <footer className="w-full bg-[#e8dfd2]/90 text-[#1f1f1f] border-t border-[#e5e2de]">
+
+   
+
 
         <div className="max-w-7xl mx-auto px-6 py-20 grid grid-cols-1 md:grid-cols-3 gap-12">
 
-          <nav className=" space-y-4 text-xl md:text-2xl">
+        <nav className="space-y-4 text-xl md:text-2xl font-['Playfair_Display']">
             {[
               ["Zynna", "/"],
               ["Zynna Curtains", "/curtains"],
