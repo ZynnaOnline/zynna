@@ -202,6 +202,33 @@ const Affiliate = () => {
         </div>
 
       </div>
+
+        <div className="w-full flex justify-center mt-5">
+          <a
+            href="/pdf/New Zynna Brochure 2.pdf"
+            download
+            className="inline-flex items-center gap-3 bg-[#832a32] hover:bg-[#6f2229] text-white px-7 py-3 rounded-full text-sm tracking-wide transition duration-300 shadow-lg mb-10"
+          >
+            <span>Download Brochure</span>
+
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              fill="none"
+              viewBox="0 0 24 24"
+              strokeWidth={1.8}
+              stroke="currentColor"
+              className="w-5 h-5"
+            >
+              <path
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                d="M12 3v12m0 0 4-4m-4 4-4-4m9 8H7"
+              />
+            </svg>
+          </a>
+        </div>
+        
+        
     </section>
     </>
   );

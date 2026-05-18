@@ -1,6 +1,7 @@
 import React, { useEffect, useState, useRef } from "react";
 import { Link } from "react-router-dom";
 import Footer from "../../component/Footer";
+import { FaWhatsapp } from "react-icons/fa";
 
 const bannerImages = [
   {
@@ -41,7 +42,7 @@ const bannerImages = [
       "https://res.cloudinary.com/dbkji7rbd/image/upload/v1777273878/zynna_project_oqhozr.png",
     mobileImage:
       "https://res.cloudinary.com/dbkji7rbd/image/upload/v1777273873/project_m_size_i7mkqk.png",
-    link: "/project",
+    link: "/projects",
     logo: "https://res.cloudinary.com/dbkji7rbd/image/upload/v1778668799/Projects-removebg-preview_wvgy9l.png",
   },
 
@@ -127,8 +128,8 @@ const HomeBanner = ({ loaderFinished }) => {
 
               <div className="absolute inset-0 bg-black/20" />
 
-              <div className="absolute inset-0 flex items-end justify-center pb-20 sm:pb-24 md:pb-28">
-                <div className="flex justify-center items-center w-full">
+              <div className="absolute inset-0 flex items-end justify-start pb-20 sm:pb-24 md:pb-28 px-6 sm:px-10 md:px-14 lg:px-20">
+                <div className="flex justify-start items-center w-full">
 
                   <div className="bg-white/30 backdrop-blur-sm px-4 py-3 sm:px-4 sm:py-3 rounded-md shadow-lg">
 
@@ -212,7 +213,7 @@ const HomeBanner = ({ loaderFinished }) => {
                 },
                 {
                   title: "Zynna Projects",
-                  text: "The contract and institutional division, built for large-scale hospitality and commercial.",
+                  text: "The contract and institutional division, built for large-scale hospitality andcommercial.",
                   link: "/projects",
                 },
                 {
@@ -258,7 +259,7 @@ const HomeBanner = ({ loaderFinished }) => {
               <div className="lg:col-span-8 space-y-8"> <div>
                 <h4 className="text-lg sm:text-xl font-medium mb-2"> The Global Sourcing Hub </h4>
                 <p className="text-sm sm:text-base leading-7 text-[#1f1f1f]/80"> Zynna maintains exclusive partnerships
-                  with iconic international editors such as Thevenon and Linder. Combined with sourcing from
+                  with iconic international editors such as Thevenon and Linder Fabrics in France. Combined with sourcing from
                   China and domestic mills, this enables access to over 30,000 unique fabrics, many of which remain unavailable elsewhere
                   in the Indian market. </p> </div>
                 <div>
@@ -283,7 +284,7 @@ const HomeBanner = ({ loaderFinished }) => {
               <div className="lg:col-span-8">
                 <p className="text-sm sm:text-base leading-7 text-[#1f1f1f]/80"> Located at the S-56/20, DLF Phase-III, Gurgaon, India–122002,
                   Zynna’s 20,000 sq. ft. experience and design centre is a collaborative environment where ideas take shape. Clients can experience
-                  fabrics in motion, explore materials, and develop design concepts alongside our experts.
+                  fabrics in motion, explore materials, and develop design concepts alongside our experts. Alongside the experts and showcase the waste display sections.
                 </p>
               </div>
             </div>
@@ -315,6 +316,14 @@ const HomeBanner = ({ loaderFinished }) => {
             </div>
           </div>
         </div>
+        <a
+          href="https://wa.me/918800361361"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="fixed bottom-5 right-5 z-50 bg-[#25D366] text-white p-4 rounded-full shadow-lg hover:scale-110 transition duration-300"
+        >
+          <FaWhatsapp className="text-3xl" />
+        </a>
 
 
       </section>
