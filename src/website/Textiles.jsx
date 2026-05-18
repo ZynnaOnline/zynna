@@ -213,6 +213,8 @@ const Textiles = () => {
         </div>
       </div>
     </section>
+
+    <section className="w-full bg-white py-10">
        <div className="w-full flex bg-white justify-center mt-5">
           <a
             href="/pdf/New Zynna Brochure 2.pdf"
@@ -237,7 +239,7 @@ const Textiles = () => {
             </svg>
           </a>
         </div>
-        
+        </section>
 
     </>
   );
