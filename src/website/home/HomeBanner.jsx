@@ -100,7 +100,7 @@ const HomeBanner = ({ loaderFinished }) => {
   return (
     <>
       <section
-        className="w-full h-[100svh] md:h-[500px] lg:h-screen overflow-hidden bg-white"
+        className="w-full h-[65vh] md:h-[75vh] lg:h-[85vh] overflow-hidden bg-white"
         onTouchStart={handleTouchStart}
         onTouchEnd={handleTouchEnd}
       >
@@ -127,25 +127,23 @@ const HomeBanner = ({ loaderFinished }) => {
               </picture>
 
               <div className="absolute inset-0 bg-black/20" />
+          
 
-              <div className="absolute inset-0 flex items-end justify-start pb-20 sm:pb-24 md:pb-28 px-6 sm:px-10 md:px-14 lg:px-20">
-                <div className="flex justify-start items-center w-full">
+             <div className="absolute top-6 left-6 sm:top-8 sm:left-10 md:top-10 md:left-14 lg:top-12 lg:left-20 z-20">
+  
+  <div className="bg-white/2 backdrop-blur-sm px-4 py-3 rounded-md ">
+    
+    <div className="w-[120px] sm:w-[180px] md:w-[240px] lg:w-[300px] flex items-center justify-center">
+      <img
+        src={item.logo}
+        alt="Zynna Logo"
+        className="w-full h-auto object-contain"
+      />
+    </div>
 
-                  <div className="bg-white/30 backdrop-blur-sm px-4 py-3 sm:px-4 sm:py-3 rounded-md shadow-lg">
+  </div>
 
-                    <div className="w-[140px] sm:w-[220px] md:w-[280px] lg:w-[340px] flex items-center justify-center">
-                      <img
-                        src={item.logo}
-                        alt="Zynna Logo"
-                        className="w-full h-auto object-contain opacity-100"
-                      />
-                    </div>
-
-                  </div>
-
-                </div>
-              </div>
-
+</div>
             </Link>
           ))}
 
@@ -180,7 +178,7 @@ const HomeBanner = ({ loaderFinished }) => {
         <div className="max-w-7xl mx-auto px-5 sm:px-6 lg:px-10 py-14 sm:py-16 lg:py-20">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-start">
             <div className="lg:col-span-4">
-              <p className="text-[11px] tracking-[0.28em] uppercase text-[#832a32] mb-4">
+              <p className="text-[20px] tracking-[0.28em] uppercase text-[#832a32] mb-4">
                 About Zynna
               </p>
 
@@ -213,7 +211,7 @@ const HomeBanner = ({ loaderFinished }) => {
                 },
                 {
                   title: "Zynna Projects",
-                  text: "The contract and institutional division, built for large-scale hospitality andcommercial.",
+                  text: "The contract and institutional division, built for large-scale hospitality and commercial.",
                   link: "/projects",
                 },
                 {
@@ -253,13 +251,13 @@ const HomeBanner = ({ loaderFinished }) => {
           <div className="max-w-7xl mx-auto px-5 sm:px-6 lg:px-10 py-14 sm:py-16 lg:py-20 space-y-14 sm:space-y-16 lg:space-y-20">
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-14">
               <div className="lg:col-span-4">
-                <p className="text-[11px] tracking-[0.28em] uppercase text-[#832a32] mb-4"> The Foundation </p>
+                <p className="text-[20px] tracking-[0.28em] uppercase text-[#832a32] mb-4"> The Foundation </p>
                 <h3 className=" text-2xl sm:text-3xl lg:text-4xl leading-tight"> The core infrastructure behind the Zynna standard. </h3>
               </div>
               <div className="lg:col-span-8 space-y-8"> <div>
                 <h4 className="text-lg sm:text-xl font-medium mb-2"> The Global Sourcing Hub </h4>
                 <p className="text-sm sm:text-base leading-7 text-[#1f1f1f]/80"> Zynna maintains exclusive partnerships
-                  with iconic international editors such as Thevenon and Linder Fabrics in France. Combined with sourcing from
+                  with iconic international editors such as Thevenon. Combined with sourcing from
                   China and domestic mills, this enables access to over 30,000 unique fabrics, many of which remain unavailable elsewhere
                   in the Indian market. </p> </div>
                 <div>
@@ -278,7 +276,7 @@ const HomeBanner = ({ loaderFinished }) => {
             </div>
             <div className="border-t border-[#e5e2de] pt-14 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-14">
               <div className="lg:col-span-4">
-                <p className="text-[11px] tracking-[0.28em] uppercase text-[#832a32] mb-4"> The Studio </p>
+                <p className="text-[20px] tracking-[0.28em] uppercase text-[#832a32] mb-4"> The Studio </p>
                 <h3 className="text-2xl sm:text-3xl lg:text-4xl leading-tight"> A collaborative design destination where ideas take shape. </h3>
               </div>
               <div className="lg:col-span-8">
@@ -290,7 +288,7 @@ const HomeBanner = ({ loaderFinished }) => {
             </div>
             <div className="border-t border-[#e5e2de] pt-14 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-14">
               <div className="lg:col-span-4">
-                <p className="text-[11px] tracking-[0.28em] uppercase text-[#832a32] mb-4"> Art & Craft </p>
+                <p className="text-[20px] tracking-[0.28em] uppercase text-[#832a32] mb-4"> Art & Craft </p>
                 <h3 className="text-2xl sm:text-3xl lg:text-4xl leading-tight"> Curtains designed as functional works of art. </h3>
               </div>
               <div className="lg:col-span-8">
@@ -300,7 +298,7 @@ const HomeBanner = ({ loaderFinished }) => {
             </div>
             <div className="border-t border-[#e5e2de] pt-14 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-14">
               <div className="lg:col-span-4">
-                <p className="text-[11px] tracking-[0.28em] uppercase text-[#832a32] mb-4"> Find Us </p>
+                <p className="text-[20px] tracking-[0.28em] uppercase text-[#832a32] mb-4"> Find Us </p>
                 <h3 className="text-2xl sm:text-3xl lg:text-4xl leading-tight"> Experience the brand through our design centre and partner network.
                 </h3>
               </div>

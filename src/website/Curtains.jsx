@@ -1,27 +1,6 @@
 import React, { useEffect, useState } from "react";
 
-const processSteps = [
-  {
-    title: "Design Consultation",
-    text: "A personalised discussion to understand your style, space, and functional needs, guided by our design experts.",
-  },
-  {
-    title: "Quotation",
-    text: "Clear and detailed pricing outlining specifications and costs, ensuring complete transparency.",
-  },
-  {
-    title: "Measurement",
-    text: "Precise on-site measurements to guarantee a perfect fit and flawless execution.",
-  },
-  {
-    title: "Construction",
-    text: "Expertly crafted by skilled artisans using premium materials and meticulous detailing.",
-  },
-  {
-    title: "Installation",
-    text: "Professional installation ensures seamless functionality and a refined final finish.",
-  },
-];
+
 
 const clientTypes = [
   {
@@ -52,7 +31,7 @@ const Curtains = () => {
 
   return (
     <>
-      <section className="w-full h-[80vh] sm:h-[65vh] md:h-[70vh] lg:h-[100vh] overflow-hidden bg-black">
+      <section className="w-full h-[80vh] sm:h-[65vh] md:h-[70vh] lg:h-[85vh] overflow-hidden bg-black">
         <div className="w-full h-full relative">
           {banners.map((item, index) => (
             <picture key={index}>
@@ -76,9 +55,7 @@ const Curtains = () => {
           <div className="border-b border-neutral-200 pb-12 md:pb-16">
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-start">
               <div className="lg:col-span-4">
-                <p className="text-[11px] sm:text-xs tracking-[0.28em] uppercase text-neutral-500 mb-4">
-                  Zynna Curtains
-                </p>
+
 
                 <h1 className="font-serif text-[2rem] sm:text-[2.5rem] md:text-[3rem] lg:text-[3.5rem] leading-[1.05] tracking-tight">
                   Zynna Curtains
@@ -110,9 +87,7 @@ const Curtains = () => {
           <div className="py-14 md:py-20 border-b border-neutral-200">
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14">
               <div className="lg:col-span-4">
-                <p className="text-[11px] sm:text-xs tracking-[0.28em] uppercase text-neutral-500 mb-4">
-                  Our Philosophy – Bespoke Luxury
-                </p>
+
                 <h2 className="font-serif text-[1.8rem] sm:text-[2.2rem] md:text-[2.7rem] leading-tight">
                   Our Philosophy – Bespoke Luxury
                 </h2>
@@ -150,9 +125,7 @@ const Curtains = () => {
           <div className="py-14 md:py-20 border-b border-neutral-200">
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14">
               <div className="lg:col-span-4">
-                <p className="text-[11px] sm:text-xs tracking-[0.28em] uppercase text-neutral-500 mb-4">
-                  Our Clients
-                </p>
+
                 <h2 className="font-serif text-[1.8rem] sm:text-[2.2rem] md:text-[2.7rem] leading-tight mb-5">
                   Our Clients
                 </h2>
@@ -184,58 +157,102 @@ const Curtains = () => {
           <div className="pt-14 md:pt-20">
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14">
               <div className="lg:col-span-4">
-                <p className="text-[11px] sm:text-xs tracking-[0.28em] uppercase text-neutral-500 mb-4">
-                  Our Process
-                </p>
+
                 <h2 className="font-serif text-[1.8rem] sm:text-[2.2rem] md:text-[2.7rem] leading-tight mb-5">
                   Our Process
                 </h2>
-                <p className="text-[15px] sm:text-base leading-8 text-neutral-700">
+            
+              </div>
+         
+             
+            </div>
+                <p className="text-[15px] sm:text-base ">
                   Design Consultation → Quotation → Measurement → Construction →
                   Installation
                 </p>
-              </div>
-
-              <div className="lg:col-span-8">
-                <div className="grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-10">
-                  {processSteps.map((step, index) => (
-                    <div
-                      key={index}
-                      className={`pb-8 border-b border-neutral-200 ${index === processSteps.length - 1 ? "md:col-span-2" : ""
-                        }`}
-                    >
-                      <div className="flex items-start gap-4">
-                        <span className="text-sm text-neutral-400 min-w-[28px]">
-                          0{index + 1}
-                        </span>
-
-                        <div>
-                          <h3 className="text-lg sm:text-xl font-medium mb-3">
-                            {step.title}
-                          </h3>
-                          <p className="text-[15px] sm:text-base leading-8 text-neutral-700">
-                            {step.text}
-                          </p>
-                        </div>
-                      </div>
-                    </div>
-                  ))}
-                </div>
-
-                <p className="mt-10 text-[15px] sm:text-base leading-8 text-neutral-700">
-                  Each step is handled with precision to ensure flawless execution.
-                </p>
-              </div>
-            </div>
           </div>
-
-          <div className="mt-10">
+       
+          <div >
             <img
               src="https://res.cloudinary.com/dbkji7rbd/image/upload/v1779085678/WhatsApp_Image_2026-05-15_at_17.06.20_jyvkju.jpg"
               alt="Our Process"
               className="w-full h-auto object-cover rounded-lg"
             />
           </div>
+         
+
+          ––
+        </div>
+
+        {/* PROCESS SECTION text */}
+        <div>
+
+          <div className="grid grid-cols-1 md:grid-cols-5 gap-15 px-14 md:px-20 lg:px-35">
+
+            {/* STEP 1 */}
+            <div>
+              <h3 className="text-xl font-medium mb-4">
+                Design Consultation
+              </h3>
+
+              <p className="text-[15px] leading-7 text-neutral-700">
+                A personalised discussion to understand your style, space, and functional needs, guided by our design experts.
+              </p>
+            </div>
+
+            {/* STEP 2 */}
+            <div>
+              <h3 className="text-xl font-medium mb-4">
+                Quotation
+              </h3>
+
+              <p className="text-[15px] leading-7 text-neutral-700">
+                Clear and detailed pricing outlining specifications and costs, ensuring complete transparency.
+              </p>
+            </div>
+
+            {/* STEP 3 */}
+            <div>
+              <h3 className="text-xl font-medium mb-4">
+                Measurement
+              </h3>
+
+
+              <p className="text-[15px] leading-7 text-neutral-700">
+                Precise on-site measurements to guarantee a perfect fit and flawless execution.
+              </p>
+            </div>
+
+            {/* STEP 4 */}
+            <div>
+              <h3 className="text-xl font-medium mb-4">
+                Construction
+              </h3>
+
+              <p className="text-[15px] leading-7 text-neutral-700">
+                Expertly crafted by skilled artisans using premium materials and meticulous detailing..
+              </p>
+            </div>
+
+            {/* STEP 5 */}
+            <div>
+              <h3 className="text-xl font-medium mb-4">
+                Installation
+              </h3>
+
+              <p className="text-[15px] leading-7 text-neutral-700">
+                Professional installation ensures seamless functionality and a refined final finish.
+              </p>
+            </div>
+
+
+
+          </div>
+
+
+          <p className="mt-10 text-[15px] sm:text-base leading-8 text-neutral-700">
+            Each step is handled with precision to ensure flawless execution.
+          </p>
         </div>
 
         <div className="w-full flex justify-center mt-5">
@@ -262,7 +279,7 @@ const Curtains = () => {
             </svg>
           </a>
         </div>
-        
+
       </section>
     </>
   );

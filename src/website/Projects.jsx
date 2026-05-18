@@ -106,7 +106,7 @@ const Projects = () => {
   return (
     <>
 
-      <section className="w-full h-[80vh] sm:h-[65vh] md:h-[70vh] lg:h-[100vh] overflow-hidden bg-black">
+      <section className="w-full h-[80vh] sm:h-[65vh] md:h-[70vh] lg:h-[85vh] overflow-hidden bg-black">
         <div className="w-full h-full relative">
           {banners.map((item, index) => (
             <picture key={index}>
@@ -290,7 +290,7 @@ const Projects = () => {
               </div>
 
               <div className="lg:col-span-8">
-                <h2 className="text-[32px] sm:text-[38px] md:text-[46px] lg:text-[52px] font-light leading-[1.12] tracking-[-0.02em] mb-6">
+                <h2 className="text-[18px] sm:text-[20px] md:text-[32px] lg:text-[35px] font-light leading-[1.12] tracking-[-0.02em] mb-6">
                   Balancing functionality, refinement, and long-term performance.
                 </h2>
 
@@ -308,7 +308,7 @@ const Projects = () => {
             <p className="uppercase tracking-[0.24em] text-[11px] sm:text-xs text-[#7b7b7b] mb-4">
               Let’s Work Together
             </p>
-            <h2 className="text-[28px] sm:text-[34px] md:text-[42px] lg:text-[48px] font-light leading-[1.14] tracking-[-0.02em] max-w-5xl">
+            <h2 className="text-[18px] sm:text-[20px] md:text-[32px] lg:text-[35px] font-light leading-[1.14] tracking-[-0.02em] max-w-5xl">
               Partner with Zynna Projects to bring your spaces to life with precision,
               performance, and premium design.
             </h2>
