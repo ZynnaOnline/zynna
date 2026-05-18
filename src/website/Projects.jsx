@@ -61,6 +61,42 @@ const banners = [
   },
   ];
 
+  // ADD THIS ARRAY IN YOUR Project.jsx
+
+const projectLogos = [
+  "https://res.cloudinary.com/dbkji7rbd/image/upload/v1779088781/Banks02_beprji.png",
+  "https://res.cloudinary.com/dbkji7rbd/image/upload/v1779088781/Banks01_kisrtr.png",
+  "https://res.cloudinary.com/dbkji7rbd/image/upload/v1779088781/corporate01_zdzvga.png",
+  "https://res.cloudinary.com/dbkji7rbd/image/upload/v1779088781/corporate03_t0jhaa.png",
+  "https://res.cloudinary.com/dbkji7rbd/image/upload/v1779088781/corporate02_tn8buo.png",
+  "https://res.cloudinary.com/dbkji7rbd/image/upload/v1779088781/corporate04_inzs7p.png",
+  "https://res.cloudinary.com/dbkji7rbd/image/upload/v1779088781/corporate05_r38exz.png",
+  "https://res.cloudinary.com/dbkji7rbd/image/upload/v1779088789/corporate08_uw8gqh.png",
+  "https://res.cloudinary.com/dbkji7rbd/image/upload/v1779088789/corporate09_qm61qr.png",
+  "https://res.cloudinary.com/dbkji7rbd/image/upload/v1779088789/corporate06_ddodpj.png",
+  "https://res.cloudinary.com/dbkji7rbd/image/upload/v1779088790/corporate10_zejvp1.png",
+  "https://res.cloudinary.com/dbkji7rbd/image/upload/v1779088790/education02_kwxrlw.png",
+  "https://res.cloudinary.com/dbkji7rbd/image/upload/v1779088790/education01_dnpyxe.png",
+  "https://res.cloudinary.com/dbkji7rbd/image/upload/v1779088805/education03_il304j.png",
+  "https://res.cloudinary.com/dbkji7rbd/image/upload/v1779088826/embassy01_j616wf.png",
+  "https://res.cloudinary.com/dbkji7rbd/image/upload/v1779088845/embassy02_gon30w.png",
+  "https://res.cloudinary.com/dbkji7rbd/image/upload/v1779088865/Hospital02_elom3g.png",
+  "https://res.cloudinary.com/dbkji7rbd/image/upload/v1779088865/Hotels01_jzzlct.png",
+  "https://res.cloudinary.com/dbkji7rbd/image/upload/v1779088865/embassy03_rq7co8.png",
+  "https://res.cloudinary.com/dbkji7rbd/image/upload/v1779088865/Hotels02_ogpzxi.png",
+  "https://res.cloudinary.com/dbkji7rbd/image/upload/v1779088866/Hotels03_ys5hpe.png",
+  "https://res.cloudinary.com/dbkji7rbd/image/upload/v1779088865/Hospital01_h7xnnm.png",
+  "https://res.cloudinary.com/dbkji7rbd/image/upload/v1779088866/Hotels04_e5pmpf.png",
+  "https://res.cloudinary.com/dbkji7rbd/image/upload/v1779088866/Hotels05_btpcp4.png",
+  "https://res.cloudinary.com/dbkji7rbd/image/upload/v1779088866/Hotels07_mlfpcl.png",
+  "https://res.cloudinary.com/dbkji7rbd/image/upload/v1779088866/Hotels08_aa9ehz.png",
+  "https://res.cloudinary.com/dbkji7rbd/image/upload/v1779088866/Hotels06_p7kxvn.png",
+  "https://res.cloudinary.com/dbkji7rbd/image/upload/v1779088867/restaurant01_xilxiz.png",
+  "https://res.cloudinary.com/dbkji7rbd/image/upload/v1779088883/restaurant02_y58lmv.png",
+  "https://res.cloudinary.com/dbkji7rbd/image/upload/v1779088903/restaurant03_edpa3l.png",
+  "https://res.cloudinary.com/dbkji7rbd/image/upload/v1779088903/restaurant04_f53ybp.png",
+];
+
 const Projects = () => {
 
     useEffect(() => {
@@ -278,6 +314,61 @@ const Projects = () => {
           </h2>
         </div>
       </div>
+
+
+  {/* CLEAN LUXURY CLIENT LOGO SECTION */}
+
+<section className="w-full py-20 md:py-28 px-5 md:px-10 lg:px-20 bg-white overflow-hidden">
+  
+  {/* Heading */}
+  <div className="flex flex-col md:flex-row md:items-end md:justify-between gap-6 mb-20">
+    
+    <div>
+      <p className="uppercase tracking-[5px] text-[11px] text-neutral-400 mb-5">
+        Clients & Collaborations
+      </p>
+
+      <h2 className="text-3xl md:text-5xl font-medium leading-[1.05] text-black max-w-[750px]">
+        Trusted by leading names across hospitality, corporate, education and luxury spaces.
+      </h2>
+    </div>
+
+    <p className="text-neutral-500 text-sm md:text-base max-w-[340px] leading-relaxed">
+      We create thoughtful spaces and experiences for institutions, hotels, restaurants, embassies and premium brands.
+    </p>
+  </div>
+
+  {/* Logo Layout */}
+  <div className="grid grid-cols-2 md:grid-cols-4 gap-y-16 md:gap-y-20 gap-x-10 md:gap-x-16 items-center">
+    
+    {projectLogos.map((logo, index) => (
+      <div
+        key={index}
+        className="group flex items-center justify-center"
+      >
+        <img
+          src={logo}
+          alt={`logo-${index}`}
+          className="
+            w-full
+            max-w-[180px]
+            md:max-w-[220px]
+            object-contain
+            grayscale
+            opacity-70
+            transition-all duration-500
+            group-hover:grayscale-0
+            group-hover:opacity-100
+            group-hover:scale-105
+          "
+        />
+      </div>
+    ))}
+
+  </div>
+</section>
+
+
     </section>
       <div className="w-full flex justify-center bg-white mt-5">
           <a
