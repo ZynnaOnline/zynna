@@ -62,7 +62,7 @@ const Affiliate = () => {
   return (
     <>
     
-   <section className="w-full h-[80vh] sm:h-[65vh] md:h-[70vh] lg:h-[85vh] overflow-hidden bg-black">
+   <section className="w-full h-[80vh] sm:h-[65vh] md:h-[70vh] lg:h-[95vh] overflow-hidden bg-black">
         <div className="w-full h-full relative">
           {banners.map((item, index) => (
             <picture key={index}>

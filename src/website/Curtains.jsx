@@ -31,7 +31,7 @@ const Curtains = () => {
 
   return (
     <>
-      <section className="w-full h-[80vh] sm:h-[65vh] md:h-[70vh] lg:h-[85vh] overflow-hidden bg-black">
+      <section className="w-full h-[80vh] sm:h-[65vh] md:h-[70vh] lg:h-[95vh] overflow-hidden bg-black">
         <div className="w-full h-full relative">
           {banners.map((item, index) => (
             <picture key={index}>
@@ -166,10 +166,7 @@ const Curtains = () => {
          
              
             </div>
-                <p className="text-[15px] sm:text-base ">
-                  Design Consultation → Quotation → Measurement → Construction →
-                  Installation
-                </p>
+              
           </div>
        
           <div >
@@ -187,7 +184,7 @@ const Curtains = () => {
         {/* PROCESS SECTION text */}
         <div>
 
-          <div className="grid grid-cols-1 md:grid-cols-5 gap-15 px-14 md:px-20 lg:px-35">
+          <div className="grid grid-cols-1 md:grid-cols-5 gap-10 px-24 md:px-25 lg:px-40">
 
             {/* STEP 1 */}
             <div>
@@ -245,14 +242,12 @@ const Curtains = () => {
               </p>
             </div>
 
-
+  
 
           </div>
 
 
-          <p className="mt-10 text-[15px] sm:text-base leading-8 text-neutral-700">
-            Each step is handled with precision to ensure flawless execution.
-          </p>
+       
         </div>
 
         <div className="w-full flex justify-center mt-5">

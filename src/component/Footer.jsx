@@ -1,15 +1,16 @@
-import React from "react"; 
+import React, { useState } from "react";
 import {
   FaInstagram,
   FaFacebookF,
   FaWhatsapp,
   FaPhoneAlt,
   FaPinterest,
-  FaLinkedinIn
+  FaLinkedinIn,
 } from "react-icons/fa";
 import { FaXTwitter } from "react-icons/fa6";
 
 const Footer = () => {
+  
 
   const socials = [
     { Icon: FaInstagram, link: "https://www.instagram.com/zynnaofficial" },
@@ -17,189 +18,270 @@ const Footer = () => {
     { Icon: FaWhatsapp, link: "https://wa.me/918800361361" },
     { Icon: FaXTwitter, link: "https://x.com/zynnashowroom" },
     { Icon: FaPinterest, link: "https://in.pinterest.com/zynnashowroom" },
-    { Icon: FaLinkedinIn, link: "https://www.linkedin.com/company/zynna" }
+    { Icon: FaLinkedinIn, link: "https://www.linkedin.com/company/zynna" },
   ];
+
+const handleSubmit = (e) => {
+  e.preventDefault();
+
+  const form = e.target;
+
+  const fullName = form.fullName.value.trim();
+  const email = form.email.value.trim();
+  const phone = form.phone.value.trim();
+
+  if (!fullName || !email || !phone) {
+    alert("Please fill all required fields.");
+    return;
+  }
+
+  alert("Enquiry Submitted Successfully!");
+  form.reset();
+  setOpen(false);
+};
+ 
 
   return (
     <>
-      {/* QUERY SECTION */}
-      <section className="w-full bg-white py-20 border-t border-[#e5e2de]">
-        <div className="max-w-6xl mx-auto px-6 grid grid-cols-1 md:grid-cols-2 gap-14 items-center">
+    
 
-          <div className="flex justify-center">
-            <div className="relative w-64 h-80 bg-[#1f1f1f] rounded-xl flex flex-col justify-center px-8">
-              <div className="absolute -top-5 left-1/2 -translate-x-1/2 w-24 h-10 bg-[#1f1f1f] rounded-t-xl"></div>
+     
 
-              <div className="space-y-6">
-                {[1, 2, 3].map((item) => (
-                  <div key={item} className="flex items-center gap-4">
-                    <div className="w-6 h-6 border border-white/70 flex items-center justify-center">
-                      <div className="w-3 h-3 bg-white"></div>
-                    </div>
-                    <div className="h-px w-32 bg-white/70"></div>
+
+            {/* MAIN CONTAINER */}
+            <div className="relative w-full  bg-white  grid grid-cols-1 lg:grid-cols-2 pt-10 pb-10">
+
+              {/* LEFT SIDE */}
+              <div className="bg-white border-b lg:border-b-0 lg:border-r border-[#e5e5e5] px-6 py-8 sm:px-10 sm:py-10 lg:px-14 lg:py-16 flex flex-col justify-between">
+
+                <div>
+
+                  <p className="text-[30px] tracking-[0.35em] uppercase text-[#6f232a]/70 mb-5">
+                    Zynna 
+                  </p>
+
+                  <h2 className="playfair text-[#111111] text-[30px] sm:text-[38px] lg:text-[52px] leading-[1.1] font-medium">
+                    Crafted Luxury <br />
+                    For Refined Spaces.
+                  </h2>
+
+                  <div className="w-20 h-[1px] bg-[#6f232a] my-6"></div>
+
+                  <p className="text-[#111111]/70 text-[14px] sm:text-[15px] leading-7 max-w-[500px]">
+                    Connect with our team to explore bespoke curtains,
+                    luxury textiles and curated interior solutions
+                    tailored for exceptional living spaces.
+                  </p>
+
+                </div>
+
+                {/* BOTTOM TEXT */}
+                <div className="pt-8 lg:pt-14">
+                  <p className="text-[#6f232a] text-[11px] sm:text-sm tracking-[0.2em] uppercase">
+                    Luxury Furnishing Ecosystem
+                  </p>
+                </div>
+
+              </div>
+
+              {/* RIGHT SIDE */}
+              <div className="relative bg-white px-6 py-8 sm:px-10 sm:py-10 lg:px-14 lg:py-16">
+
+               
+
+                {/* FORM HEADING */}
+                <div className="mb-8">
+
+                  <p className="text-[11px] tracking-[0.3em] uppercase text-[#6f232a]/70 mb-4">
+                    Enquiry Form
+                  </p>
+
+                  <h3 className="playfair text-[#111111] text-[28px] sm:text-[34px] leading-tight">
+                    Tell Us About <br className="hidden sm:block" />
+                    Your Requirement
+                  </h3>
+
+                </div>
+
+                {/* FORM */}
+                <form onSubmit={handleSubmit} className="space-y-6">
+
+                  {/* FULL NAME */}
+                  <div>
+                    <label className="block text-sm text-[#111111]/70 mb-3">
+                      Full Name <span className="text-red-600">*</span>
+                    </label>
+
+                    <input
+                      type="text"
+                      name="fullName"
+                      required
+                      placeholder="Enter your full name"
+                      className="w-full border-b border-[#d7d7d7] bg-transparent px-0 py-4 text-[#111111] placeholder:text-[#111111]/35 outline-none focus:border-[#6f232a] invalid:border-red-600 transition-all"
+                    />
                   </div>
-                ))}
+
+                  {/* EMAIL */}
+                  <div>
+                    <label className="block text-sm text-[#111111]/70 mb-3">
+                      Email Address <span className="text-red-600">*</span>
+                    </label>
+
+                    <input
+                      type="email"
+                      name="email"
+                      required
+                      placeholder="Enter your email address"
+                      className="w-full border-b border-[#d7d7d7] bg-transparent px-0 py-4 text-[#111111] placeholder:text-[#111111]/35 outline-none focus:border-[#6f232a] invalid:border-red-600 transition-all"
+                    />
+                  </div>
+
+                  {/* PHONE */}
+                  <div>
+                    <label className="block text-sm text-[#111111]/70 mb-3">
+                      Phone Number <span className="text-red-600">*</span>
+                    </label>
+
+                    <input
+                      type="tel"
+                      name="phone"
+                      required
+                      placeholder="Enter your phone number"
+                      className="w-full border-b border-[#d7d7d7] bg-transparent px-0 py-4 text-[#111111] placeholder:text-[#111111]/35 outline-none focus:border-[#6f232a] invalid:border-red-600 transition-all"
+                    />
+                  </div>
+
+                  {/* MESSAGE */}
+                  <div>
+                    <label className="block text-sm text-[#111111]/70 mb-3">
+                      Project Requirement
+                    </label>
+
+                    <textarea
+                      name="message"
+                      placeholder="Tell us about your space or project..."
+                      className="w-full border-b border-[#d7d7d7] bg-transparent px-0 py-4 h-28 resize-none text-[#111111] placeholder:text-[#111111]/35 outline-none focus:border-[#6f232a] transition-all"
+                    />
+                  </div>
+
+                  {/* BUTTON */}
+                  <div className="pt-4">
+                    <button
+                      type="submit"
+                      className="w-full sm:w-auto bg-[#6f232a] text-white px-10 py-4 rounded-full text-sm tracking-[0.18em] uppercase hover:opacity-90 transition-all duration-300"
+                    >
+                      Submit Enquiry
+                    </button>
+                  </div>
+
+                </form>
+
               </div>
 
-              <div className="absolute bottom-6 right-6">
-                <div className="w-10 h-10 bg-white rounded-full mb-2"></div>
-                <div className="w-14 h-6 bg-white rounded-full"></div>
-              </div>
             </div>
-          </div>
 
-          <div>
-            <h2 className="text-3xl font-semibold mb-3 text-[#832a32]">
-              Have a Query ?
-            </h2>
+      
 
-            <p className=" text-[#1f1f1f]/70 mb-10">
-              Share Your Requirements and Our Team Will Connect With You.
-              Let’s create spaces that feel intentional, refined, and enduring.
-              Connect with Zynna to discuss projects, collaborations, or partnerships.
-              Every inquiry is handled with discretion, care and professional attention.
+
+      {/* FOOTER */}
+      <footer className="w-full bg-[#6f232a] text-white">
+
+        <div className="max-w-7xl mx-auto px-6 py-20 grid grid-cols-1 md:grid-cols-3 gap-10">
+
+          {/* LINKS */}
+          <nav className="space-y-5 text-xl">
+            {[
+              ["Zynna", "/"],
+              ["Zynna Curtains", "/curtains"],
+              ["Zynna Textiles", "/textiles"],
+              ["Zynna Home", "/home"],
+              ["Zynna Affiliate", "/affiliate"],
+              ["Zynna Projects", "/projects"],
+              ["RSD", "/rsd"],
+            ].map(([label, link]) => (
+              <a
+                key={label}
+                href={link}
+                className="block hover:text-neutral-300"
+              >
+                {label}
+              </a>
+            ))}
+          </nav>
+
+          {/* ADDRESS */}
+          <address className="not-italic text-lg">
+            <p className="mb-5 leading-8">
+              S-56/20, DLF Phase-III
+              <br />
+              Gurgaon, India-122002
             </p>
 
-            <form className="space-y-6">
-              {["Full Name", "Email Address", "Phone Number"].map((ph, i) => (
-                <input
-                  key={i}
-                  type="text"
-                  placeholder={ph}
-                  className="w-full border border-[#e5e2de] px-4 py-3 bg-transparent
-                             placeholder-[#9b9b9b] text-[#1f1f1f]
-                             focus:outline-none focus:border-[#832a32]"
-                />
-              ))}
-
-              <textarea
-                placeholder="Your Query"
-                rows="4"
-                className="w-full border border-[#e5e2de] px-4 py-3 bg-transparent
-                           placeholder-[#9b9b9b] text-[#1f1f1f]
-                           focus:outline-none focus:border-[#832a32]"
-              />
-
-              <button
-                type="submit"
-                className="animate-bounce bg-[#832a32] text-white px-8 py-3 mt-2 hover:bg-[#6f232a] transition"
+            <p>
+              Email:
+              <a
+                href="mailto:info@zynna.in"
+                className="ml-2 hover:text-neutral-300"
               >
-                Submit Query
-              </button>
-            </form>
+                info@zynna.in
+              </a>
+            </p>
+
+            <a
+              href="tel:+918800361361"
+              className="flex items-center gap-3 mt-4"
+            >
+              <FaPhoneAlt />
+              <span>8800361361</span>
+            </a>
+          </address>
+
+          {/* MAP */}
+          <div className="w-full h-[260px] md:h-[320px] overflow-hidden rounded-2xl">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3506.751809215445!2d77.10073927554767!3d28.487020175744558!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390d1ecd4521ec9f%3A0x6c87dc1abbb530c6!2sZynna!5e0!3m2!1sen!2sin!4v1779101011501!5m2!1sen!2sin"
+              width="100%"
+              height="100%"
+              style={{ border: 0 }}
+              loading="lazy"
+              className="w-full h-full"
+            />
           </div>
 
         </div>
-      </section>
 
-      {/* FOOTER */}
+        {/* BOTTOM */}
+        <div className="border-t border-white/20 bg-white">
+          <div className="max-w-7xl mx-auto px-6 py-6 flex flex-col md:flex-row items-center justify-between gap-6">
 
-  <footer className="w-full bg-[#832a32] text-white border-t border-[#e5e2de]">
+            <p className="text-black">Zynna.in © 2026</p>
 
-  <div className="max-w-7xl mx-auto px-6 py-20 grid grid-cols-1 md:grid-cols-3 gap-15 items-start">
+            <div className="flex gap-6 text-2xl">
+              {socials.map(({ Icon, link }, i) => {
+                const colors = [
+                  "#E4405F",
+                  "#1877F2",
+                  "#25D366",
+                  "#000000",
+                  "#E60023",
+                  "#0A66C2",
+                ];
 
-    {/* LEFT LINKS */}
-    <nav className="space-y-6 text-xl md:text-2xl font-['Playfair_Display']">
-      {[
-        ["Zynna", "/"],
-        ["Zynna Curtains", "/curtains"],
-        ["Zynna Textiles", "/textiles"],
-        ["Zynna Home", "/home"],
-        ["Zynna Affiliate", "/affiliate"],
-        ["Zynna Projects", "/projects"],
-        ["RSD", "/rsd"],
-      ].map(([label, link]) => (
-        <a
-          key={label}
-          href={link}
-          className="block hover:text-[#832a32] transition"
-        >
-          {label}
-        </a>
-      ))}
-    </nav>
+                return (
+                  <a key={i} href={link}>
+                    <Icon
+                      className="hover:scale-110 transition"
+                      style={{ color: colors[i] }}
+                    />
+                  </a>
+                );
+              })}
+            </div>
 
-    {/* CENTER ADDRESS */}
-    <address className="not-italic text-lg md:text-xl">
-      <p className="mb-5 leading-8">
-        S-56/20, DLF Phase-III
-        <br />
-        Gurgaon, India-122002
-      </p>
+          </div>
+        </div>
 
-      <p className="font-medium">
-        Email:
-        <a
-          href="mailto:admin@zynna.in"
-          className="hover:text-[#832a32] transition ml-2"
-        >
-          info@zynna.in
-        </a>
-      </p>
-
-      <a
-        href="tel:+918800361361"
-        className="flex items-center gap-3 mt-4 hover:text-[#832a32] transition"
-      >
-        <FaPhoneAlt />
-        <span>8800361361</span>
-      </a>
-    </address>
-
-    {/* RIGHT MAP */}
-   <a
-  href="https://maps.google.com/?q=Zynna Gurgaon"
-  target="_self"
-  className="block w-full h-[260px] md:h-[320px] overflow-hidden rounded-2xl shadow-lg group relative"
->
-  <iframe
-    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3506.751809215445!2d77.10073927554767!3d28.487020175744558!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390d1ecd4521ec9f%3A0x6c87dc1abbb530c6!2sZynna!5e0!3m2!1sen!2sin!4v1779101011501!5m2!1sen!2sin"
-    width="100%"
-    height="100%"
-    style={{ border: 0 }}
-    loading="lazy"
-    className="w-full h-full"
-  />
-
-  <div className="absolute inset-0 bg-black/0 group-hover:bg-black/10 transition duration-300" />
-</a>
-
-  </div>
-
-  {/* BOTTOM */}
-  <div className="border-t border-black bg-white">
-    <div className="max-w-7xl mx-auto px-6 py-6 flex flex-col md:flex-row items-center justify-between gap-6">
-
-      <p className="text-black">Zynna.in © 2026</p>
-
-      <div className="flex gap-6 text-2xl">
-        {socials.map(({ Icon, link }, i) => {
-          const colors = [
-            "#E4405F",
-            "#1877F2",
-            "#25D366",
-            "#000000",
-            "#E60023",
-            "#0A66C2",
-          ];
-
-          return (
-            <a key={i} href={link}>
-              <Icon
-                className="hover:scale-110 transition cursor-pointer"
-                style={{ color: colors[i] }}
-              />
-            </a>
-          );
-        })}
-      </div>
-
-    </div>
-  </div>
-
-</footer>
-
-
+      </footer>
     </>
   );
 };

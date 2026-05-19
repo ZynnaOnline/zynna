@@ -1,9 +1,11 @@
 import React, { useState } from "react";
 import { Link, useLocation } from "react-router-dom";
-import { FaBars, FaTimes } from "react-icons/fa";
+import { FaBars, FaTimes, FaChevronDown } from "react-icons/fa";
 
 const Header = () => {
   const [open, setOpen] = useState(false);
+  const [aboutOpen, setAboutOpen] = useState(false);
+const [offeringOpen, setOfferingOpen] = useState(false);
 
   // USELOCATION HERE
   const location = useLocation();
@@ -83,16 +85,128 @@ const Header = () => {
           <FaTimes />
         </button>
 
-        {/* MENU LINKS */}
-        <ul className="mt-20 px-8 space-y-6 text-lg">
-           <li><a href="/" className="hover:opacity-70">Zynna</a></li>
-          <li><a href="/curtains" className="hover:opacity-70">Zynna Curtains</a></li>
-          <li><a href="/textiles" className="hover:opacity-70">Zynna Textiles</a></li>
-          <li><a href="/home" className="hover:opacity-70">Zynna Home</a></li>
-           <li><a href="/affiliate" className="hover:opacity-70">Zynna Affiliate</a></li>
-            <li><a href="/projects" className="hover:opacity-70">Zynna Projects</a></li>
-          <li><a href="/rsd" className="hover:opacity-70">RSD</a></li>
-        </ul>
+  
+         {/* MENU LINKS */}
+<ul className="mt-20 px-8 space-y-6 text-lg">
+
+  {/* ZYNNA */}
+  <li className="border-b border-[#832a32]/10 pb-4">
+
+    <button
+      onClick={() => setAboutOpen(!aboutOpen)}
+      className="w-full flex items-center justify-between text-xl font-medium"
+    >
+      <span>Zynna</span>
+
+      <FaChevronDown
+        className={`transition-transform duration-300 ${
+          aboutOpen ? "rotate-180" : ""
+        }`}
+      />
+    </button>
+
+    <div
+      className={`overflow-hidden transition-all duration-500 ${
+        aboutOpen ? "max-h-60 mt-4" : "max-h-0"
+      }`}
+    >
+      <div className="pl-4 space-y-3 text-base text-[#832a32]/80">
+
+        <a href="/about/vision" className="block hover:opacity-70">
+          Our Vision
+        </a>
+
+        <a href="/about/journey" className="block hover:opacity-70">
+          Our Journey
+        </a>
+
+        <a href="/about/leadership" className="block hover:opacity-70">
+          Our Leadership
+        </a>
+
+      </div>
+    </div>
+
+  </li>
+
+  {/* OFFERINGS */}
+  <li className="border-b border-[#832a32]/10 pb-4">
+
+    <button
+      onClick={() => setOfferingOpen(!offeringOpen)}
+      className="w-full flex items-center justify-between text-xl font-medium"
+    >
+      <span>Zynna Offerings</span>
+
+      <FaChevronDown
+        className={`transition-transform duration-300 ${
+          offeringOpen ? "rotate-180" : ""
+        }`}
+      />
+    </button>
+
+    <div
+      className={`overflow-hidden transition-all duration-500 ${
+        offeringOpen ? "max-h-60 mt-4" : "max-h-0"
+      }`}
+    >
+      <div className="pl-4 space-y-3 text-base text-[#832a32]/80">
+
+        <a href="/curtains" className="block hover:opacity-70">
+          Curtains
+        </a>
+
+        <a href="/textiles" className="block hover:opacity-70">
+          Textiles
+        </a>
+
+        <a href="/home" className="block hover:opacity-70">
+          Home
+        </a>
+
+        <a href="/affiliate" className="block hover:opacity-70">
+          Affiliate
+        </a>
+
+      </div>
+    </div>
+
+  </li>
+
+  {/* RSD */}
+  <li className="border-b border-[#832a32]/10 pb-4">
+    <a
+      href="/rsd"
+      className="text-xl font-medium hover:opacity-70 block"
+    >
+      RSD
+    </a>
+  </li>
+
+  {/* MEDIA */}
+  <li className="border-b border-[#832a32]/10 pb-4">
+    <a
+      href="/media"
+      className="text-xl font-medium hover:opacity-70 block"
+    >
+      Media
+    </a>
+  </li>
+
+  {/* CAREER */}
+  <li>
+    <a
+      href="/career"
+      className="text-xl font-medium hover:opacity-70 block"
+    >
+      Career
+    </a>
+  </li>
+
+</ul>
+
+
+
       </nav>
 
       {/* OVERLAY */}
