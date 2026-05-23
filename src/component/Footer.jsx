@@ -8,6 +8,8 @@ import {
   FaLinkedinIn,
 } from "react-icons/fa";
 import { FaXTwitter } from "react-icons/fa6";
+import { FaChevronDown } from "react-icons/fa";
+
 
 const Footer = () => {
   
@@ -39,6 +41,9 @@ const handleSubmit = (e) => {
   form.reset();
   setOpen(false);
 };
+
+const [footerAboutOpen, setFooterAboutOpen] = useState(false);
+const [footerOfferingOpen, setFooterOfferingOpen] = useState(false);
  
 
   return (
@@ -188,26 +193,138 @@ const handleSubmit = (e) => {
 
         <div className="max-w-7xl mx-auto px-6 py-20 grid grid-cols-1 md:grid-cols-3 gap-10">
 
-          {/* LINKS */}
-          <nav className="space-y-5 text-xl">
-            {[
-              ["Zynna", "/"],
-              ["Zynna Curtains", "/curtains"],
-              ["Zynna Textiles", "/textiles"],
-              ["Zynna Home", "/home"],
-              ["Zynna Affiliate", "/affiliate"],
-              ["Zynna Projects", "/projects"],
-              ["RSD", "/rsd"],
-            ].map(([label, link]) => (
-              <a
-                key={label}
-                href={link}
-                className="block hover:text-neutral-300"
-              >
-                {label}
-              </a>
-            ))}
-          </nav>
+      
+         
+    {/* LINKS */}
+<nav className="space-y-1 text-xl">
+
+  {/* ZYNNA */}
+  <div className="border-b border-white/10 pb-4">
+
+    <button
+      onClick={() => setFooterAboutOpen(!footerAboutOpen)}
+      className="w-full flex items-center justify-between"
+    >
+      <span>Zynna</span>
+
+      <FaChevronDown
+        className={`transition-transform duration-300 ${
+          footerAboutOpen ? "rotate-180" : ""
+        }`}
+      />
+    </button>
+
+    <div
+      className={`overflow-hidden transition-all duration-500 ${
+        footerAboutOpen ? "max-h-60 mt-4" : "max-h-0"
+      }`}
+    >
+      <div className="pl-4 space-y-3 text-base text-neutral-300">
+
+        <a href="/about/vision" className="block hover:text-white">
+          Our Vision
+        </a>
+
+        <a href="/about/journey" className="block hover:text-white">
+          Our Journey
+        </a>
+
+        <a href="/about/leadership" className="block hover:text-white">
+          Our Leadership
+        </a>
+
+      </div>
+    </div>
+
+  </div>
+
+  {/* ZYNNA OFFERINGS */}
+  <div className="border-b border-white/10 pb-4">
+
+    <button
+      onClick={() => setFooterOfferingOpen(!footerOfferingOpen)}
+      className="w-full flex items-center justify-between"
+    >
+      <span>Zynna Offerings</span>
+
+      <FaChevronDown
+        className={`transition-transform duration-300 ${
+          footerOfferingOpen ? "rotate-180" : ""
+        }`}
+      />
+    </button>
+
+    <div
+      className={`overflow-hidden transition-all duration-500 ${
+        footerOfferingOpen ? "max-h-60 mt-4" : "max-h-0"
+      }`}
+    >
+      <div className="pl-4 space-y-3 text-base text-neutral-300">
+
+        <a href="/curtains" className="block hover:text-white">
+          Curtains
+        </a>
+
+        <a href="/textiles" className="block hover:text-white">
+          Textiles
+        </a>
+
+        <a href="/home" className="block hover:text-white">
+          Home
+        </a>
+
+        <a href="/affiliate" className="block hover:text-white">
+          Affiliate
+        </a>
+
+      </div>
+    </div>
+
+  </div>
+
+  {/* PROJECTS */}
+  <div className="border-b border-white/10 pb-4">
+    <a
+      href="/projects"
+      className="block hover:text-neutral-300"
+    >
+      Zynna Projects
+    </a>
+  </div>
+
+  {/* RSD */}
+  <div className="border-b border-white/10 pb-4">
+    <a
+      href="/rsd"
+      className="block hover:text-neutral-300"
+    >
+      RSD
+    </a>
+  </div>
+
+  {/* MEDIA */}
+  <div className="border-b border-white/10 pb-4">
+    <a
+      href="/media"
+      className="block hover:text-neutral-300"
+    >
+      Media
+    </a>
+  </div>
+
+  {/* CAREER */}
+  <div>
+    <a
+      href="/career"
+      className="block hover:text-neutral-300"
+    >
+      Career
+    </a>
+  </div>
+
+</nav>
+
+
 
           {/* ADDRESS */}
           <address className="not-italic text-lg">
