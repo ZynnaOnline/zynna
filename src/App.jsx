@@ -18,6 +18,7 @@ import Textiles from "./website/Textiles";
 import Home from "./website/Home";
 import RSD from "./website/RSD";
 import Affiliate from "./website/Affiliate";
+import Career from "./website/Career";
 
 const ScrollToTop = () => {
   const { pathname } = useLocation();
@@ -71,6 +72,7 @@ const AppContent = () => {
             <Route path="/affiliate" element={<Affiliate />} />
             <Route path="/projects" element={<Projects />} />
             <Route path="/rsd" element={<RSD />} />
+            <Route path="/career" element={<Career />} />
           </Routes>
         </main>
 
