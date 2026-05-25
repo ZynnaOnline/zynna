@@ -198,14 +198,27 @@ const [footerOfferingOpen, setFooterOfferingOpen] = useState(false);
     {/* LINKS */}
 <nav className="space-y-1 text-xl">
 
+
+
   {/* ZYNNA */}
+  <div className="border-b border-white/10 pb-4">
+    <a
+      href="/"
+      className="block hover:text-neutral-300"
+    >
+      Zynna
+    </a>
+  </div>
+
+
+  {/* About Us */}
   <div className="border-b border-white/10 pb-4">
 
     <button
       onClick={() => setFooterAboutOpen(!footerAboutOpen)}
       className="w-full flex items-center justify-between"
     >
-      <span>Zynna</span>
+      <span>About Us</span>
 
       <FaChevronDown
         className={`transition-transform duration-300 ${
@@ -269,6 +282,10 @@ const [footerOfferingOpen, setFooterOfferingOpen] = useState(false);
           Textiles
         </a>
 
+          <a href="/projects" className="block hover:text-white">
+          Projects
+        </a>
+
         <a href="/home" className="block hover:text-white">
           Home
         </a>
@@ -282,15 +299,7 @@ const [footerOfferingOpen, setFooterOfferingOpen] = useState(false);
 
   </div>
 
-  {/* PROJECTS */}
-  <div className="border-b border-white/10 pb-4">
-    <a
-      href="/projects"
-      className="block hover:text-neutral-300"
-    >
-      Zynna Projects
-    </a>
-  </div>
+  
 
   {/* RSD */}
   <div className="border-b border-white/10 pb-4">

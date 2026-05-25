@@ -89,14 +89,24 @@ const [offeringOpen, setOfferingOpen] = useState(false);
          {/* MENU LINKS */}
 <ul className="mt-20 px-8 space-y-6 text-lg">
 
-  {/* ZYNNA */}
+    {/* Zynna */}
+  <li className="border-b border-[#832a32]/10 pb-4">
+    <a
+      href="/"
+      className="text-xl font-medium hover:opacity-70 block"
+    >
+     Zynna
+    </a>
+  </li>
+
+  {/* About Us */}
   <li className="border-b border-[#832a32]/10 pb-4">
 
     <button
       onClick={() => setAboutOpen(!aboutOpen)}
       className="w-full flex items-center justify-between text-xl font-medium"
     >
-      <span>Zynna</span>
+      <span>About Us</span>
 
       <FaChevronDown
         className={`transition-transform duration-300 ${
@@ -158,6 +168,10 @@ const [offeringOpen, setOfferingOpen] = useState(false);
 
         <a href="/textiles" className="block hover:opacity-70">
           Textiles
+        </a>
+
+        <a href="/projects" className="block hover:opacity-70">
+          Projects
         </a>
 
         <a href="/home" className="block hover:opacity-70">
