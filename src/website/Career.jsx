@@ -6,6 +6,7 @@ import {
   FaLaptopHouse,
   FaGlobeAsia,
 } from "react-icons/fa";
+import { Link } from "react-router-dom";
 
 const openings = [
   {
@@ -216,7 +217,7 @@ const Career = () => {
                   </div>
 
                   <a
-                    href="/contact"
+                    href="/apply"
                     className="bg-[#6f232a] text-white px-8 py-4 rounded-full hover:bg-white hover:text-[#6f232a] transition w-fit"
                   >
                     Apply Now
@@ -231,37 +232,7 @@ const Career = () => {
 
         </section>
 
-        {/* CTA */}
-        <section className="py-24 bg-[#6f232a] text-white">
-
-          <div className="max-w-[1000px] mx-auto px-6 text-center">
-
-            <p className="tracking-[8px] uppercase text-sm mb-6 text-white/70">
-              Start Your Journey
-            </p>
-
-            <h2 className="text-4xl md:text-6xl leading-tight font-light mb-8">
-              Let’s Build The Future
-              <br />
-              Of Luxury Interiors Together.
-            </h2>
-
-            <p className="text-lg leading-9 text-white/80 max-w-3xl mx-auto mb-12">
-              Send your resume and portfolio to join a growing luxury brand
-              focused on elegant living experiences.
-            </p>
-
-            <a
-              href="mailto:careers@zynna.in"
-              className="inline-flex items-center gap-4 bg-white text-[#6f232a] px-10 py-5 rounded-full text-lg hover:opacity-90 transition"
-            >
-              careers@zynna.in
-              <FaArrowRight />
-            </a>
-
-          </div>
-
-        </section>
+      
 
       </section>
     </>
