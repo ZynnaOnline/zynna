@@ -11,16 +11,14 @@ const internationalBrands = [
   "DZ Italia",
   "Linder",
   "Anaasa",
-];
-
-const homegrownBrands = [
-  "Rumi Zara",
+   "Rumi Zara",
   "Zynna Palettes",
   "Linen Library",
   "Fabric Library",
   "Thread Stories",
   "Print Stories",
 ];
+
 
 const banners = [
  {
@@ -115,6 +113,11 @@ const Textiles = () => {
                 international textile houses, known globally for their design
                 heritage, innovation, and quality standards:
               </p>
+                <p className="text-[15px] sm:text-base md:text-[17px] leading-8 text-neutral-700">
+                Alongside international collections, Zynna Textiles proudly
+                showcases thoughtfully developed homegrown brands that reflect
+                contemporary design, material honesty, and craftsmanship:
+              </p>
 
               <div className="mt-10 border-t border-neutral-200 pt-8">
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-y-5 gap-x-10">
@@ -139,45 +142,6 @@ const Textiles = () => {
                 expertise, offering fabrics that meet international standards of
                 quality and performance.
               </p>
-            </div>
-          </div>
-        </div>
-
-        {/* Homegrown Brands */}
-        <div className="py-14 md:py-20 border-b border-neutral-200">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 items-start">
-            <div className="lg:col-span-4">
-             
-
-              <h2 className="font-serif text-[1.8rem] sm:text-[2.2rem] md:text-[2.8rem] leading-tight">
-                Brands at Zynna
-              </h2>
-            </div>
-
-            <div className="lg:col-span-8">
-              <p className="text-[15px] sm:text-base md:text-[17px] leading-8 text-neutral-700">
-                Alongside international collections, Zynna Textiles proudly
-                showcases thoughtfully developed homegrown brands that reflect
-                contemporary design, material honesty, and craftsmanship:
-              </p>
-
-              <div className="mt-10 border-t border-neutral-200 pt-8">
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-y-5 gap-x-10">
-                  {homegrownBrands.map((brand, index) => (
-                    <div
-                      key={index}
-                      className="flex items-center gap-4 pb-4 border-b border-neutral-100"
-                    >
-                      <span className="text-[11px] sm:text-xs tracking-[0.22em] uppercase text-neutral-400 min-w-[34px]">
-                        {String(index + 1).padStart(2, "0")}
-                      </span>
-                      <span className="font-serif text-[1.15rem] sm:text-[1.3rem] md:text-[1.45rem] tracking-[0.01em] text-neutral-900">
-                        {brand}
-                      </span>
-                    </div>
-                  ))}
-                </div>
-              </div>
             </div>
           </div>
         </div>
