@@ -12,14 +12,17 @@ import LeadForm from "./component/LeadForm";
 import ZynnaLoadPage from "./component/ZynnaLoadPage";
 
 import HomeBanner from "./website/home/HomeBanner";
-import Projects from "./website/Projects";
-import Curtains from "./website/Curtains";
-import Textiles from "./website/Textiles";
-import Home from "./website/Home";
+import Projects from "./website/home/zynnaofferings/Projects"
+import Curtains from "./website/home/zynnaofferings/Curtains";
+import Textiles from "./website/home/zynnaofferings/Textiles";
+import Home from "./website/home/zynnaofferings/Home";
 import RSD from "./website/RSD";
-import Affiliate from "./website/Affiliate";
+import Affiliate from "./website/home/zynnaofferings/Affiliate";
 import Career from "./website/Career";
 import Apply from "./website/form/Apply";
+
+import Journey from "./website/home/aboutus/Journey";
+import Vision from "./website/home/aboutus/Vision";
 
 const ScrollToTop = () => {
   const { pathname } = useLocation();
@@ -75,6 +78,8 @@ const AppContent = () => {
             <Route path="/rsd" element={<RSD />} />
             <Route path="/career" element={<Career />} />
             <Route path="/apply" element={<Apply />} />
+             <Route path="/about/journey" element={<Journey />} />
+              <Route path="/about/vision" element={<Vision  />} />
           </Routes>
         </main>
 

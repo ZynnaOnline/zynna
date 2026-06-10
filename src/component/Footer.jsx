@@ -48,12 +48,9 @@ const [footerOfferingOpen, setFooterOfferingOpen] = useState(false);
 
   return (
     <>
-    
-
-     
 
 
-            {/* MAIN CONTAINER */}
+           {/* MAIN CONTAINER */}
             <div className="relative w-full  bg-white  grid grid-cols-1 lg:grid-cols-2 pt-10 pb-10">
 
               {/* LEFT SIDE */}
@@ -184,8 +181,6 @@ const [footerOfferingOpen, setFooterOfferingOpen] = useState(false);
               </div>
 
             </div>
-
-      
 
 
       {/* FOOTER */}

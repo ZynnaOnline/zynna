@@ -80,61 +80,84 @@ const Home = () => {
           </div>
         </div>
 
-        {/* The Stories We Tell */}
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 py-14 md:py-20 border-b border-neutral-200">
-          <div className="lg:col-span-4">
-            <p className="text-[11px] sm:text-xs uppercase tracking-[0.28em] text-neutral-500 mb-4">
-              The Stories We Tell
-            </p>
+    
+       {/* The Stories We Tell */}
+       {/* The Stories We Tell */}
+<div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 py-14 md:py-20 border-b border-neutral-200">
+  
+  {/* Left Side */}
+  <div className="lg:col-span-4">
+    <p className="text-[11px] sm:text-xs uppercase tracking-[0.28em] text-neutral-500 mb-4">
+      The Stories We Tell
+    </p>
 
-            <h2 className="font-serif text-[1.8rem] sm:text-[2.2rem] md:text-[2.8rem] leading-tight mb-5">
-              The Stories We Tell
-            </h2>
+    <h2 className="font-serif text-[1.8rem] sm:text-[2.2rem] md:text-[2.8rem] leading-tight mb-5">
+      The Stories We Tell
+    </h2>
 
-            <p className="text-[15px] sm:text-base md:text-[17px] leading-8 text-neutral-700">
-              Each collection is inspired by environments, moods, and ways of
-              living.
-            </p>
-          </div>
+    <p className="text-[15px] sm:text-base md:text-[17px] leading-8 text-neutral-700">
+      Each collection is inspired by environments, moods, and ways of living.
+    </p>
+  </div>
 
-          <div className="lg:col-span-8">
-            <div className="divide-y divide-neutral-200">
-              <div className="py-6 md:py-8">
-                <div className="grid grid-cols-1 md:grid-cols-12 gap-4 md:gap-8 items-start">
-                  <div className="md:col-span-4">
-                    <h3 className="font-serif text-[1.2rem] sm:text-[1.35rem] md:text-[1.55rem] tracking-[0.01em] text-neutral-900">
-                      Deer Park
-                    </h3>
-                  </div>
+  {/* Right Side */}
+  <div className="lg:col-span-8">
+    <div className="grid grid-cols-1 sm:grid-cols-3 gap-10 md:gap-8">
 
-                  <div className="md:col-span-8">
-                    <p className="text-[15px] sm:text-base md:text-[17px] leading-8 text-neutral-700">
-                      Inspired by nature and calmness, featuring organic textures
-                      and soft, balanced tones.
-                    </p>
-                  </div>
-                </div>
-              </div>
+      {/* Thread Stories */}
+      <div className="text-center px-2">
+        <img
+          src="https://res.cloudinary.com/dbkji7rbd/image/upload/v1781074611/Thread_Stories_black_logo_xox24s.png"
+          alt="Thread Stories"
+          className="h-14 md:h-16 mx-auto object-contain"
+        />
 
-              <div className="py-6 md:py-8">
-                <div className="grid grid-cols-1 md:grid-cols-12 gap-4 md:gap-8 items-start">
-                  <div className="md:col-span-4">
-                    <h3 className="font-serif text-[1.2rem] sm:text-[1.35rem] md:text-[1.55rem] tracking-[0.01em] text-neutral-900">
-                      Eco
-                    </h3>
-                  </div>
+        <p className="mt-6 text-[14px] md:text-[15px] text-neutral-600 leading-7 max-w-xs mx-auto">
+          Coordinated rooms created with embroidery.
+          <br />
+        
+          Pick the curtains, pair them with cushions and runners, and create
+          beautiful rooms in a jiffy.
+        </p>
+      </div>
 
-                  <div className="md:col-span-8">
-                    <p className="text-[15px] sm:text-base md:text-[17px] leading-8 text-neutral-700">
-                      Rooted in sustainability and material honesty, celebrating
-                      simplicity, natural finishes, and mindful design.
-                    </p>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
+      {/* Maison Stories */}
+      <div className="text-center px-2">
+        <img
+          src="https://res.cloudinary.com/dbkji7rbd/image/upload/v1781074612/Maison_Stories_black_logo_kbtelg.png"
+          alt="Maison Stories"
+          className="h-14 md:h-16 mx-auto object-contain"
+        />
+
+        <p className="mt-6 text-[14px] md:text-[15px] text-neutral-600 leading-7 max-w-xs mx-auto">
+          A coordinated collection of bed linen with matching cushions,
+          runners, and gifts !!
+        </p>
+      </div>
+
+      {/* Print Stories */}
+      <div className="text-center px-2">
+        <img
+          src="https://res.cloudinary.com/dbkji7rbd/image/upload/v1781074612/Print_Stories_black_logo_chiw9s.png"
+          alt="Print Stories"
+          className="h-14 md:h-16 mx-auto object-contain"
+        />
+
+        <p className="mt-6 text-[14px] md:text-[15px] text-neutral-600 leading-7 max-w-xs mx-auto">
+          Printed ensembles !!
+       
+          <br />
+          Pick your drapes, match a cushion, add a table runner, and even pair
+          it with wallpaper to create your designer den.
+        </p>
+      </div>
+
+    </div>
+  </div>
+
+</div>
+      
+
 
         {/* Global Availability */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 pt-14 md:pt-20">

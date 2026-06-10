@@ -250,6 +250,8 @@ const HomeBanner = ({ loaderFinished }) => {
             </div>
           </div>
         </div>
+
+        
         <div className="border-t border-[#e5e2de]">
           <div className="max-w-7xl mx-auto px-5 sm:px-6 lg:px-10 py-14 sm:py-16 lg:py-20 space-y-14 sm:space-y-16 lg:space-y-20">
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-14">

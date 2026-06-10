@@ -13,25 +13,25 @@ const [offeringOpen, setOfferingOpen] = useState(false);
   // DYNAMIC LOGOS
   const logos = {
     "/":
-      "https://res.cloudinary.com/dbkji7rbd/image/upload/v1777882973/Zynna_Think_curtain.jpg_vgcrjk.jpg",
+      "https://res.cloudinary.com/dbkji7rbd/image/upload/v1781077126/Zynna_Think_Curtains._Think_zynna_hyahqi.png",
 
     "/curtains":
-      "https://res.cloudinary.com/dbkji7rbd/image/upload/v1777882973/Zynna_Think_curtain.jpg_vgcrjk.jpg",
+      "https://res.cloudinary.com/dbkji7rbd/image/upload/v1781077126/Zynna_Think_Curtains._Think_zynna_hyahqi.png",
 
     "/textiles":
-      "https://res.cloudinary.com/dbkji7rbd/image/upload/v1777882973/Zynna_Textiles.jpg_cb1ycl.jpg",
+      "https://res.cloudinary.com/dbkji7rbd/image/upload/v1781077126/Zynna_Textiles_logo_tol17r.png",
 
     "/home":
-      "https://res.cloudinary.com/dbkji7rbd/image/upload/v1777882973/Zynna_Home.jpg_kxsnlv.jpg",
+      "https://res.cloudinary.com/dbkji7rbd/image/upload/v1781077116/Zynna_Home_logo_fo1wps.png",
 
     "/affiliate":
-      "https://res.cloudinary.com/dbkji7rbd/image/upload/v1777882973/Zynna_Affiliate_program.jpg_zqwutt.jpg",
+      "https://res.cloudinary.com/dbkji7rbd/image/upload/v1781077116/Zynna_Affiliate_Program_logo_aj8mdz.png",
 
     "/projects":
-      "https://res.cloudinary.com/dbkji7rbd/image/upload/v1777882973/Zynna_Projects.jpg_enmxdn.jpg",
+      "https://res.cloudinary.com/dbkji7rbd/image/upload/v1781077125/Zynna_Project_logo_botpuw.png",
 
     "/rsd":
-      "https://res.cloudinary.com/dbkji7rbd/image/upload/v1777882973/Zynna_Think_curtain.jpg_vgcrjk.jpg",
+      "https://res.cloudinary.com/dbkji7rbd/image/upload/v1781077126/Zynna_Think_Curtains._Think_zynna_hyahqi.png",
   };
 
   // CURRENT PAGE LOGO
@@ -45,7 +45,7 @@ const [offeringOpen, setOfferingOpen] = useState(false);
           
           {/* LOGO */}
           <a href="/" aria-label="Zynna Home" className="block">
-            <div className="h-25 w-50">
+            <div className="h-30 w-60">
               <img
                 src={currentLogo}
                 alt="Zynna"
