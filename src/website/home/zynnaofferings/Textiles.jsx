@@ -1,22 +1,89 @@
 import React , { useEffect } from "react";
-
+import { Link } from "react-router-dom";
 
 
 const internationalBrands = [
-  "Bini",
-  "Thevenon",
-  "Fabricut",
-  "Laguna",
-  "Pik",
-  "DZ Italia",
-  "Linder",
-  "Anaasa",
-   "Rumi Zara",
-  "Zynna Palettes",
-  "Linen Library",
-  "Fabric Library",
-  "Thread Stories",
-  "Print Stories",
+  {
+    name: "ALESSANDRO BINI",
+    country: "Italy",
+    link: "https://www.alessandrobini.it"
+  },
+  {
+    name: "THEVENON",
+    country: "France",
+    link: "https://www.thevenon1908.com"
+  },
+  {
+    name: "LASUNA",
+    country: "Hungary",
+    link: "https://www.lasuna.com"
+  },
+  {
+    name: "FABRICUT",
+    country: "USA",
+    logo: "https://res.cloudinary.com/dbkji7rbd/image/upload/v1781084388/WhatsApp_Image_2026-06-09_at_18.36.14_1_wu4mlm.jpg",
+    link: "#",
+  },
+  {
+    name: "PIK",
+    country: "Poland",
+    link: "https://www.pik.com.pl"
+  },
+  {
+    name: "DZ",
+    country: "Italy",
+    link: "#"
+  },
+  {
+    name: "LINDER",
+    country: "France",
+    link: "https://www.linder.fr"
+  },
+  {
+    name: "ANASSA",
+    country: "Greece",
+    link: "https://www.anassatea.com"
+  },
+  {
+    name: "SARLAS",
+    country: "Japan",
+    link: "#"
+  }
+];
+
+const homegrownBrands = [
+  {
+    name: "RUMI ZARA",
+    link: "#"
+  },
+  {
+    name: "PALLETS",
+    link: "#"
+  },
+  {
+    name: "LINEN LIBRARY",
+    link: "#"
+  },
+  {
+    name: "THRED STORY",
+    link: "#"
+  },
+  {
+    name: "PRINT STORY",
+    link: "#"
+  },
+  {
+    name: "MAISON STORY",
+    link: "#"
+  },
+  {
+    name: "CHRISTIANO TESSUTI",
+    link: "#"
+  },
+  {
+    name: "AZNAR",
+    link: "#"
+  }
 ];
 
 
@@ -29,6 +96,8 @@ const banners = [
   
   },
 ];
+
+
 
 const Textiles = () => {
 
@@ -96,55 +165,83 @@ const Textiles = () => {
           </div>
         </div>
 
-        {/* International Brands */}
-        <div className="py-14 md:py-20 border-b border-neutral-200">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 items-start">
-            <div className="lg:col-span-4">
-              
+  {/* Brands at Zynna */}
+<div className="py-14 md:py-20 border-b border-neutral-200">
+  <div className="text-center mb-14">
+    <h2 className="font-serif text-[2rem] md:text-[3rem] text-neutral-900">
+      Brands at Zynna
+    </h2>
+  </div>
 
-              <h2 className="font-serif text-[1.8rem] sm:text-[2.2rem] md:text-[2.8rem] leading-tight">
-                Brands at Zynna
-              </h2>
-            </div>
+ {/* International Brands */}
+<div className="mb-20">
+  <h3 className="font-serif text-[1.6rem] md:text-[2rem] mb-4 text-neutral-900">
+    International Editions
+  </h3>
 
-            <div className="lg:col-span-8">
-              <p className="text-[15px] sm:text-base md:text-[17px] leading-8 text-neutral-700">
-                Zynna Textiles represents some of the most respected
-                international textile houses, known globally for their design
-                heritage, innovation, and quality standards:
-              </p>
-                <p className="text-[15px] sm:text-base md:text-[17px] leading-8 text-neutral-700">
-                Alongside international collections, Zynna Textiles proudly
-                showcases thoughtfully developed homegrown brands that reflect
-                contemporary design, material honesty, and craftsmanship:
-              </p>
+  <p className="text-neutral-700 leading-8 mb-10 max-w-4xl">
+    Zynna Textiles represents some of the world's most respected textile
+    houses, bringing global design heritage, innovation, and exceptional
+    craftsmanship.
+  </p>
 
-              <div className="mt-10 border-t border-neutral-200 pt-8">
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-y-5 gap-x-10">
-                  {internationalBrands.map((brand, index) => (
-                    <div
-                      key={index}
-                      className="flex items-center gap-4 pb-4 border-b border-neutral-100"
-                    >
-                      <span className="text-[11px] sm:text-xs tracking-[0.22em] uppercase text-neutral-400 min-w-[34px]">
-                        {String(index + 1).padStart(2, "0")}
-                      </span>
-                      <span className="font-serif text-[1.15rem] sm:text-[1.3rem] md:text-[1.45rem] tracking-[0.01em] text-neutral-900">
-                        {brand}
-                      </span>
-                    </div>
-                  ))}
-                </div>
-              </div>
+  <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+    {internationalBrands.map((brand, index) => (
+    <a
+  key={index}
+  href={brand.link}
+  target="_blank"
+  rel="noopener noreferrer"
+  className="border border-neutral-200 rounded-xl p-6 text-center hover:shadow-md transition duration-300"
+>
+  <img
+    src={brand.logo}
+    alt={brand.name}
+    className="h-16 w-auto mx-auto mb-4 object-contain"
+  />
 
-              <p className="mt-10 text-[15px] sm:text-base md:text-[17px] leading-8 text-neutral-700">
-                These brands bring global design sensibilities and technical
-                expertise, offering fabrics that meet international standards of
-                quality and performance.
-              </p>
-            </div>
-          </div>
-        </div>
+  <h4 className="font-serif text-lg md:text-xl text-neutral-900">
+    {brand.name}
+  </h4>
+
+  <p className="text-sm text-neutral-500 mt-2">
+    {brand.country}
+  </p>
+</a>
+    ))}
+  </div>
+</div>
+
+{/* Homegrown Brands */}
+<div>
+  <h3 className="font-serif text-[1.6rem] md:text-[2rem] mb-4 text-neutral-900">
+    Homegrown Editions
+  </h3>
+
+  <p className="text-neutral-700 leading-8 mb-10 max-w-4xl">
+    Alongside international collections, Zynna proudly showcases
+    thoughtfully developed homegrown brands that celebrate contemporary
+    design, craftsmanship, and material excellence.
+  </p>
+
+  <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+    {homegrownBrands.map((brand, index) => (
+      <a
+        key={index}
+        href={brand.link}
+        target="_blank"
+        rel="noopener noreferrer"
+        className="border border-neutral-200 rounded-xl p-6 text-center hover:shadow-md transition duration-300"
+      >
+        <h4 className="font-serif text-lg md:text-xl text-neutral-900">
+          {brand.name}
+        </h4>
+      </a>
+    ))}
+  </div>
+</div>
+
+</div>
 
         {/* Partner Section */}
         <div className="pt-14 md:pt-20">

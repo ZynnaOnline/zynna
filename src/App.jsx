@@ -23,6 +23,7 @@ import Apply from "./website/form/Apply";
 
 import Journey from "./website/home/aboutus/Journey";
 import Vision from "./website/home/aboutus/Vision";
+import Leadership from "./website/home/aboutus/Leadership"
 
 const ScrollToTop = () => {
   const { pathname } = useLocation();
@@ -78,8 +79,9 @@ const AppContent = () => {
             <Route path="/rsd" element={<RSD />} />
             <Route path="/career" element={<Career />} />
             <Route path="/apply" element={<Apply />} />
-             <Route path="/about/journey" element={<Journey />} />
-              <Route path="/about/vision" element={<Vision  />} />
+            <Route path="/about/journey" element={<Journey />} />
+            <Route path="/about/leadership" element={<Leadership  />} />
+           
           </Routes>
         </main>
 
