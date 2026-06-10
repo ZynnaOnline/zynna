@@ -11,7 +11,8 @@ const internationalBrands = [
   {
     name: "THEVENON",
     country: "France",
-    link: "https://www.thevenon1908.com"
+    logo: "https://res.cloudinary.com/dbkji7rbd/image/upload/v1781089281/WhatsApp_Image_2026-05-26_at_17.01.54_g9qclk.jpg",
+    link:"#",
   },
   {
     name: "LASUNA",
@@ -27,27 +28,32 @@ const internationalBrands = [
   {
     name: "PIK",
     country: "Poland",
-    link: "https://www.pik.com.pl"
+    logo: "https://res.cloudinary.com/dbkji7rbd/image/upload/v1781089273/Pik_coll_logo_variant_jjczxz.png",
+    link:"#",
   },
   {
     name: "DZ",
     country: "Italy",
-    link: "#"
+    logo:"https://res.cloudinary.com/dbkji7rbd/image/upload/v1781089613/dz_logo_n18vfr.png",
+    link: "#",
   },
   {
     name: "LINDER",
     country: "France",
-    link: "https://www.linder.fr"
+    logo:"https://res.cloudinary.com/dbkji7rbd/image/upload/v1781089280/WhatsApp_Image_2026-05-26_at_15.20.40_ndqvwm.jpg",
+    link:"#",
   },
   {
     name: "ANASSA",
     country: "Greece",
-    link: "https://www.anassatea.com"
+    logo: "https://res.cloudinary.com/dbkji7rbd/image/upload/v1781089273/WhatsApp_Image_2026-05-26_at_15.20.40_1_wpei0u.jpg",
+    link:"#",
   },
   {
     name: "SARLAS",
     country: "Japan",
-    link: "#"
+    logo: "https://res.cloudinary.com/dbkji7rbd/image/upload/v1781089273/WhatsApp_Image_2026-05-25_at_18.42.55_ytbp1t.jpg",
+    link:"#",
   }
 ];
 
@@ -197,7 +203,7 @@ const Textiles = () => {
   <img
     src={brand.logo}
     alt={brand.name}
-    className="h-16 w-auto mx-auto mb-4 object-contain"
+    className="h-16 w-auto mx-auto mb-4 object-contain bg-[#6f232a]"
   />
 
   <h4 className="font-serif text-lg md:text-xl text-neutral-900">
