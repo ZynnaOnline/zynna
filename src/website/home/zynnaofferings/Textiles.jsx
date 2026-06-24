@@ -7,93 +7,94 @@ const internationalBrands = [
 
     country: "Italy",
     logo: "https://res.cloudinary.com/dbkji7rbd/image/upload/v1782128602/WhatsApp_Image_2026-06-11_at_13.58.23_lhguog.jpg",
-    link: "#",
+   
   },
   {
 
     country: "France",
     logo: "https://res.cloudinary.com/dbkji7rbd/image/upload/v1781089281/WhatsApp_Image_2026-05-26_at_17.01.54_g9qclk.jpg",
-    link: "#",
+  
   },
   {
-    name: "LASUNA",
+  
     country: "Hungary",
-    link: "https://www.lasuna.com"
+    logo: "https://res.cloudinary.com/dbkji7rbd/image/upload/v1782286501/1_ecwt02.jpg",
+   
   },
   {
-    name: "FABRICUT",
+    
     country: "USA",
-    logo: "https://res.cloudinary.com/dbkji7rbd/image/upload/v1781084388/WhatsApp_Image_2026-06-09_at_18.36.14_1_wu4mlm.jpg",
-    link: "#",
+    logo: "https://res.cloudinary.com/dbkji7rbd/image/upload/v1782286501/2_nqzerl.jpg",
+   
   },
   {
-    name: "PIK",
+ 
     country: "Poland",
-    logo: "https://res.cloudinary.com/dbkji7rbd/image/upload/v1781089273/Pik_coll_logo_variant_jjczxz.png",
-    link: "#",
+    logo: "https://res.cloudinary.com/dbkji7rbd/image/upload/v1782286502/3_mmynr0.jpg",
+    
   },
   {
-    name: "DZ",
+  
     country: "Italy",
-    logo: "https://res.cloudinary.com/dbkji7rbd/image/upload/v1781089613/dz_logo_n18vfr.png",
-    link: "#",
+    logo: "https://res.cloudinary.com/dbkji7rbd/image/upload/v1782286506/11_d6zyy0.jpg",
+    
   },
   {
-    name: "LINDER",
+  
     country: "France",
     logo: "https://res.cloudinary.com/dbkji7rbd/image/upload/v1781089280/WhatsApp_Image_2026-05-26_at_15.20.40_ndqvwm.jpg",
-    link: "#",
+   
   },
   {
-    name: "ANASSA",
+  
     country: "Greece",
-    logo: "https://res.cloudinary.com/dbkji7rbd/image/upload/v1781089273/WhatsApp_Image_2026-05-26_at_15.20.40_1_wpei0u.jpg",
-    link: "#",
+    logo: "https://res.cloudinary.com/dbkji7rbd/image/upload/v1782286502/5_nlx6wc.jpg",
+    
   },
   {
-    name: "SARLAS",
+  
     country: "Japan",
-    logo: "https://res.cloudinary.com/dbkji7rbd/image/upload/v1781089273/WhatsApp_Image_2026-05-25_at_18.42.55_ytbp1t.jpg",
-    link: "#",
+    logo: "https://res.cloudinary.com/dbkji7rbd/image/upload/v1782286502/4_thy5ff.jpg",
+   
   }
 ];
 
 const homegrownBrands = [
   {
     name: "RUMI ZARA",
-    logo: "https://res.cloudinary.com/dbkji7rbd/image/upload/v1781074612/Print_Stories_black_logo_chiw9s.png",
-    link: "#"
+    logo: "https://res.cloudinary.com/dbkji7rbd/image/upload/v1782286502/6_ujwbrq.jpg",
+    
   },
   {
     name: "PALLETS",
-    link: "#"
+    logo: "https://res.cloudinary.com/dbkji7rbd/image/upload/v1782286506/10_xajh3q.jpg",
   },
   {
     name: "LINEN LIBRARY",
-    link: "#"
+    logo: "https://res.cloudinary.com/dbkji7rbd/image/upload/v1782286503/7_djhrwo.jpg"
   },
   {
     name: "THRED STORY",
     logo: "https://res.cloudinary.com/dbkji7rbd/image/upload/v1781074611/Thread_Stories_black_logo_xox24s.png",
-    link: "#"
+   
   },
   {
     name: "PRINT STORY",
     logo: "https://res.cloudinary.com/dbkji7rbd/image/upload/v1781074612/Print_Stories_black_logo_chiw9s.png",
-    link: "#"
+  
   },
   {
     name: "MAISON STORY",
     logo: "https://res.cloudinary.com/dbkji7rbd/image/upload/v1781074612/Maison_Stories_black_logo_kbtelg.png",
-    link: "#"
+    
   },
   {
     name: "CHRISTIANO TESSUTI",
-    link: "#"
+    logo: "https://res.cloudinary.com/dbkji7rbd/image/upload/v1782286505/8_khrgxw.jpg",
   },
   {
     name: "AZNAR",
-    link: "#"
+    logo: "https://res.cloudinary.com/dbkji7rbd/image/upload/v1782286506/9_v2mo5h.jpg",
   }
 ];
 
@@ -196,14 +197,14 @@ const Textiles = () => {
                 craftsmanship.
               </p>
 
-              <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+              <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-5">
                 {internationalBrands.map((brand, index) => (
                   <a
                     key={index}
                     href={brand.link}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="border border-neutral-200 rounded-xl p-6 text-center hover:shadow-md transition duration-300"
+                    className="border border-neutral-200 rounded-xl p-7 text-center hover:shadow-md transition duration-300"
                   >
                     <img
                       src={brand.logo}
@@ -236,7 +237,7 @@ const Textiles = () => {
               </p>
 
              
-              <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+              <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-5">
                 {homegrownBrands.map((brand, index) => (
                   <a
                     key={index}
