@@ -11,40 +11,97 @@ const Vision = () => {
 
   return (
     <div className="bg-white min-h-screen">
+
+      {/* The Vision */}
+      <div className="max-w-7xl mx-auto px-6 md:px-10">
+        <div className="mb-10">
+
+          <p className="uppercase tracking-[4px] text-[#6f232a] text-sm font-medium">
+            The Vision
+          </p>
+
+          <div className="w-20 h-[2px] bg-[#6f232a] mt-4"></div>
+        </div>
+
+        <div className="space-y-8 text-gray-700 leading-8 text-base md:text-lg">
+          <p>
+            <span className="font-semibold text-[#6f232a]">
+              Shaping the Future of Beautiful Living
+            </span>
+            <br />
+            Since <span className="font-semibold">1970</span>, Zynna has pursued one
+            clear vision—to transform spaces through exceptional fabrics, expert
+            craftsmanship, and uncompromising quality. What began as a
+            family-owned heritage furnishing store has evolved into a complete
+            luxury furnishing network serving homes, hospitality, commercial
+            projects, and design professionals.
+          </p>
+
+          <p>
+            Today, every stage of the journey is managed in-house—from sourcing
+            exclusive fabrics across the world and creating bespoke window
+            treatments to executing large-scale commercial projects and curating
+            premium home décor collections. This integrated approach allows us to
+            maintain complete control over quality, precision, and consistency in
+            every project.
+          </p>
+
+          <p>
+            For us, luxury is never about following temporary trends. It is about
+            creating timeless furnishings that combine beauty, functionality, and
+            durability—pieces designed to enrich spaces and remain relevant for
+            generations.
+          </p>
+
+          <p>
+            Looking ahead, Zynna is committed to shaping the future of the
+            furnishing industry through contemporary design, responsible growth,
+            and continuous innovation while preserving the traditional
+            craftsmanship that defines our heritage. Our ambition is to expand our
+            global presence and remain the preferred choice for homeowners,
+            architects, interior designers, developers, and luxury hospitality
+            brands seeking lasting comfort, elegance, and character.
+          </p>
+        </div>
+      </div>
+
+
+
       {/* Hero Section */}
       <section className="relative overflow-hidden">
         <div className="max-w-7xl mx-auto px-6 md:px-10 py-20 md:py-32">
-          
+
           <div className="max-w-7xl mx-auto px-6 md:px-10">
-  <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-8 md:gap-16">
-    
-    {/* Left Side */}
-    <div className="md:w-1/3">
-      <p className="uppercase tracking-[6px] text-xl md:text-4xl text-[#6f232a] font-medium">
-        Our Vision
-      </p>
+            <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-8 md:gap-16">
 
-      <div className="w-20 h-[2px] bg-[#6f232a] mt-4"></div>
-    </div>
+              {/* Left Side */}
+              <div className="md:w-1/3">
+                <p className="uppercase tracking-[6px] text-xl md:text-4xl text-[#6f232a] font-medium">
+                  Our Vision
+                </p>
 
-    {/* Right Side */}
-    <div className="md:w-3/5">
-      <h1 className="text-3xl md:text-5xl lg:text-6xl font-light text-[#6f232a] leading-tight">
-        Shaping the Future of
-        <br />
-        Premium Furnishing
-      </h1>
-    </div>
+                <div className="w-20 h-[2px] bg-[#6f232a] mt-4"></div>
+              </div>
 
-  </div>
-</div>
+              {/* Right Side */}
+              <div className="md:w-3/2">
+                <h1 className="text-3xl md:text-5xl lg:text-6xl font-light text-[#6f232a] leading-tight">
+                  Shaping the Future of  Premium Furnishing
+                  
+           
+                </h1>
+              </div>
+
+            </div>
+          </div>
 
         </div>
       </section>
 
+
       {/* Vision Statement */}
       <section className="pb-16 md:pb-24">
-        <div className="max-w-5xl mx-auto px-6 md:px-10">
+        <div className="max-w-7xl mx-auto px-6 md:px-10">
           <div className="bg-[#faf8f6] border border-[#efe7e2] p-8 md:p-14 rounded-sm">
             <p className="text-lg md:text-xl leading-9 text-gray-700 mb-8">
               At <span className="font-semibold text-[#6f232a]">Zynna</span>,
