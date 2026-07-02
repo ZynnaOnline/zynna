@@ -19,7 +19,7 @@ import Home from "./website/home/zynnaofferings/Home";
 import RSD from "./website/RSD";
 import Affiliate from "./website/home/zynnaofferings/Affiliate";
 import Career from "./website/Career";
-import Apply from "./website/form/Apply";
+import Apply from "./component/Apply";
 
 import Journey from "./website/home/aboutus/Journey";
 import Vision from "./website/home/aboutus/Vision";

@@ -1,25 +1,60 @@
 import React, { useState } from "react";
+import axios from "axios";
+import Swal from "sweetalert2";
 
 const LeadForm = () => {
   const [open, setOpen] = useState(false);
 
-  const handleSubmit = (e) => {
+  const handleSubmit = async (e) => {
     e.preventDefault();
 
     const form = e.target;
 
-    const fullName = form.fullName.value.trim();
-    const email = form.email.value.trim();
-    const phone = form.phone.value.trim();
+    const data = {
+      fullName: form.fullName.value.trim(),
+      email: form.email.value.trim(),
+      phone: form.phone.value.trim(),
+      message: form.message.value.trim(),
+    };
 
-    if (!fullName || !email || !phone) {
-      alert("Please fill all required fields.");
+    if (!data.fullName || !data.email || !data.phone) {
+      Swal.fire({
+        icon: "warning",
+        title: "Missing Fields",
+        text: "Please fill all required fields",
+      });
       return;
     }
 
-    alert("Enquiry Submitted Successfully!");
-    form.reset();
-    setOpen(false);
+    try {
+      const res = await axios.post(
+        "http://localhost:5000/u1/contact",  
+        data
+      );
+
+      Swal.fire({
+        icon: "success",
+        title: "Success",
+        text: res.data.message || "Enquiry submitted successfully!",
+      });
+
+      form.reset();
+       setOpen(false); 
+  
+    } 
+      catch (error) {
+  console.log("FULL ERROR:", error);
+
+  Swal.fire({
+    icon: "error",
+    title: "Error",
+    text:
+      error.response?.data?.message ||
+      error.message ||
+      "Server error",
+  });
+}
+
   };
 
   return (
@@ -58,7 +93,7 @@ const LeadForm = () => {
                 <div>
 
                   <p className="text-[30px] tracking-[0.35em] uppercase text-[#6f232a]/70 mb-5">
-                    Zynna 
+                    Zynna
                   </p>
 
                   <h2 className="playfair text-[#111111] text-[30px] sm:text-[38px] lg:text-[52px] leading-[1.1] font-medium">
@@ -109,6 +144,8 @@ const LeadForm = () => {
                   </h3>
 
                 </div>
+
+
 
                 {/* FORM */}
                 <form onSubmit={handleSubmit} className="space-y-6">
