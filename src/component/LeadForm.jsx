@@ -1,6 +1,7 @@
 import React, { useState } from "react";
 import axios from "axios";
 import Swal from "sweetalert2";
+import { API } from "../../api"
 
 const LeadForm = () => {
   const [open, setOpen] = useState(false);
@@ -27,10 +28,7 @@ const LeadForm = () => {
     }
 
     try {
-      const res = await axios.post(
-        "http://localhost:5000/u1/contact",  
-        data
-      );
+      const res = await axios.post( API.contact,  data );
 
       Swal.fire({
         icon: "success",
