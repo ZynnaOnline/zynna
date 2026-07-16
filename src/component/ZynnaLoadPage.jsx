@@ -6,10 +6,10 @@ const ZynnaLoadPage = ({ onFinish }) => {
   const [currentIndex, setCurrentIndex] = useState(0);
 
   const images = [
-    "https://res.cloudinary.com/dbkji7rbd/image/upload/v1782472690/Gemini_Generated_Image_uxvl9fuxvl9fuxvl_pgxv0j.png",
-    "https://res.cloudinary.com/dbkji7rbd/image/upload/v1782472690/Gemini_Generated_Image_exaw47exaw47exaw_c4fjsc.png",
-    "https://res.cloudinary.com/dbkji7rbd/image/upload/v1782472690/Gemini_Generated_Image_lmpwizlmpwizlmpw_tl4bx0.png",
-    "https://res.cloudinary.com/dbkji7rbd/image/upload/v1782472689/Gemini_Generated_Image_3dec143dec143dec_wtztzr.png",
+    "https://res.cloudinary.com/dbkji7rbd/image/upload/v1784203280/Gemini_Generated_Image_uxvl9fuxvl9fuxvl_pgxv0j_oftkdg.png",
+    "https://res.cloudinary.com/dbkji7rbd/image/upload/v1784203280/Gemini_Generated_Image_exaw47exaw47exaw_c4fjsc_thl0ex.png",
+    "https://res.cloudinary.com/dbkji7rbd/image/upload/v1784203280/Gemini_Generated_Image_lmpwizlmpwizlmpw_tl4bx0_ihb7pk.png",
+    "https://res.cloudinary.com/dbkji7rbd/image/upload/v1784203280/Gemini_Generated_Image_3dec143dec143dec_wtztzr_fs1vu6.png",
   ];
 
   useEffect(() => {
