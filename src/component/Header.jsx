@@ -1,11 +1,18 @@
 import React, { useState } from "react";
 import { Link, useLocation } from "react-router-dom";
-import { FaBars, FaTimes, FaChevronDown } from "react-icons/fa";
+import {
+  FaBars,
+  FaTimes,
+  FaCalendarAlt,
+  FaMapMarkerAlt,
+  FaGlobe,
+  FaUser,
+  FaShoppingBag,
+  FaSearch,
+} from "react-icons/fa";
 
 const Header = () => {
   const [open, setOpen] = useState(false);
-  const [aboutOpen, setAboutOpen] = useState(false);
-const [offeringOpen, setOfferingOpen] = useState(false);
 
   // USELOCATION HERE
   const location = useLocation();
@@ -37,190 +44,311 @@ const [offeringOpen, setOfferingOpen] = useState(false);
   // CURRENT PAGE LOGO
   const currentLogo = logos[location.pathname] || logos["/"];
 
+  const menuItems = [
+    { name: "Why Zynna", path: "/about/vision" },
+    { name: "Portfolio", path: "/projects" },
+    { name: "Bespokes", path: "/bespokes" },
+    { name: "Curtains", path: "/curtains" },
+    { name: "Textiles", path: "/textiles" },
+    { name: "Homes", path: "/home" },
+    { name: "Commercial", path: "/commercial" },
+    { name: "Consultancy", path: "/consultancy" },
+    { name: "Blogs", path: "/blogs" },
+    { name: "Contact", path: "/contact" },
+  ];
+
   return (
     <>
       <header className="w-full bg-white text-[#832a32]">
-        {/* TOP BAR */}
-        <div className="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
-          
-          {/* LOGO */}
-          <a href="/" aria-label="Zynna Home" className="block">
-            <div className="h-30 w-60">
-              <img
-                src={currentLogo}
-                alt="Zynna"
-                className="h-full w-full object-contain"
-              />
-            </div>
-          </a>
 
-          {/* MENU BUTTON */}
-          <button
-            onClick={() => setOpen(true)}
-            aria-label="Open Menu"
-            className="flex items-center gap-3 text-lg hover:opacity-80"
-          >
-            <span className="tracking-wide">Menu</span>
-            <FaBars className="text-xl" />
-          </button>
+        {/* TOP BAR */}
+        <div className="w-full bg-[#faf9f5] border-b border-gray-200">
+          <div className="relative max-w-[1800px] mx-auto h-[40px] px-5 md:px-10 flex items-center justify-center">
+
+            <p className="text-[11px] sm:text-xs md:text-sm text-gray-500 tracking-wide text-center">
+              Get in touch with our Relationship Managers on
+              <span className="hidden sm:inline"> &nbsp;&nbsp; India </span>
+              <span className="font-medium text-gray-700">
+                +91 92255 55559
+              </span>
+
+              <span className="hidden sm:inline">
+                &nbsp;&nbsp;&nbsp; UAE{" "}
+              </span>
+
+              <span className="font-medium text-gray-700">
+                +971 55 709 3439
+              </span>
+            </p>
+
+            {/* CLOSE */}
+            <button
+              className="absolute right-4 md:right-6 top-1/2 -translate-y-1/2 text-gray-400 hover:text-gray-700 transition"
+              aria-label="Close"
+            >
+              <FaTimes className="text-sm" />
+            </button>
+          </div>
         </div>
 
-        {/* DIVIDER LINE */}
-        <div className="w-full h-px bg-white/40" />
+        {/* MAIN HEADER */}
+        <div className="w-full border-b border-gray-200">
+          <div className="max-w-[1800px] mx-auto h-[72px] md:h-[74px] px-5 md:px-10 flex items-center justify-between">
+
+            {/* LOGO */}
+            <Link to="/" aria-label="Zynna Home" className="block">
+              <div className="h-[55px] md:h-[62px] w-[150px] md:w-[190px]">
+                <img
+                  src={currentLogo}
+                  alt="Zynna"
+                  className="h-full w-full object-contain object-left"
+                />
+              </div>
+            </Link>
+
+            {/* RIGHT SIDE */}
+            <div className="flex items-center gap-4 md:gap-6">
+
+              {/* APPOINTMENT */}
+              <button
+                className="
+                  hidden sm:block
+                  bg-[#4d4d4d]
+                  text-white
+                  text-[10px] md:text-[11px]
+                  font-medium
+                  px-6 md:px-8
+                  py-3 md:py-3.5
+                  rounded-xl
+                  hover:bg-[#333]
+                  transition
+                  whitespace-nowrap
+                "
+              >
+                Request for Appointment
+              </button>
+
+              {/* CALENDAR */}
+              <button
+                className="hidden md:block text-gray-700 hover:text-black transition"
+                aria-label="Calendar"
+              >
+                <FaCalendarAlt className="text-xl" />
+              </button>
+
+              {/* LOCATION */}
+              <button
+                className="hidden md:block text-gray-700 hover:text-black transition"
+                aria-label="Location"
+              >
+                <FaMapMarkerAlt className="text-xl" />
+              </button>
+
+              {/* LANGUAGE */}
+              <button
+                className="hidden md:block text-gray-700 hover:text-black transition"
+                aria-label="Language"
+              >
+                <FaGlobe className="text-xl" />
+              </button>
+
+              {/* MOBILE MENU */}
+              <button
+                onClick={() => setOpen(true)}
+                className="md:hidden text-gray-700 hover:text-black transition"
+                aria-label="Open Menu"
+              >
+                <FaBars className="text-xl" />
+              </button>
+            </div>
+          </div>
+        </div>
+
+        {/* DESKTOP NAVIGATION */}
+        <div className="hidden md:block w-full border-b border-gray-200">
+          <div className="max-w-[1800px] mx-auto px-5 md:px-10">
+
+            <div className="min-h-[50px] flex items-center justify-between gap-6">
+
+              {/* SHOP */}
+              <Link
+                to="/"
+                className="
+                  text-[12px]
+                  tracking-wide
+                  text-gray-700
+                  hover:text-[#832a32]
+                  transition
+                  whitespace-nowrap
+                "
+              >
+                SHOP
+              </Link>
+
+              {/* NAV ITEMS */}
+              <nav className="flex items-center gap-5 lg:gap-7 xl:gap-8">
+
+                {menuItems.map((item) => (
+                  <Link
+                    key={item.name}
+                    to={item.path}
+                    className="
+                      text-[11px]
+                      lg:text-[12px]
+                      uppercase
+                      tracking-wide
+                      text-gray-700
+                      hover:text-[#832a32]
+                      transition
+                      whitespace-nowrap
+                    "
+                  >
+                    {item.name}
+                  </Link>
+                ))}
+
+              </nav>
+
+              {/* SEARCH + USER + BAG */}
+              <div className="flex items-center gap-4">
+
+                {/* SEARCH */}
+                <div className="hidden lg:flex items-center w-[165px] xl:w-[175px] h-[36px] border border-gray-500 rounded-full px-3">
+                  <FaSearch className="text-gray-600 text-sm mr-2" />
+
+                  <input
+                    type="text"
+                    placeholder="Search ..."
+                    className="
+                      w-full
+                      outline-none
+                      bg-transparent
+                      text-xs
+                      text-gray-700
+                      placeholder:text-gray-400
+                    "
+                  />
+                </div>
+
+                {/* USER */}
+                <button
+                  className="text-gray-600 hover:text-black transition"
+                  aria-label="Account"
+                >
+                  <FaUser className="text-lg" />
+                </button>
+
+                {/* BAG */}
+                <button
+                  className="text-gray-600 hover:text-black transition"
+                  aria-label="Shopping Bag"
+                >
+                  <FaShoppingBag className="text-lg" />
+                </button>
+
+              </div>
+            </div>
+          </div>
+        </div>
+
+        {/* MOBILE APPOINTMENT */}
+        <div className="md:hidden px-5 py-3 border-b border-gray-200">
+          <button
+            className="
+              w-full
+              bg-[#4d4d4d]
+              text-white
+              text-xs
+              font-medium
+              py-3
+              rounded-lg
+              hover:bg-[#333]
+              transition
+            "
+          >
+            Request for Appointment
+          </button>
+        </div>
       </header>
 
-      {/* SLIDE MENU */}
+      {/* MOBILE SLIDE MENU */}
       <nav
-        className={`fixed top-0 right-0 h-full w-64 bg-white text-[#832a32] z-50
-        transform transition-transform duration-300 ease-in-out
-        ${open ? "translate-x-0" : "translate-x-full"}`}
+        className={`
+          fixed
+          top-0
+          right-0
+          h-full
+          w-[300px]
+          max-w-[85vw]
+          bg-white
+          text-[#832a32]
+          z-50
+          shadow-2xl
+          transform
+          transition-transform
+          duration-300
+          ease-in-out
+          ${open ? "translate-x-0" : "translate-x-full"}
+        `}
         aria-label="Main Navigation"
       >
+
         {/* CLOSE */}
         <button
           onClick={() => setOpen(false)}
           aria-label="Close Menu"
-          className="absolute top-6 right-6 text-2xl hover:opacity-70"
+          className="
+            absolute
+            top-6
+            right-6
+            text-xl
+            text-gray-600
+            hover:text-black
+            transition
+          "
         >
           <FaTimes />
         </button>
 
-  
-         {/* MENU LINKS */}
-<ul className="mt-20 px-8 space-y-6 text-lg">
+        {/* MOBILE LOGO */}
+        <div className="px-7 pt-7">
+          <div className="h-[55px] w-[160px]">
+            <img
+              src={currentLogo}
+              alt="Zynna"
+              className="h-full w-full object-contain object-left"
+            />
+          </div>
+        </div>
 
-    {/* Zynna */}
-  <li className="border-b border-[#832a32]/10 pb-4">
-    <a
-      href="/"
-      className="text-xl font-medium hover:opacity-70 block"
-    >
-     Zynna
-    </a>
-  </li>
+        {/* MOBILE MENU LINKS */}
+        <ul className="mt-10 px-7 space-y-0">
 
-  {/* About Us */}
-  <li className="border-b border-[#832a32]/10 pb-4">
+          {menuItems.map((item) => (
+            <li
+              key={item.name}
+              className="border-b border-[#832a32]/10"
+            >
+              <Link
+                to={item.path}
+                onClick={() => setOpen(false)}
+                className="
+                  flex
+                  items-center
+                  justify-between
+                  py-5
+                  text-lg
+                  font-medium
+                  hover:opacity-70
+                  transition
+                "
+              >
+                <span>{item.name}</span>
+              </Link>
+            </li>
+          ))}
 
-    <button
-      onClick={() => setAboutOpen(!aboutOpen)}
-      className="w-full flex items-center justify-between text-xl font-medium"
-    >
-      <span>About Us</span>
-
-      <FaChevronDown
-        className={`transition-transform duration-300 ${
-          aboutOpen ? "rotate-180" : ""
-        }`}
-      />
-    </button>
-
-    <div
-      className={`overflow-hidden transition-all duration-500 ${
-        aboutOpen ? "max-h-60 mt-4" : "max-h-0"
-      }`}
-    >
-      <div className="pl-4 space-y-3 text-base text-[#832a32]/80">
-
-        <a href="/about/vision" className="block hover:opacity-70">
-          Our Vision
-        </a>
-
-        <a href="/about/journey" className="block hover:opacity-70">
-          Our Journey
-        </a>
-
-        <a href="/about/leadership" className="block hover:opacity-70">
-          Our Leadership
-        </a>
-
-      </div>
-    </div>
-
-  </li>
-
-  {/* OFFERINGS */}
-  <li className="border-b border-[#832a32]/10 pb-4">
-
-    <button
-      onClick={() => setOfferingOpen(!offeringOpen)}
-      className="w-full flex items-center justify-between text-xl font-medium"
-    >
-      <span>Zynna Offerings</span>
-
-      <FaChevronDown
-        className={`transition-transform duration-300 ${
-          offeringOpen ? "rotate-180" : ""
-        }`}
-      />
-    </button>
-
-    <div
-      className={`overflow-hidden transition-all duration-500 ${
-        offeringOpen ? "max-h-60 mt-4" : "max-h-0"
-      }`}
-    >
-      <div className="pl-4 space-y-3 text-base text-[#832a32]/80">
-
-        <a href="/curtains" className="block hover:opacity-70">
-          Curtains
-        </a>
-
-        <a href="/textiles" className="block hover:opacity-70">
-          Textiles
-        </a>
-
-        <a href="/projects" className="block hover:opacity-70">
-          Projects
-        </a>
-
-        <a href="/home" className="block hover:opacity-70">
-          Home
-        </a>
-
-        <a href="/affiliate" className="block hover:opacity-70">
-          Affiliate
-        </a>
-
-      </div>
-    </div>
-
-  </li>
-
-  {/* RSD */}
-  <li className="border-b border-[#832a32]/10 pb-4">
-    <a
-      href="/rsd"
-      className="text-xl font-medium hover:opacity-70 block"
-    >
-      RSD
-    </a>
-  </li>
-
-  {/* MEDIA */}
-  <li className="border-b border-[#832a32]/10 pb-4">
-    <a
-      href="/media"
-      className="text-xl font-medium hover:opacity-70 block"
-    >
-      Media
-    </a>
-  </li>
-
-  {/* CAREER */}
-  <li>
-    <a
-      href="/career"
-      className="text-xl font-medium hover:opacity-70 block"
-    >
-      Career
-    </a>
-  </li>
-
-</ul>
-
-
-
+        </ul>
       </nav>
 
       {/* OVERLAY */}
