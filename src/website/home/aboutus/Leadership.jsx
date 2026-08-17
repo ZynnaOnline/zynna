@@ -37,74 +37,122 @@ const Leadership = () => {
   ];
 
   return (
-    <div className="bg-white">
+    <main className="bg-[#faf9f5] text-[#4b4b4b]">
+
       {/* Hero Banner */}
-      <section>
+      <section className="w-full border-b border-[#d3d1ca]">
         <picture>
           <source media="(max-width:768px)" srcSet={mobileBanner} />
+
           <img
             src={desktopBanner}
             alt="Leadership"
-            className="w-full h-[60vh] md:h-[85vh] object-cover"
+            className="w-full h-[58vh] sm:h-[68vh] md:h-[82vh] object-cover block"
           />
         </picture>
       </section>
 
       {/* Leadership Section */}
-      <section className="py-16 md:py-24">
-        <div className="max-w-7xl mx-auto px-5 md:px-8 lg:px-10">
-          <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-8">
+      <section className="bg-[#faf9f5]">
+
+        <div className="max-w-7xl mx-auto px-6 sm:px-10 md:px-16 py-20 md:py-28">
+
+          {/* Section Heading */}
+          <div className="text-center max-w-3xl mx-auto mb-16 md:mb-20">
+
+            <p className="text-[11px] md:text-xs tracking-[0.28em] uppercase text-[#666] mb-6">
+              LEADERSHIP
+            </p>
+
+            <h1 className="font-serif text-4xl sm:text-5xl md:text-6xl font-normal text-[#454545] leading-tight">
+              Our Leadership
+            </h1>
+
+            <div className="w-16 h-px bg-[#777] mx-auto mt-8" />
+
+          </div>
+
+          {/* Leaders Grid */}
+          <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 border-t border-l border-[#c9c8c2]">
+
             {leaders.map((leader, index) => (
-              <div
+              <article
                 key={index}
-                className="bg-white border border-neutral-200 overflow-hidden hover:shadow-xl transition-all duration-500"
+                className="group bg-[#faf9f5] border-r border-b border-[#c9c8c2] overflow-hidden transition-colors duration-500 hover:bg-[#f1efe8]"
               >
-                <div className="overflow-hidden">
+
+                {/* Image */}
+                <div className="overflow-hidden bg-[#e8e5dc]">
                   <img
                     src={leader.image}
                     alt={leader.name}
-                    className="w-full h-[380px] md:h-[450px] object-cover hover:scale-105 transition duration-700"
+                    className="w-full h-[420px] sm:h-[470px] md:h-[500px] object-cover block transition-transform duration-700 ease-out group-hover:scale-[1.025]"
                   />
                 </div>
 
-                <div className="p-6 md:p-8">
-                  <h3 className="text-2xl font-medium text-black mb-2">
+                {/* Content */}
+                <div className="p-7 sm:p-9 md:p-10">
+
+                  {/* Number */}
+                  <div className="flex items-center justify-between mb-8">
+
+                    <span className="text-xs tracking-[0.18em] text-[#777]">
+                      0{index + 1}
+                    </span>
+
+                    <span className="text-lg text-[#777]">
+                      →
+                    </span>
+
+                  </div>
+
+                  <h3 className="font-serif text-2xl md:text-3xl font-normal text-[#454545] mb-3">
                     {leader.name}
                   </h3>
 
-                  <p className="text-neutral-500 mb-5 text-sm uppercase tracking-wide">
+                  <p className="text-[11px] md:text-xs uppercase tracking-[0.16em] text-[#777] mb-7">
                     {leader.role}
                   </p>
 
-                  <p className="text-neutral-700 leading-7">
-                    {expandedCard === index
-                      ? leader.description
-                      : `${leader.description.slice(0, 150)}${
-                          leader.description.length > 150 ? "..." : ""
-                        }`}
-                  </p>
+                  <div className="border-t border-[#d1d0ca] pt-6">
 
-                  {leader.description.length > 150 && (
-                    <button
-                      onClick={() =>
-                        setExpandedCard(
-                          expandedCard === index ? null : index
-                        )
-                      }
-                      className="mt-3 text-black font-medium hover:underline transition"
-                    >
+                    <p className="text-sm md:text-[15px] leading-7 text-[#626262]">
                       {expandedCard === index
-                        ? "Read Less"
-                        : "Read More"}
-                    </button>
-                  )}
+                        ? leader.description
+                        : `${leader.description.slice(0, 150)}${
+                            leader.description.length > 150 ? "..." : ""
+                          }`}
+                    </p>
+
+                    {leader.description.length > 150 && (
+                      <button
+                        onClick={() =>
+                          setExpandedCard(
+                            expandedCard === index ? null : index
+                          )
+                        }
+                        className="mt-6 inline-flex items-center gap-3 text-[11px] md:text-xs uppercase tracking-[0.16em] text-[#454545] border-b border-[#777] pb-1 hover:text-[#777] transition-colors duration-300"
+                      >
+                        {expandedCard === index
+                          ? "Read Less"
+                          : "Read More"}
+
+                        <span className="text-sm">
+                          {expandedCard === index ? "↑" : "→"}
+                        </span>
+                      </button>
+                    )}
+
+                  </div>
                 </div>
-              </div>
+              </article>
             ))}
+
           </div>
         </div>
       </section>
-    </div>
+
+    </main>
   );
 };
 

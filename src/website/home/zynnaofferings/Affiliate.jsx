@@ -1,5 +1,4 @@
-import React , { useEffect } from "react";
-
+import React, { useEffect } from "react";
 
 const affiliateTiers = [
   {
@@ -43,33 +42,34 @@ const partnerTypes = [
   "Furniture & home décor retailers",
   "Entrepreneurs looking to enter the luxury segment",
 ];
+
 const banners = [
   {
     desktopImage:
       "https://res.cloudinary.com/dbkji7rbd/image/upload/v1777273878/zynna_affililate_2_ddxe5m.png",
     mobileImage:
       "https://res.cloudinary.com/dbkji7rbd/image/upload/v1777273873/Affiliate_m_size_baentq.png",
-   
   },
 ];
 
 const Affiliate = () => {
-
   useEffect(() => {
-  window.scrollTo(0, 0);
-}, []);
-    
+    window.scrollTo(0, 0);
+  }, []);
+
   return (
     <>
-    
-   <section className="w-full h-[80vh] sm:h-[65vh] md:h-[70vh] lg:h-[95vh] overflow-hidden bg-black">
-        <div className="w-full h-full relative">
+    <section>
+      {/* HERO BANNER */}
+      <section className="w-full bg-black overflow-hidden">
+        <div className="relative w-full h-[70vh] sm:h-[72vh] md:h-[78vh] lg:h-[92vh]">
           {banners.map((item, index) => (
-            <picture key={index}>
+            <picture key={index} className="block w-full h-full">
               <source
                 media="(max-width: 768px)"
                 srcSet={item.mobileImage}
               />
+
               <img
                 src={item.desktopImage}
                 alt="Affiliate Banner"
@@ -79,157 +79,281 @@ const Affiliate = () => {
           ))}
         </div>
       </section>
-      
-    <section className="w-full bg-white text-black">
-      <div className="max-w-7xl mx-auto px-5 sm:px-8 md:px-12 lg:px-16 xl:px-20 py-14 sm:py-16 md:py-20 lg:py-24">
-        {/* Intro */}
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 border-b border-neutral-200 pb-14 md:pb-20">
-          <div className="lg:col-span-4">
-            <p className="text-[11px] sm:text-xs uppercase tracking-[0.28em] text-neutral-500 mb-4">
-              Zynna Affiliate
-            </p>
 
-            <h1 className="font-serif text-[2rem] sm:text-[2.5rem] md:text-[3rem] lg:text-[3.7rem] leading-[1.02] tracking-tight">
-              Zynna Affiliate
-            </h1>
-          </div>
+      {/* MAIN CONTENT */}
+      <div className="bg-white text-[#1a1a1a]">
+        <div className="max-w-[1280px] mx-auto px-5 sm:px-6 md:px-10 lg:px-16">
+          
+          {/* INTRO */}
+          <section className="py-16 md:py-20 lg:py-24 border-b border-[#e7e1d8]">
+            <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-20 items-start">
 
-          <div className="lg:col-span-8">
-            <p className="text-[15px] sm:text-base md:text-[17px] leading-8 text-neutral-700">
-              Zynna Affiliate is the growth and expansion arm of the Zynna
-              ecosystem, designed to scale the brand’s presence through a
-              capital-efficient and partnership-driven model.
-            </p>
-
-            <p className="mt-6 text-[15px] sm:text-base md:text-[17px] leading-8 text-neutral-700">
-              Built on a strategic three-tier structure, it includes exclusive
-              brand outlets through franchise partnerships, white-label
-              manufacturing support for independent designers and emerging
-              brands, and shop-in-shop integrations within high-traffic
-              furniture and décor stores.
-            </p>
-
-            <p className="mt-6 text-[15px] sm:text-base md:text-[17px] leading-8 text-neutral-700">
-              Through this flexible and scalable approach, Zynna Affiliate
-              extends the brand’s reach while maintaining design integrity,
-              operational efficiency, and a consistent luxury experience across
-              markets.
-            </p>
-          </div>
-        </div>
-
-        {/* Our 3-Tier Affiliate Model */}
-        <div className="py-14 md:py-20 border-b border-neutral-200">
-          <div className="max-w-4xl mb-10 md:mb-14">
-            <p className="text-[11px] sm:text-xs uppercase tracking-[0.28em] text-neutral-500 mb-4">
-              Our 3-Tier Affiliate Model
-            </p>
-
-            <h2 className="font-serif text-[1.8rem] sm:text-[2.2rem] md:text-[2.8rem] leading-tight">
-              Our 3-Tier Affiliate Model
-            </h2>
-          </div>
-
-          <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-10 xl:gap-8">
-            {affiliateTiers.map((tier, index) => (
-              <div
-                key={tier.number}
-                className={`relative pt-6 ${
-                  index !== 0 ? "xl:border-l xl:border-neutral-200 xl:pl-8" : ""
-                }`}
-              >
-                <div className="w-12 h-[1px] bg-neutral-300 mb-6" />
-
-                <span className="block font-serif text-[1.4rem] sm:text-[1.6rem] md:text-[1.8rem] text-neutral-300 leading-none">
-                  {tier.number}
-                </span>
-
-                <h3 className="mt-5 font-serif text-[1.2rem] sm:text-[1.35rem] md:text-[1.55rem] leading-tight text-neutral-900">
-                  {tier.title}
-                </h3>
-
-                <p className="mt-5 text-[15px] sm:text-base leading-8 text-neutral-700">
-                  {tier.intro}
+              <div className="lg:col-span-5">
+                <p className="uppercase tracking-[0.24em] text-[11px] text-[#7f7466] mb-5">
+                  Zynna Affiliate
                 </p>
 
-                <div className="mt-6 space-y-4">
-                  {tier.points.map((point, pointIndex) => (
-                    <div key={pointIndex} className="flex items-start gap-3">
-                      <span className="mt-[11px] h-[4px] w-[4px] rounded-full bg-neutral-400 shrink-0" />
-                      <p className="text-[14px] sm:text-[15px] leading-7 text-neutral-700">
-                        {point}
-                      </p>
+                <h1 className="text-[40px] sm:text-[48px] md:text-[60px] lg:text-[68px] font-light leading-[1.02] tracking-[-0.03em]">
+                  Zynna Affiliate
+                </h1>
+              </div>
+
+              <div className="lg:col-span-7">
+                <p className="text-[16px] md:text-[18px] leading-[1.9] text-[#3f3f3f] max-w-3xl">
+                  Zynna Affiliate is the growth and expansion arm of the Zynna
+                  ecosystem, designed to scale the brand’s presence through a
+                  capital-efficient and partnership-driven model.
+                </p>
+
+                <p className="mt-7 text-[16px] md:text-[18px] leading-[1.9] text-[#3f3f3f] max-w-3xl">
+                  Built on a strategic three-tier structure, it includes exclusive
+                  brand outlets through franchise partnerships, white-label
+                  manufacturing support for independent designers and emerging
+                  brands, and shop-in-shop integrations within high-traffic
+                  furniture and décor stores.
+                </p>
+
+                <p className="mt-7 text-[16px] md:text-[18px] leading-[1.9] text-[#3f3f3f] max-w-3xl">
+                  Through this flexible and scalable approach, Zynna Affiliate
+                  extends the brand’s reach while maintaining design integrity,
+                  operational efficiency, and a consistent luxury experience across
+                  markets.
+                </p>
+              </div>
+
+            </div>
+          </section>
+                  {/* OUR 3-TIER AFFILIATE MODEL */}
+        <section className="border-b border-[#e7e1d8] py-16 md:py-24">
+
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16">
+
+            {/* SECTION TITLE */}
+            <div className="lg:col-span-4 lg:sticky lg:top-32 self-start">
+
+              <p className="uppercase tracking-[0.24em] text-[11px] text-[#7f7466] mb-5">
+                Our 3-Tier Affiliate Model
+              </p>
+
+              <h2 className="text-[32px] sm:text-[40px] md:text-[48px] lg:text-[52px] font-light leading-[1.08] tracking-[-0.02em]">
+                Our 3-Tier Affiliate Model
+              </h2>
+
+            </div>
+
+            {/* TIERS */}
+            <div className="lg:col-span-8">
+
+              <div className="space-y-0">
+
+                {affiliateTiers.map((tier, index) => (
+
+                  <div
+                    key={tier.number}
+                    className={`
+                      relative py-10 md:py-14
+                      ${
+                        index !== affiliateTiers.length - 1
+                          ? "border-b border-[#e7e1d8]"
+                          : ""
+                      }
+                    `}
+                  >
+
+                    {/* NUMBER */}
+                    <div className="flex items-start gap-5 md:gap-8">
+
+                      <span className="text-[12px] tracking-[0.2em] text-[#9a8f80] pt-2 shrink-0">
+                        {tier.number}
+                      </span>
+
+                      <div className="flex-1">
+
+                        {/* TITLE */}
+                        <h3 className="text-[25px] sm:text-[29px] md:text-[34px] font-light leading-[1.15] text-[#1f1f1f]">
+                          {tier.title}
+                        </h3>
+
+                        {/* INTRO */}
+                        <p className="mt-5 text-[15px] sm:text-[16px] md:text-[17px] leading-[1.9] text-[#4b4b4b] max-w-2xl">
+                          {tier.intro}
+                        </p>
+
+                        {/* POINTS */}
+                        <div className="mt-7 space-y-4">
+
+                          {tier.points.map((point, pointIndex) => (
+
+                            <div
+                              key={pointIndex}
+                              className="flex items-start gap-4"
+                            >
+
+                              <span className="mt-[10px] w-[5px] h-[5px] rounded-full bg-[#832a32] shrink-0" />
+
+                              <p className="text-[14px] sm:text-[15px] md:text-[16px] leading-[1.8] text-[#555]">
+                                {point}
+                              </p>
+
+                            </div>
+
+                          ))}
+
+                        </div>
+
+                      </div>
+
                     </div>
-                  ))}
-                </div>
+
+                  </div>
+
+                ))}
+
               </div>
-            ))}
-          </div>
-        </div>
 
-        {/* Who Can Partner With Us */}
-        <div className="py-14 md:py-20 border-b border-neutral-200">
-          <div className="max-w-4xl mb-10 md:mb-14">
-            <p className="text-[11px] sm:text-xs uppercase tracking-[0.28em] text-neutral-500 mb-4">
-              Who Can Partner With Us?
-            </p>
+            </div>
 
-            <h2 className="font-serif text-[1.8rem] sm:text-[2.2rem] md:text-[2.8rem] leading-tight">
-              Who Can Partner With Us?
-            </h2>
           </div>
 
-          <div className="divide-y divide-neutral-200 border-t border-neutral-200">
-            {partnerTypes.map((item, index) => (
-              <div
-                key={index}
-                className="py-5 md:py-6 grid grid-cols-1 md:grid-cols-12 gap-3 md:gap-8 items-start"
-              >
-                <div className="md:col-span-2">
-                  <span className="text-[11px] sm:text-xs uppercase tracking-[0.22em] text-neutral-400">
-                    {String(index + 1).padStart(2, "0")}
-                  </span>
-                </div>
+        </section>
 
-                <div className="md:col-span-10">
-                  <p className="font-serif text-[1.1rem] sm:text-[1.22rem] md:text-[1.35rem] text-neutral-900">
-                    {item}
-                  </p>
-                </div>
+
+        {/* WHO CAN PARTNER WITH US */}
+        <section className="py-16 md:py-24">
+
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16">
+
+            {/* LEFT */}
+            <div className="lg:col-span-4">
+
+              <p className="uppercase tracking-[0.24em] text-[11px] text-[#7f7466] mb-5">
+                Who Can Partner With Us?
+              </p>
+
+              <h2 className="text-[32px] sm:text-[40px] md:text-[48px] lg:text-[52px] font-light leading-[1.08] tracking-[-0.02em]">
+                Who Can Partner With Us?
+              </h2>
+
+            </div>
+
+            {/* RIGHT */}
+            <div className="lg:col-span-8">
+
+              <div className="border-t border-[#e7e1d8]">
+
+                {partnerTypes.map((item, index) => (
+
+                  <div
+                    key={index}
+                    className="
+                      group
+                      border-b border-[#e7e1d8]
+                      py-7 md:py-9
+                      transition-all duration-500
+                      hover:pl-3 md:hover:pl-5
+                    "
+                  >
+
+                    <div className="grid grid-cols-[50px_1fr] md:grid-cols-[70px_1fr] gap-4 md:gap-8 items-start">
+
+                      {/* NUMBER */}
+                      <span className="text-[11px] md:text-[12px] tracking-[0.18em] text-[#9a8f80] pt-1">
+                        {String(index + 1).padStart(2, "0")}
+                      </span>
+
+                      {/* PARTNER TYPE */}
+                      <p className="text-[20px] sm:text-[23px] md:text-[27px] font-light leading-[1.3] text-[#1f1f1f] group-hover:text-[#832a32] transition-colors duration-300">
+                        {item}
+                      </p>
+
+                    </div>
+
+                  </div>
+
+                ))}
+
               </div>
-            ))}
+
+            </div>
+
           </div>
+
+        </section>
         </div>
 
       </div>
 
-        <div className="w-full flex justify-center mt-5">
-          <a
-            href="/pdf/New Zynna Brochure 2.pdf"
-            download
-            className="inline-flex items-center gap-3 bg-[#832a32] hover:bg-[#6f2229] text-white px-7 py-3 rounded-full text-sm tracking-wide transition duration-300 shadow-lg mb-10"
-          >
-            <span>Download Brochure</span>
 
-            <svg
-              xmlns="http://www.w3.org/2000/svg"
-              fill="none"
-              viewBox="0 0 24 24"
-              strokeWidth={1.8}
-              stroke="currentColor"
-              className="w-5 h-5"
+      {/* BROCHURE CTA */}
+      <section className="bg-[#f8f6f3] border-t border-[#e7e1d8] py-14 md:py-20">
+
+        <div className="max-w-[1280px] mx-auto px-5 sm:px-6 md:px-10 lg:px-16">
+
+          <div className="flex flex-col md:flex-row items-center justify-between gap-8">
+
+            <div className="text-center md:text-left">
+
+              <p className="uppercase tracking-[0.24em] text-[11px] text-[#7f7466] mb-3">
+                Zynna Affiliate
+              </p>
+
+              <h3 className="text-[25px] md:text-[32px] font-light leading-tight">
+                Explore the Zynna opportunity.
+              </h3>
+
+            </div>
+
+            <a
+              href="/pdf/New Zynna Brochure 2.pdf"
+              download
+              className="
+                inline-flex
+                items-center
+                gap-3
+                bg-[#832a32]
+                hover:bg-[#6f2229]
+                text-white
+                px-7
+                py-3.5
+                rounded-full
+                text-sm
+                tracking-wide
+                transition-all
+                duration-300
+                shadow-lg
+                shrink-0
+              "
             >
-              <path
-                strokeLinecap="round"
-                strokeLinejoin="round"
-                d="M12 3v12m0 0 4-4m-4 4-4-4m9 8H7"
-              />
-            </svg>
-          </a>
+
+              <span>Download Brochure</span>
+
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                fill="none"
+                viewBox="0 0 24 24"
+                strokeWidth={1.8}
+                stroke="currentColor"
+                className="w-5 h-5"
+              >
+
+                <path
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  d="M12 3v12m0 0 4-4m-4 4-4-4m9 8H7"
+                />
+
+              </svg>
+
+            </a>
+
+          </div>
+
         </div>
-        
-        
+
+      </section>
+
     </section>
+
     </>
   );
 };

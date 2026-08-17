@@ -95,209 +95,207 @@ const Footer = () => {
       {/* =========================================================
           MAIN CONTAINER
       ========================================================= */}
-      <div className="relative w-full bg-white grid grid-cols-1 lg:grid-cols-2 pt-10 pb-10">
+   <div className="w-full bg-white text-[#1a1a1a]">
 
-        {/* =====================================================
-            LEFT SIDE
-        ===================================================== */}
-        <div className="bg-white border-b lg:border-b-0 lg:border-r border-[#e5e5e5] px-6 py-8 sm:px-10 sm:py-10 lg:px-14 lg:py-16 flex flex-col justify-between">
+  {/* =====================================================
+       MAIN CONTAINER
+  ===================================================== */}
 
-          <div>
-
-            <p className="text-[30px] tracking-[0.35em] uppercase text-[#6f232a]/70 mb-5">
-              Zynna
-            </p>
-
-            <h2 className="playfair text-[#111111] text-[30px] sm:text-[38px] lg:text-[52px] leading-[1.1] font-medium">
-              Crafted Luxury <br />
-              For Refined Spaces.
-            </h2>
-
-            <div className="w-20 h-[1px] bg-[#6f232a] my-6"></div>
-
-            <p className="text-[#111111]/70 text-[14px] sm:text-[15px] leading-7 max-w-[500px]">
-              Connect with our team to explore bespoke curtains,
-              luxury textiles and curated interior solutions
-              tailored for exceptional living spaces.
-            </p>
-
-          </div>
-
-          {/* BOTTOM TEXT */}
-          <div className="pt-8 lg:pt-14">
-            <p className="text-[#6f232a] text-[11px] sm:text-sm tracking-[0.2em] uppercase">
-              Luxury Furnishing Ecosystem
-            </p>
-          </div>
-
-        </div>
+  <section className="max-w-[1280px] mx-auto px-5 sm:px-6 md:px-10 lg:px-16 py-16 md:py-24">
 
 
-        {/* =====================================================
-            RIGHT SIDE
-        ===================================================== */}
-        <div className="relative bg-white px-6 py-8 sm:px-10 sm:py-10 lg:px-14 lg:py-16">
-
-          {/* FORM HEADING */}
-          <div className="mb-8">
-
-            <p className="text-[11px] tracking-[0.3em] uppercase text-[#6f232a]/70 mb-4">
-              Enquiry Form
-            </p>
-
-            <h3 className="playfair text-[#111111] text-[28px] sm:text-[34px] leading-tight">
-              Tell Us About <br className="hidden sm:block" />
-              Your Requirement
-            </h3>
-
-          </div>
-
-          {/* FORM */}
-          <form onSubmit={handleSubmit} className="space-y-6">
-
-            {/* FULL NAME */}
-            <div>
-              <label className="block text-sm text-[#111111]/70 mb-3">
-                Full Name <span className="text-red-600">*</span>
-              </label>
-
-              <input
-                type="text"
-                name="fullName"
-                required
-                placeholder="Enter your full name"
-                className="
-                  w-full
-                  border-b
-                  border-[#d7d7d7]
-                  bg-transparent
-                  px-0
-                  py-4
-                  text-[#111111]
-                  placeholder:text-[#111111]/35
-                  outline-none
-                  focus:border-[#6f232a]
-                  invalid:border-red-600
-                  transition-all
-                "
-              />
-            </div>
 
 
-            {/* EMAIL */}
-            <div>
-              <label className="block text-sm text-[#111111]/70 mb-3">
-                Email Address <span className="text-red-600">*</span>
-              </label>
+    {/* =====================================================
+        FORM AREA
+    ===================================================== */}
 
-              <input
-                type="email"
-                name="email"
-                required
-                placeholder="Enter your email address"
-                className="
-                  w-full
-                  border-b
-                  border-[#d7d7d7]
-                  bg-transparent
-                  px-0
-                  py-4
-                  text-[#111111]
-                  placeholder:text-[#111111]/35
-                  outline-none
-                  focus:border-[#6f232a]
-                  invalid:border-red-600
-                  transition-all
-                "
-              />
-            </div>
+    <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-20 pt-14 md:pt-20">
 
+      {/* FORM LABEL */}
+      <div className="lg:col-span-4">
 
-            {/* PHONE */}
-            <div>
-              <label className="block text-sm text-[#111111]/70 mb-3">
-                Phone Number <span className="text-red-600">*</span>
-              </label>
+        <p className="uppercase tracking-[0.24em] text-[11px] text-[#7f7466] mb-5">
+          Enquiry Form
+        </p>
 
-              <input
-                type="tel"
-                name="phone"
-                required
-                placeholder="Enter your phone number"
-                className="
-                  w-full
-                  border-b
-                  border-[#d7d7d7]
-                  bg-transparent
-                  px-0
-                  py-4
-                  text-[#111111]
-                  placeholder:text-[#111111]/35
-                  outline-none
-                  focus:border-[#6f232a]
-                  invalid:border-red-600
-                  transition-all
-                "
-              />
-            </div>
+        <h3 className="text-[32px] sm:text-[38px] md:text-[46px] font-light leading-[1.08] tracking-[-0.02em]">
+          Tell Us About
+          <br className="hidden sm:block" />
+          Your Requirement
+        </h3>
 
-
-            {/* MESSAGE */}
-            <div>
-              <label className="block text-sm text-[#111111]/70 mb-3">
-                Project Requirement
-              </label>
-
-              <textarea
-                name="message"
-                placeholder="Tell us about your space or project..."
-                className="
-                  w-full
-                  border-b
-                  border-[#d7d7d7]
-                  bg-transparent
-                  px-0
-                  py-4
-                  h-28
-                  resize-none
-                  text-[#111111]
-                  placeholder:text-[#111111]/35
-                  outline-none
-                  focus:border-[#6f232a]
-                  transition-all
-                "
-              />
-            </div>
-
-
-            {/* BUTTON */}
-            <div className="pt-4">
-              <button
-                type="submit"
-                className="
-                  w-full
-                  sm:w-auto
-                  bg-[#6f232a]
-                  text-white
-                  px-10
-                  py-4
-                  rounded-full
-                  text-sm
-                  tracking-[0.18em]
-                  uppercase
-                  hover:opacity-90
-                  transition-all
-                  duration-300
-                "
-              >
-                Submit Enquiry
-              </button>
-            </div>
-
-          </form>
-
-        </div>
       </div>
+
+
+      {/* FORM */}
+      <div className="lg:col-span-8">
+
+        <form
+          onSubmit={handleSubmit}
+          className="border-t border-[#e7e1d8]"
+        >
+
+          {/* FULL NAME */}
+          <div className="py-7 md:py-8 border-b border-[#e7e1d8]">
+
+            <label className="block uppercase tracking-[0.18em] text-[10px] sm:text-[11px] text-[#7f7466] mb-3">
+              Full Name <span className="text-red-600">*</span>
+            </label>
+
+            <input
+              type="text"
+              name="fullName"
+              required
+              placeholder="Enter your full name"
+              className="
+                w-full
+                bg-transparent
+                border-0
+                outline-none
+                px-0
+                py-2
+                text-[16px]
+                sm:text-[17px]
+                text-[#1a1a1a]
+                placeholder:text-[#999]
+                focus:ring-0
+              "
+            />
+
+          </div>
+
+
+          {/* EMAIL */}
+          <div className="py-7 md:py-8 border-b border-[#e7e1d8]">
+
+            <label className="block uppercase tracking-[0.18em] text-[10px] sm:text-[11px] text-[#7f7466] mb-3">
+              Email Address <span className="text-red-600">*</span>
+            </label>
+
+            <input
+              type="email"
+              name="email"
+              required
+              placeholder="Enter your email address"
+              className="
+                w-full
+                bg-transparent
+                border-0
+                outline-none
+                px-0
+                py-2
+                text-[16px]
+                sm:text-[17px]
+                text-[#1a1a1a]
+                placeholder:text-[#999]
+                focus:ring-0
+              "
+            />
+
+          </div>
+
+
+          {/* PHONE */}
+          <div className="py-7 md:py-8 border-b border-[#e7e1d8]">
+
+            <label className="block uppercase tracking-[0.18em] text-[10px] sm:text-[11px] text-[#7f7466] mb-3">
+              Phone Number <span className="text-red-600">*</span>
+            </label>
+
+            <input
+              type="tel"
+              name="phone"
+              required
+              placeholder="Enter your phone number"
+              className="
+                w-full
+                bg-transparent
+                border-0
+                outline-none
+                px-0
+                py-2
+                text-[16px]
+                sm:text-[17px]
+                text-[#1a1a1a]
+                placeholder:text-[#999]
+                focus:ring-0
+              "
+            />
+
+          </div>
+
+
+          {/* MESSAGE */}
+          <div className="py-7 md:py-8 border-b border-[#e7e1d8]">
+
+            <label className="block uppercase tracking-[0.18em] text-[10px] sm:text-[11px] text-[#7f7466] mb-3">
+              Project Requirement
+            </label>
+
+            <textarea
+              name="message"
+              placeholder="Tell us about your space or project..."
+              className="
+                w-full
+                bg-transparent
+                border-0
+                outline-none
+                px-0
+                py-2
+                h-32
+                resize-none
+                text-[16px]
+                sm:text-[17px]
+                leading-8
+                text-[#1a1a1a]
+                placeholder:text-[#999]
+                focus:ring-0
+              "
+            />
+
+          </div>
+
+
+          {/* SUBMIT */}
+          <div className="pt-8 md:pt-10">
+
+            <button
+              type="submit"
+              className="
+                inline-flex
+                items-center
+                justify-center
+                bg-[#832a32]
+                hover:bg-[#6f2229]
+                text-white
+                px-8
+                sm:px-10
+                py-4
+                rounded-full
+                text-[11px]
+                sm:text-xs
+                tracking-[0.18em]
+                uppercase
+                transition-all
+                duration-300
+                shadow-sm
+              "
+            >
+              Submit Enquiry
+            </button>
+
+          </div>
+
+        </form>
+
+      </div>
+
+    </div>
+
+  </section>
+
+</div>
 
 
       {/* =========================================================
