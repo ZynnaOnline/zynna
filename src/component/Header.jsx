@@ -97,7 +97,7 @@ const Header = () => {
 
             {/* LOGO */}
             <Link to="/" aria-label="Zynna Home" className="block">
-              <div className="h-[55px] md:h-[62px] w-[150px] md:w-[190px]">
+              <div className="h-[80px] md:h-[100px] w-[180px] md:w-[200px]">
                 <img
                   src={currentLogo}
                   alt="Zynna"

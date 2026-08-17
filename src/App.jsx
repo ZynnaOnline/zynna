@@ -9,7 +9,7 @@ import {
 import Header from "./component/Header";
 import Footer from "./component/Footer";
 import LeadForm from "./component/LeadForm";
-import ZynnaLoadPage from "./component/ZynnaLoadPage";
+
 
 import HomeBanner from "./website/home/HomeBanner";
 import Projects from "./website/home/zynnaofferings/Projects"
@@ -45,10 +45,7 @@ const AppContent = () => {
     <>
       <ScrollToTop />
 
-      {/* Loader */}
-      {isHomeBannerPage && showLoader && (
-        <ZynnaLoadPage onFinish={() => setShowLoader(false)} />
-      )}
+     
 
       {/* Main Layout */}
       <div
