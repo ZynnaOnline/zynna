@@ -83,8 +83,7 @@ const AppContent = () => {
           </Routes>
         </main>
 
-        {/* Footer + Lead Form */}
-        {!isHomeBannerPage && <LeadForm />}
+
         {!isHomeBannerPage && <Footer />}
       </div>
     </>

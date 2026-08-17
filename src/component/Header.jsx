@@ -68,16 +68,11 @@ const Header = () => {
             <p className="text-[11px] sm:text-xs md:text-sm text-gray-500 tracking-wide text-center">
               Get in touch with our Relationship Managers on
               <span className="hidden sm:inline"> &nbsp;&nbsp; India </span>
-              <span className="font-medium text-gray-700">
-                +91 92255 55559
-              </span>
-
-              <span className="hidden sm:inline">
-                &nbsp;&nbsp;&nbsp; UAE{" "}
-              </span>
+             
+             
 
               <span className="font-medium text-gray-700">
-                +971 55 709 3439
+                8800361361
               </span>
             </p>
 
@@ -115,7 +110,7 @@ const Header = () => {
                   hidden sm:block
                   bg-[#4d4d4d]
                   text-white
-                  text-[10px] md:text-[11px]
+                  text-[8px] md:text-[15px]
                   font-medium
                   px-6 md:px-8
                   py-3 md:py-3.5
