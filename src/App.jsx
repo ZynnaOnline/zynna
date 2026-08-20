@@ -79,6 +79,7 @@ const AppContent = () => {
             <Route path="/about/leadership" element={<Leadership  />} />
             <Route path="/about/vision" element={<Vision  />} />
             <Route path="/contact" element={<Contact  />} />
+            <Route path="/blogs" element={<Blogs  />} />
             <Route path="/bespokes" element={<Bespokes  />} />
             <Route path="/commercial" element={<Commercial  />} />
             <Route path="/consultancy" element={<Consultancy  />} />
