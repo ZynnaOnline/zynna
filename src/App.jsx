@@ -8,8 +8,8 @@ import {
 
 import Header from "./component/Header";
 import Footer from "./component/Footer";
-import LeadForm from "./component/LeadForm";
-
+import Contact from "./website/Contact"
+import Blogs from "./website/Blogs"
 
 import HomeBanner from "./website/home/HomeBanner";
 import Projects from "./website/home/zynnaofferings/Projects"
@@ -17,13 +17,14 @@ import Curtains from "./website/home/zynnaofferings/Curtains";
 import Textiles from "./website/home/zynnaofferings/Textiles";
 import Home from "./website/home/zynnaofferings/Home";
 import RSD from "./website/RSD";
-import Affiliate from "./website/home/zynnaofferings/Affiliate";
 import Career from "./website/Career";
 import Apply from "./component/Apply";
-
 import Journey from "./website/home/aboutus/Journey";
 import Vision from "./website/home/aboutus/Vision";
 import Leadership from "./website/home/aboutus/Leadership"
+import Bespokes from "./website/Bespokes";
+import Commercial from "./website/Commercial";
+import Consultancy from "./website/Consultancy"
 
 const ScrollToTop = () => {
   const { pathname } = useLocation();
@@ -45,7 +46,6 @@ const AppContent = () => {
     <>
       <ScrollToTop />
 
-     
 
       {/* Main Layout */}
       <div
@@ -71,7 +71,6 @@ const AppContent = () => {
             <Route path="/curtains" element={<Curtains />} />
             <Route path="/textiles" element={<Textiles />} />
             <Route path="/home" element={<Home />} />
-            <Route path="/affiliate" element={<Affiliate />} />
             <Route path="/projects" element={<Projects />} />
             <Route path="/rsd" element={<RSD />} />
             <Route path="/career" element={<Career />} />
@@ -79,6 +78,10 @@ const AppContent = () => {
             <Route path="/about/journey" element={<Journey />} />
             <Route path="/about/leadership" element={<Leadership  />} />
             <Route path="/about/vision" element={<Vision  />} />
+            <Route path="/contact" element={<Contact  />} />
+            <Route path="/bespokes" element={<Bespokes  />} />
+            <Route path="/commercial" element={<Commercial  />} />
+            <Route path="/consultancy" element={<Consultancy  />} />
            
           </Routes>
         </main>

@@ -446,75 +446,7 @@ const Projects = () => {
 
         </section>
 
-        {/* BROCHURE AREA */}
-        <section className="w-full bg-[#f5f3ed] px-5 sm:px-8 md:px-12 lg:px-20 pb-14 md:pb-20">
-
-          <div className="max-w-[1400px] mx-auto border-t border-[#d1d0ca] pt-12 md:pt-16">
-
-            <div className="flex flex-col md:flex-row items-center justify-between gap-8">
-
-              <div className="text-center md:text-left">
-
-                <p className="uppercase tracking-[0.24em] text-[10px] sm:text-[11px] text-[#777] mb-4">
-                  Zynna Projects
-                </p>
-
-                <h3 className="font-serif text-[1.8rem] md:text-[2.3rem] text-[#454545]">
-                  Explore Our Complete Brochure
-                </h3>
-
-              </div>
-
-              <a
-                href="/pdf/New Zynna Brochure 2.pdf"
-                download
-                className="
-                  inline-flex
-                  items-center
-                  justify-center
-                  gap-3
-                  bg-[#832a32]
-                  hover:bg-[#6f2229]
-                  text-white
-                  px-7
-                  py-3.5
-                  rounded-full
-                  text-sm
-                  tracking-wide
-                  transition
-                  duration-300
-                  shadow-md
-                  w-full
-                  sm:w-auto
-                "
-              >
-
-                <span>Download Brochure</span>
-
-                <svg
-                  xmlns="http://www.w3.org/2000/svg"
-                  fill="none"
-                  viewBox="0 0 24 24"
-                  strokeWidth={1.8}
-                  stroke="currentColor"
-                  className="w-5 h-5"
-                >
-
-                  <path
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                    d="M12 3v12m0 0 4-4m-4 4-4-4m9 8H7"
-                  />
-
-                </svg>
-
-              </a>
-
-            </div>
-
-          </div>
-
-        </section>
+      
 
       </section>
 

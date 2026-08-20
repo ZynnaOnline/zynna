@@ -284,73 +284,7 @@ const Affiliate = () => {
       </div>
 
 
-      {/* BROCHURE CTA */}
-      <section className="bg-[#f8f6f3] border-t border-[#e7e1d8] py-14 md:py-20">
-
-        <div className="max-w-[1280px] mx-auto px-5 sm:px-6 md:px-10 lg:px-16">
-
-          <div className="flex flex-col md:flex-row items-center justify-between gap-8">
-
-            <div className="text-center md:text-left">
-
-              <p className="uppercase tracking-[0.24em] text-[11px] text-[#7f7466] mb-3">
-                Zynna Affiliate
-              </p>
-
-              <h3 className="text-[25px] md:text-[32px] font-light leading-tight">
-                Explore the Zynna opportunity.
-              </h3>
-
-            </div>
-
-            <a
-              href="/pdf/New Zynna Brochure 2.pdf"
-              download
-              className="
-                inline-flex
-                items-center
-                gap-3
-                bg-[#832a32]
-                hover:bg-[#6f2229]
-                text-white
-                px-7
-                py-3.5
-                rounded-full
-                text-sm
-                tracking-wide
-                transition-all
-                duration-300
-                shadow-lg
-                shrink-0
-              "
-            >
-
-              <span>Download Brochure</span>
-
-              <svg
-                xmlns="http://www.w3.org/2000/svg"
-                fill="none"
-                viewBox="0 0 24 24"
-                strokeWidth={1.8}
-                stroke="currentColor"
-                className="w-5 h-5"
-              >
-
-                <path
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                  d="M12 3v12m0 0 4-4m-4 4-4-4m9 8H7"
-                />
-
-              </svg>
-
-            </a>
-
-          </div>
-
-        </div>
-
-      </section>
+  
 
     </section>
 

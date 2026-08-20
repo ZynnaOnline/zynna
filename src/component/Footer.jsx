@@ -92,216 +92,11 @@ const Footer = () => {
 
   return (
     <>
-      {/* =========================================================
-          MAIN CONTAINER
-      ========================================================= */}
-   <div className="w-full bg-white text-[#1a1a1a]">
-
-  {/* =====================================================
-       MAIN CONTAINER
-  ===================================================== */}
-
-  <section className="max-w-[1280px] mx-auto px-5 sm:px-6 md:px-10 lg:px-16 py-16 md:py-24">
-
-
-
-
-    {/* =====================================================
-        FORM AREA
-    ===================================================== */}
-
-    <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-20 pt-14 md:pt-20">
-
-      {/* FORM LABEL */}
-      <div className="lg:col-span-4">
-
-        <p className="uppercase tracking-[0.24em] text-[11px] text-[#7f7466] mb-5">
-          Enquiry Form
-        </p>
-
-        <h3 className="text-[32px] sm:text-[38px] md:text-[46px] font-light leading-[1.08] tracking-[-0.02em]">
-          Tell Us About
-          <br className="hidden sm:block" />
-          Your Requirement
-        </h3>
-
-      </div>
-
-
-      {/* FORM */}
-      <div className="lg:col-span-8">
-
-        <form
-          onSubmit={handleSubmit}
-          className="border-t border-[#e7e1d8]"
-        >
-
-          {/* FULL NAME */}
-          <div className="py-7 md:py-8 border-b border-[#e7e1d8]">
-
-            <label className="block uppercase tracking-[0.18em] text-[10px] sm:text-[11px] text-[#7f7466] mb-3">
-              Full Name <span className="text-red-600">*</span>
-            </label>
-
-            <input
-              type="text"
-              name="fullName"
-              required
-              placeholder="Enter your full name"
-              className="
-                w-full
-                bg-transparent
-                border-0
-                outline-none
-                px-0
-                py-2
-                text-[16px]
-                sm:text-[17px]
-                text-[#1a1a1a]
-                placeholder:text-[#999]
-                focus:ring-0
-              "
-            />
-
-          </div>
-
-
-          {/* EMAIL */}
-          <div className="py-7 md:py-8 border-b border-[#e7e1d8]">
-
-            <label className="block uppercase tracking-[0.18em] text-[10px] sm:text-[11px] text-[#7f7466] mb-3">
-              Email Address <span className="text-red-600">*</span>
-            </label>
-
-            <input
-              type="email"
-              name="email"
-              required
-              placeholder="Enter your email address"
-              className="
-                w-full
-                bg-transparent
-                border-0
-                outline-none
-                px-0
-                py-2
-                text-[16px]
-                sm:text-[17px]
-                text-[#1a1a1a]
-                placeholder:text-[#999]
-                focus:ring-0
-              "
-            />
-
-          </div>
-
-
-          {/* PHONE */}
-          <div className="py-7 md:py-8 border-b border-[#e7e1d8]">
-
-            <label className="block uppercase tracking-[0.18em] text-[10px] sm:text-[11px] text-[#7f7466] mb-3">
-              Phone Number <span className="text-red-600">*</span>
-            </label>
-
-            <input
-              type="tel"
-              name="phone"
-              required
-              placeholder="Enter your phone number"
-              className="
-                w-full
-                bg-transparent
-                border-0
-                outline-none
-                px-0
-                py-2
-                text-[16px]
-                sm:text-[17px]
-                text-[#1a1a1a]
-                placeholder:text-[#999]
-                focus:ring-0
-              "
-            />
-
-          </div>
-
-
-          {/* MESSAGE */}
-          <div className="py-7 md:py-8 border-b border-[#e7e1d8]">
-
-            <label className="block uppercase tracking-[0.18em] text-[10px] sm:text-[11px] text-[#7f7466] mb-3">
-              Project Requirement
-            </label>
-
-            <textarea
-              name="message"
-              placeholder="Tell us about your space or project..."
-              className="
-                w-full
-                bg-transparent
-                border-0
-                outline-none
-                px-0
-                py-2
-                h-32
-                resize-none
-                text-[16px]
-                sm:text-[17px]
-                leading-8
-                text-[#1a1a1a]
-                placeholder:text-[#999]
-                focus:ring-0
-              "
-            />
-
-          </div>
-
-
-          {/* SUBMIT */}
-          <div className="pt-8 md:pt-10">
-
-            <button
-              type="submit"
-              className="
-                inline-flex
-                items-center
-                justify-center
-                bg-[#832a32]
-                hover:bg-[#6f2229]
-                text-white
-                px-8
-                sm:px-10
-                py-4
-                rounded-full
-                text-[11px]
-                sm:text-xs
-                tracking-[0.18em]
-                uppercase
-                transition-all
-                duration-300
-                shadow-sm
-              "
-            >
-              Submit Enquiry
-            </button>
-
-          </div>
-
-        </form>
-
-      </div>
-
-    </div>
-
-  </section>
-
-</div>
-
-
+ 
       {/* =========================================================
           FOOTER
       ========================================================= */}
-      <footer className="w-full bg-[#f7f6f2] text-[#6f6870] border-t border-[#e4e2de]">
+      <footer className="w-full bg-[#00000] text-[#11111] border-t border-[#e4e2de]">
 
         {/* =====================================================
             FOOTER CONTENT
@@ -316,19 +111,20 @@ const Footer = () => {
             ================================================= */}
             <div>
 
-              <h3 className="text-[11px] uppercase tracking-[0.08em] text-[#77737a] mb-7">
+              <h3 className="text-[20x] uppercase tracking-[0.08em] text-[#11111] mb-7">
                 About Us
               </h3>
 
-              <div className="space-y-4 text-[11px] sm:text-xs">
+              <div className="space-y-4 text-[18px] sm:text-xs">
 
                 {/* ZYNNA */}
                 <a
                   href="/"
                   className="
                     block
-                    hover:text-black
+               
                     transition
+                     text-[18px]
                   "
                 >
                   Zynna
@@ -348,8 +144,9 @@ const Footer = () => {
                       items-center
                       justify-between
                       text-left
-                      hover:text-black
+                    
                       transition
+                       text-[18px]
                     "
                   >
 
@@ -357,7 +154,7 @@ const Footer = () => {
 
                     <FaChevronDown
                       className={`
-                        text-[9px]
+                        text-[18px]
                         transition-transform
                         duration-300
                         lg:hidden
@@ -388,25 +185,25 @@ const Footer = () => {
                     `}
                   >
 
-                    <div className="pl-3 lg:pl-0 space-y-3 text-[11px] text-[#77737a]">
+                    <div className="pl-3 lg:pl-0 space-y-3 text-[18px] text-[#11111]">
 
                       <a
                         href="/about/vision"
-                        className="block hover:text-black transition"
+                        className="block transition"
                       >
                         Our Vision
                       </a>
 
                       <a
                         href="/about/journey"
-                        className="block hover:text-black transition"
+                        className="block transition"
                       >
                         Our Journey
                       </a>
 
                       <a
                         href="/about/leadership"
-                        className="block hover:text-black transition"
+                        className="block  transition"
                       >
                         Our Leadership
                       </a>
@@ -427,45 +224,13 @@ const Footer = () => {
             ================================================= */}
             <div>
 
-              <h3 className="text-[11px] uppercase tracking-[0.08em] text-[#77737a] mb-7">
+              <h3 className="text-[20x] uppercase tracking-[0.08em]  text-[#11111] mb-7">
                 Zynna Offerings
               </h3>
 
-              <div className="space-y-4 text-[11px] sm:text-xs">
+              <div className="space-y-4 text-[18px] sm:text-xs">
 
-                {/* OFFERINGS BUTTON */}
-                <button
-                  onClick={() =>
-                    setFooterOfferingOpen(!footerOfferingOpen)
-                  }
-                  className="
-                    lg:hidden
-                    w-full
-                    flex
-                    items-center
-                    justify-between
-                    text-left
-                    hover:text-black
-                    transition
-                  "
-                >
-
-                  <span>Products & Services</span>
-
-                  <FaChevronDown
-                    className={`
-                      text-[9px]
-                      transition-transform
-                      duration-300
-                      ${
-                        footerOfferingOpen
-                          ? "rotate-180"
-                          : ""
-                      }
-                    `}
-                  />
-
-                </button>
+             
 
 
                 {/* OFFERINGS */}
@@ -487,38 +252,33 @@ const Footer = () => {
 
                     <a
                       href="/curtains"
-                      className="block hover:text-black transition"
+                      className="block  transition text-[18px]"
                     >
                       Curtains
                     </a>
 
                     <a
                       href="/textiles"
-                      className="block hover:text-black transition"
+                      className="block  transition text-[18px]"
                     >
                       Textiles
                     </a>
 
                     <a
                       href="/projects"
-                      className="block hover:text-black transition"
+                      className="block  transition text-[18px]"
                     >
                       Projects
                     </a>
 
                     <a
                       href="/home"
-                      className="block hover:text-black transition"
+                      className="block transition text-[18px]"
                     >
                       Home
                     </a>
 
-                    <a
-                      href="/affiliate"
-                      className="block hover:text-black transition"
-                    >
-                      Affiliate
-                    </a>
+                
 
                   </div>
 
@@ -534,19 +294,20 @@ const Footer = () => {
             ================================================= */}
             <div>
 
-              <h3 className="text-[11px] uppercase tracking-[0.08em] text-[#77737a] mb-7">
+              <h3 className="text-[20px] uppercase tracking-[0.08em] text-[#11111] mb-7">
                 More
               </h3>
 
-              <div className="space-y-5 text-[11px] sm:text-xs">
+              <div className="space-y-5 text-[20px] sm:text-xs">
 
                 {/* RSD */}
                 <a
                   href="/rsd"
                   className="
                     block
-                    hover:text-black
+                  
                     transition
+                    text-[20px]
                   "
                 >
                   RSD
@@ -558,8 +319,9 @@ const Footer = () => {
                   href="/media"
                   className="
                     block
-                    hover:text-black
+                    
                     transition
+                    text-[20px]
                   "
                 >
                   Media
@@ -571,8 +333,9 @@ const Footer = () => {
                   href="/career"
                   className="
                     block
-                    hover:text-black
+                  
                     transition
+                    text-[20px]
                   "
                 >
                   Career
@@ -588,26 +351,26 @@ const Footer = () => {
             ================================================= */}
             <div>
 
-              <h3 className="text-[11px] uppercase tracking-[0.08em] text-[#77737a] mb-7">
+              <h3 className="text-[20px] uppercase tracking-[0.08em] text-[#11111] mb-7">
                 Contact Us
               </h3>
 
-              <address className="not-italic text-[11px] sm:text-xs leading-6">
+              <address className="not-italic text-[18px] sm:text-xs leading-6">
 
-                <p className="mb-5">
+                <p className="mb-5  text-[18px]">
                   S-56/20, DLF Phase-III
                   <br />
                   Gurgaon, India-122002
                 </p>
 
 
-                <p className="mb-4">
+                <p className="mb-4  text-[18px]">
                   Email:
                   <a
                     href="mailto:info@zynna.in"
                     className="
                       ml-2
-                      hover:text-black
+                    
                       transition
                     "
                   >
@@ -622,7 +385,7 @@ const Footer = () => {
                     flex
                     items-center
                     gap-2
-                    hover:text-black
+                     text-[18px]
                     transition
                   "
                 >
@@ -641,64 +404,14 @@ const Footer = () => {
 
 
             {/* =================================================
-                NEWSLETTER
+              Find us on
             ================================================= */}
             <div>
 
-              <h3 className="text-[11px] uppercase tracking-[0.08em] text-[#77737a] mb-7">
-                Subscribe to Newsletter
-              </h3>
-
-
-              <form className="space-y-6">
-
-                <input
-                  type="email"
-                  placeholder="Email"
-                  className="
-                    w-full
-                    h-9
-                    border
-                    border-[#8d8a8e]
-                    rounded-md
-                    bg-transparent
-                    px-3
-                    text-xs
-                    text-gray-700
-                    placeholder:text-[#77737a]
-                    outline-none
-                    focus:border-black
-                    transition
-                  "
-                />
-
-
-                <button
-                  type="submit"
-                  className="
-                    w-full
-                    h-9
-                    border
-                    border-[#8d8a8e]
-                    rounded-md
-                    bg-transparent
-                    text-xs
-                    text-[#77737a]
-                    hover:bg-[#77737a]
-                    hover:text-white
-                    transition
-                  "
-                >
-                  Submit
-                </button>
-
-              </form>
-
-
               {/* FIND US */}
-              <div className="mt-6">
+              <div >
 
-                <h3 className="text-[10px] uppercase tracking-[0.08em] text-[#77737a] mb-4">
+                <h3 className="text-[20px] uppercase tracking-[0.08em] text-[#11111] mb-4">
                   Find Us On
                 </h3>
 
@@ -712,8 +425,7 @@ const Footer = () => {
                       target="_blank"
                       rel="noopener noreferrer"
                       className="
-                        text-[#77737a]
-                        hover:text-black
+                        text-[#11111]
                         hover:scale-110
                         transition
                       "

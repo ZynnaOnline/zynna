@@ -76,13 +76,7 @@ const Header = () => {
               </span>
             </p>
 
-            {/* CLOSE */}
-            <button
-              className="absolute right-4 md:right-6 top-1/2 -translate-y-1/2 text-gray-400 hover:text-gray-700 transition"
-              aria-label="Close"
-            >
-              <FaTimes className="text-sm" />
-            </button>
+       
           </div>
         </div>
 
@@ -110,7 +104,7 @@ const Header = () => {
                   hidden sm:block
                   bg-[#4d4d4d]
                   text-white
-                  text-[8px] md:text-[15px]
+                  text-[8px] md:text-[18px]
                   font-medium
                   px-6 md:px-8
                   py-3 md:py-3.5
@@ -123,29 +117,6 @@ const Header = () => {
                 Request for Appointment
               </button>
 
-              {/* CALENDAR */}
-              <button
-                className="hidden md:block text-gray-700 hover:text-black transition"
-                aria-label="Calendar"
-              >
-                <FaCalendarAlt className="text-xl" />
-              </button>
-
-              {/* LOCATION */}
-              <button
-                className="hidden md:block text-gray-700 hover:text-black transition"
-                aria-label="Location"
-              >
-                <FaMapMarkerAlt className="text-xl" />
-              </button>
-
-              {/* LANGUAGE */}
-              <button
-                className="hidden md:block text-gray-700 hover:text-black transition"
-                aria-label="Language"
-              >
-                <FaGlobe className="text-xl" />
-              </button>
 
               {/* MOBILE MENU */}
               <button
@@ -169,7 +140,7 @@ const Header = () => {
               <Link
                 to="/"
                 className="
-                  text-[12px]
+                  text-[14px]
                   tracking-wide
                   text-gray-700
                   hover:text-[#832a32]
@@ -188,8 +159,8 @@ const Header = () => {
                     key={item.name}
                     to={item.path}
                     className="
-                      text-[11px]
-                      lg:text-[12px]
+                      text-[18px]
+                      lg:text-[14px]
                       uppercase
                       tracking-wide
                       text-gray-700
@@ -204,10 +175,10 @@ const Header = () => {
 
               </nav>
 
-              {/* SEARCH + USER + BAG */}
+              {/* SEARCH */}
               <div className="flex items-center gap-4">
 
-                {/* SEARCH */}
+               
                 <div className="hidden lg:flex items-center w-[165px] xl:w-[175px] h-[36px] border border-gray-500 rounded-full px-3">
                   <FaSearch className="text-gray-600 text-sm mr-2" />
 
@@ -224,22 +195,6 @@ const Header = () => {
                     "
                   />
                 </div>
-
-                {/* USER */}
-                <button
-                  className="text-gray-600 hover:text-black transition"
-                  aria-label="Account"
-                >
-                  <FaUser className="text-lg" />
-                </button>
-
-                {/* BAG */}
-                <button
-                  className="text-gray-600 hover:text-black transition"
-                  aria-label="Shopping Bag"
-                >
-                  <FaShoppingBag className="text-lg" />
-                </button>
 
               </div>
             </div>

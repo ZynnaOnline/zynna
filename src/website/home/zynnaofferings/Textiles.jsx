@@ -419,36 +419,7 @@ const Textiles = () => {
         </div>
       </section>
 
-      {/* BROCHURE DOWNLOAD */}
-      <section className="bg-[#faf9f5] px-5 sm:px-8 md:px-12 lg:px-16 pb-14 md:pb-20">
-        <div className="max-w-[1380px] mx-auto flex justify-center">
-
-          <a
-            href="/pdf/New Zynna Brochure 2.pdf"
-            download
-            className="inline-flex items-center gap-3 bg-[#454545] hover:bg-[#5a5955] text-white px-7 py-4 rounded-none text-[10px] uppercase tracking-[0.18em] transition duration-300"
-          >
-            <span>Download Brochure</span>
-
-            <svg
-              xmlns="http://www.w3.org/2000/svg"
-              fill="none"
-              viewBox="0 0 24 24"
-              strokeWidth={1.8}
-              stroke="currentColor"
-              className="w-5 h-5"
-            >
-              <path
-                strokeLinecap="round"
-                strokeLinejoin="round"
-                d="M12 3v12m0 0 4-4m-4 4-4-4m9 8H7"
-              />
-            </svg>
-
-          </a>
-
-        </div>
-      </section>
+  
 
     </>
   );
