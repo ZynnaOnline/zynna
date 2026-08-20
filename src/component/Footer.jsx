@@ -92,11 +92,13 @@ const Footer = () => {
 
   return (
     <>
- 
+  
+
+
       {/* =========================================================
           FOOTER
       ========================================================= */}
-      <footer className="w-full bg-[#666666] text-[#11111] border-t border-[#e4e2de]">
+      <footer className="w-full bg-[#666666] text-[#FFFFFF] border-t border-[#e4e2de]">
 
         {/* =====================================================
             FOOTER CONTENT
@@ -111,7 +113,7 @@ const Footer = () => {
             ================================================= */}
             <div>
 
-              <h3 className="text-[20x] uppercase tracking-[0.08em] text-[#11111] mb-7">
+              <h3 className="text-[20x] uppercase tracking-[0.08em] ] mb-7">
                 About Us
               </h3>
 
@@ -185,7 +187,7 @@ const Footer = () => {
                     `}
                   >
 
-                    <div className="pl-3 lg:pl-0 space-y-3 text-[18px] text-[#11111]">
+                    <div className="pl-3 lg:pl-0 space-y-3 text-[18px] ">
 
                       <a
                         href="/about/vision"
@@ -224,7 +226,7 @@ const Footer = () => {
             ================================================= */}
             <div>
 
-              <h3 className="text-[20x] uppercase tracking-[0.08em]  text-[#11111] mb-7">
+              <h3 className="text-[20x] uppercase tracking-[0.08em]  mb-7">
                 Zynna Offerings
               </h3>
 
@@ -278,7 +280,12 @@ const Footer = () => {
                       Home
                     </a>
 
-                
+                    <a
+                      href="/affiliate"
+                      className="block  transition text-[18px]"
+                    >
+                      Affiliate
+                    </a>
 
                   </div>
 
@@ -294,7 +301,7 @@ const Footer = () => {
             ================================================= */}
             <div>
 
-              <h3 className="text-[20px] uppercase tracking-[0.08em] text-[#11111] mb-7">
+              <h3 className="text-[20px] uppercase tracking-[0.08em] mb-7">
                 More
               </h3>
 
@@ -351,7 +358,7 @@ const Footer = () => {
             ================================================= */}
             <div>
 
-              <h3 className="text-[20px] uppercase tracking-[0.08em] text-[#11111] mb-7">
+              <h3 className="text-[20px] uppercase tracking-[0.08em]  mb-7">
                 Contact Us
               </h3>
 
@@ -411,7 +418,7 @@ const Footer = () => {
               {/* FIND US */}
               <div >
 
-                <h3 className="text-[20px] uppercase tracking-[0.08em] text-[#11111] mb-4">
+                <h3 className="text-[20px] uppercase tracking-[0.08em]  mb-4">
                   Find Us On
                 </h3>
 
@@ -425,7 +432,7 @@ const Footer = () => {
                       target="_blank"
                       rel="noopener noreferrer"
                       className="
-                        text-[#11111]
+                        
                         hover:scale-110
                         transition
                       "

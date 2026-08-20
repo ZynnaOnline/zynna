@@ -17,7 +17,7 @@ const Header = () => {
   // USELOCATION HERE
   const location = useLocation();
 
-  // DYNAMIC LOGOS
+  // LOGOS
   const logos = {
     "/":
       "https://res.cloudinary.com/dbkji7rbd/image/upload/v1781077126/Zynna_Think_Curtains._Think_zynna_hyahqi.png",
@@ -65,11 +65,11 @@ const Header = () => {
 
         {/* MAIN HEADER */}
         <div className="w-full border-b border-gray-200">
-          <div className="max-w-[1800px] mx-auto h-[72px] md:h-[74px] px-5 md:px-10 flex items-center justify-between">
+          <div className="max-w-[1800px] mx-auto h-[72px] md:h-[100px] px-5 md:px-10 flex items-center justify-between">
 
             {/* LOGO */}
             <Link to="/" aria-label="Zynna Home" className="block">
-              <div className="h-[80px] md:h-[100px] w-[180px] md:w-[200px]">
+              <div className="h-[80px] md:h-[200px] w-[180px] md:w-[300px]">
                 <img
                   src={currentLogo}
                   alt="Zynna"

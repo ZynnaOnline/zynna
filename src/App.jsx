@@ -25,6 +25,7 @@ import Leadership from "./website/home/aboutus/Leadership"
 import Bespokes from "./website/Bespokes";
 import Commercial from "./website/Commercial";
 import Consultancy from "./website/Consultancy"
+import Homes from "./website/Home"
 
 const ScrollToTop = () => {
   const { pathname } = useLocation();
@@ -39,35 +40,18 @@ const ScrollToTop = () => {
 const AppContent = () => {
   const location = useLocation();
 
-  const isHomeBannerPage = location.pathname === "/";
-  const [showLoader, setShowLoader] = useState(isHomeBannerPage);
-
   return (
     <>
       <ScrollToTop />
 
-
-      {/* Main Layout */}
-      <div
-        className={`min-h-screen bg-black text-white flex flex-col ${
-          isHomeBannerPage && showLoader
-            ? "h-screen overflow-hidden"
-            : ""
-        }`}
-      >
-        {/* Header */}
-        {!isHomeBannerPage && <Header />}
-
-        {/* Main Content */}
-        <main className={`flex-1 ${isHomeBannerPage ? "m-0 p-0" : ""}`}>
+    <Header/>
+    
           <Routes>
             {/* Home Banner */}
-            <Route
-              path="/"
-              element={<HomeBanner loaderFinished={!showLoader} />}
-            />
+            <Route path="/" element={<HomeBanner />} />
 
             {/* Other Pages */}
+            <Route path="/" element={<Homes />} />
             <Route path="/curtains" element={<Curtains />} />
             <Route path="/textiles" element={<Textiles />} />
             <Route path="/home" element={<Home />} />
@@ -85,11 +69,11 @@ const AppContent = () => {
             <Route path="/consultancy" element={<Consultancy  />} />
            
           </Routes>
-        </main>
+  
 
 
-        {!isHomeBannerPage && <Footer />}
-      </div>
+    <Footer />
+      
     </>
   );
 };
