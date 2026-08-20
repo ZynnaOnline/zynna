@@ -236,16 +236,18 @@ const Contact = () => {
 
 
             {/* Map */}
-            <div className="h-[320px] sm:h-[400px] rounded-[22px] overflow-hidden border border-black/[0.06] shadow-sm">
+<div className="h-[320px] sm:h-[400px] rounded-[22px] overflow-hidden border border-black/[0.06] shadow-sm">
 
-              <iframe
-                title="Zynna Gurgaon Location"
-                src="https://www.google.com/maps?q=DLF%20Phase%20III%20Gurgaon&output=embed"
-                className="w-full h-full border-0"
-                loading="lazy"
-              ></iframe>
+  <iframe
+    title="Zynna Gurgaon Location"
+    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3506.751809215445!2d77.10073927554767!3d28.487020175744558!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390d1ecd4521ec9f%3A0x6c87dc1abbb530c6!2sZynna!5e0!3m2!1sen!2sin!4v1787226021780!5m2!1sen!2sin"
+    className="w-full h-full border-0"
+    allowFullScreen
+    loading="lazy"
+    referrerPolicy="strict-origin-when-cross-origin"
+  ></iframe>
 
-            </div>
+</div>
 
           </div>
 
