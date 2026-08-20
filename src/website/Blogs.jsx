@@ -62,58 +62,7 @@ const Blogs = () => {
   return (
     <main className="w-full overflow-hidden bg-[#f8f8f6]">
 
-      {/* =========================================================
-          HERO
-      ========================================================= */}
-      <section className="relative min-h-[60vh] sm:min-h-[65vh] flex items-center justify-center px-6 lg:px-20 overflow-hidden bg-[#202020]">
-
-        <div
-          className="absolute inset-0 bg-cover bg-center"
-          style={{
-            backgroundImage:
-              "url('https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=2200&q=90')",
-          }}
-        />
-
-        <div className="absolute inset-0 bg-black/60" />
-
-        <div className="absolute inset-0 bg-gradient-to-b from-black/20 via-transparent to-black/40" />
-
-        <div className="relative z-10 max-w-[900px] mx-auto text-center text-white">
-
-          <p className="uppercase tracking-[4px] text-[10px] sm:text-xs text-white/60">
-            The Zynna Journal
-          </p>
-
-          <h1 className="font-serif font-normal text-[46px] sm:text-[62px] lg:text-[78px] leading-[1.02] mt-5">
-            Stories That Shape
-            <br />
-            <span className="italic">Beautiful Spaces</span>
-          </h1>
-
-          <p className="max-w-[650px] mx-auto mt-7 text-white/70 text-[14px] sm:text-[16px] leading-7">
-            Discover stories, ideas and perspectives from the world of
-            furnishing, design, craftsmanship and the evolving Zynna
-            ecosystem.
-          </p>
-
-          <div className="mt-9">
-
-            <a
-              href="#stories"
-              className="inline-flex items-center gap-3 px-7 py-3.5 rounded-full bg-white text-[#222] text-sm font-medium hover:bg-gray-100 transition"
-            >
-              Explore Stories
-              <ArrowUpRight size={16} />
-            </a>
-
-          </div>
-
-        </div>
-      </section>
-
-
-   
+  
       {/* =========================================================
           FEATURED STORY
       ========================================================= */}
@@ -122,7 +71,7 @@ const Blogs = () => {
         className="py-20 sm:py-24 lg:py-28 px-6 lg:px-20 bg-[#f8f8f6]"
       >
 
-        <div className="max-w-[1180px] mx-auto">
+        <div className="w-full mx-auto">
 
           <div className="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-5 mb-10">
 

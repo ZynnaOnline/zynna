@@ -96,7 +96,7 @@ const Footer = () => {
       {/* =========================================================
           FOOTER
       ========================================================= */}
-      <footer className="w-full bg-[#00000] text-[#11111] border-t border-[#e4e2de]">
+      <footer className="w-full bg-[#666666] text-[#11111] border-t border-[#e4e2de]">
 
         {/* =====================================================
             FOOTER CONTENT

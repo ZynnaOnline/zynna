@@ -22,23 +22,6 @@ const Header = () => {
     "/":
       "https://res.cloudinary.com/dbkji7rbd/image/upload/v1781077126/Zynna_Think_Curtains._Think_zynna_hyahqi.png",
 
-    "/curtains":
-      "https://res.cloudinary.com/dbkji7rbd/image/upload/v1781077126/Zynna_Think_Curtains._Think_zynna_hyahqi.png",
-
-    "/textiles":
-      "https://res.cloudinary.com/dbkji7rbd/image/upload/v1781077126/Zynna_Textiles_logo_tol17r.png",
-
-    "/home":
-      "https://res.cloudinary.com/dbkji7rbd/image/upload/v1781077116/Zynna_Home_logo_fo1wps.png",
-
-    "/affiliate":
-      "https://res.cloudinary.com/dbkji7rbd/image/upload/v1781077116/Zynna_Affiliate_Program_logo_aj8mdz.png",
-
-    "/projects":
-      "https://res.cloudinary.com/dbkji7rbd/image/upload/v1781077125/Zynna_Project_logo_botpuw.png",
-
-    "/rsd":
-      "https://res.cloudinary.com/dbkji7rbd/image/upload/v1781077126/Zynna_Think_Curtains._Think_zynna_hyahqi.png",
   };
 
   // CURRENT PAGE LOGO
@@ -62,7 +45,7 @@ const Header = () => {
       <header className="w-full bg-white text-[#832a32]">
 
         {/* TOP BAR */}
-        <div className="w-full bg-[#faf9f5] border-b border-gray-200">
+        <div className="w-full bg-[#f8f5ef] border-b border-gray-200">
           <div className="relative max-w-[1800px] mx-auto h-[40px] px-5 md:px-10 flex items-center justify-center">
 
             <p className="text-[11px] sm:text-xs md:text-sm text-gray-500 tracking-wide text-center">
@@ -134,24 +117,9 @@ const Header = () => {
         <div className="hidden md:block w-full border-b border-gray-200">
           <div className="max-w-[1800px] mx-auto px-5 md:px-10">
 
-            <div className="min-h-[50px] flex items-center justify-between gap-6">
+            <div className="min-h-[50px] flex items-center justify-between gap-6">       
 
-              {/* SHOP */}
-              <Link
-                to="/"
-                className="
-                  text-[14px]
-                  tracking-wide
-                  text-gray-700
-                  hover:text-[#832a32]
-                  transition
-                  whitespace-nowrap
-                "
-              >
-                SHOP
-              </Link>
-
-              {/* NAV ITEMS */}
+            {/* NAV ITEMS */}
               <nav className="flex items-center gap-5 lg:gap-7 xl:gap-8">
 
                 {menuItems.map((item) => (
@@ -206,13 +174,12 @@ const Header = () => {
           <button
             className="
               w-full
-              bg-[#4d4d4d]
+             bg-[#666666]
               text-white
               text-xs
               font-medium
               py-3
               rounded-lg
-              hover:bg-[#333]
               transition
             "
           >

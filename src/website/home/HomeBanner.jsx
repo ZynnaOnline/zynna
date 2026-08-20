@@ -375,13 +375,13 @@ const HomeBanner = ({ loaderFinished }) => {
                 The Foundation
               </p>
 
-              <h3 className="text-4xl sm:text-5xl lg:text-6xl leading-[1.05] font-light mb-12">
+              <h3 className="text-4xl sm:text-5xl lg:text-6xl leading-[1.05] text-[#832a32] font-light mb-12">
                 The core infrastructure behind the Zynna standard.
               </h3>
 
               <div className="space-y-10">
                 <div>
-                  <h4 className="text-xl sm:text-2xl font-medium mb-3">
+                  <h4 className="text-xl sm:text-2xl font-medium text-[#832a32] mb-3">
                     The Global Sourcing Hub
                   </h4>
 
@@ -395,7 +395,7 @@ const HomeBanner = ({ loaderFinished }) => {
                 </div>
 
                 <div>
-                  <h4 className="text-xl sm:text-2xl font-medium mb-3">
+                  <h4 className="text-xl sm:text-2xl font-medium mb-3 text-[#832a32]">
                     The Central Manufacturing Unit
                   </h4>
 
@@ -409,7 +409,7 @@ const HomeBanner = ({ loaderFinished }) => {
                 </div>
 
                 <div>
-                  <h4 className="text-xl sm:text-2xl font-medium mb-3">
+                  <h4 className="text-xl sm:text-2xl font-medium mb-3 text-[#832a32]">
                     The Logistics Engine
                   </h4>
 
@@ -456,7 +456,7 @@ const HomeBanner = ({ loaderFinished }) => {
                 The Studio
               </p>
 
-              <h3 className="text-4xl sm:text-5xl lg:text-6xl leading-[1.05] font-light mb-8">
+              <h3 className="text-4xl sm:text-5xl lg:text-6xl leading-[1.05] font-light mb-8 text-[#832a32]">
                 A collaborative design destination where ideas take shape.
               </h3>
 
@@ -485,7 +485,7 @@ const HomeBanner = ({ loaderFinished }) => {
                 Art & Craft
               </p>
 
-              <h3 className="text-4xl sm:text-5xl lg:text-6xl leading-[1.05] font-light mb-8">
+              <h3 className="text-4xl sm:text-5xl lg:text-6xl leading-[1.05] font-light mb-8 text-[#832a32]">
                 Curtains designed as functional works of art.
               </h3>
 
@@ -520,7 +520,7 @@ const HomeBanner = ({ loaderFinished }) => {
                 Find Us
               </p>
 
-              <h3 className="text-4xl sm:text-5xl lg:text-6xl leading-[1.05] font-light">
+              <h3 className="text-4xl sm:text-5xl lg:text-6xl leading-[1.05] font-light text-[#832a32]">
                 Experience the brand through our design centre and partner
                 network.
               </h3>
