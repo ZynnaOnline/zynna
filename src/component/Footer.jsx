@@ -4,8 +4,7 @@ import {
   FaFacebookF,
   FaWhatsapp,
   FaPhoneAlt,
-  FaPinterest,
-
+  FaLinkedinIn,
 } from "react-icons/fa";
 import { FaXTwitter } from "react-icons/fa6";
 import { FaChevronDown } from "react-icons/fa";
@@ -32,10 +31,9 @@ const Footer = () => {
       link: "https://x.com/zynnashowroom",
     },
     {
-      Icon: FaPinterest,
-      link: "https://in.pinterest.com/zynnashowroom",
+      Icon: FaLinkedinIn,
+      link: "https://www.linkedin.com/company/zynna/",
     },
-  
   ];
 
   const handleSubmit = async (e) => {
@@ -76,10 +74,7 @@ const Footer = () => {
       Swal.fire({
         icon: "error",
         title: "Error",
-        text:
-          error.response?.data?.message ||
-          error.message ||
-          "Server error",
+        text: error.response?.data?.message || error.message || "Server error",
       });
     }
   };
@@ -89,33 +84,24 @@ const Footer = () => {
 
   return (
     <>
-  
-
-
       {/* =========================================================
           FOOTER
       ========================================================= */}
       <footer className="w-full bg-[#666666] text-[#FFFFFF] border-t border-[#e4e2de]">
-
         {/* =====================================================
             FOOTER CONTENT
         ===================================================== */}
         <div className="max-w-[1800px] mx-auto px-6 sm:px-10 lg:px-16 xl:px-20 py-14 lg:py-16">
-
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-x-10 xl:gap-x-16 gap-y-12">
-
-
             {/* =================================================
                 ZYNNA / ABOUT US
             ================================================= */}
             <div>
-
               <h3 className="text-[20x] uppercase tracking-[0.08em] ] mb-7">
                 About Us
               </h3>
 
               <div className="space-y-4 text-[18px] sm:text-xs">
-
                 {/* ZYNNA */}
                 <a
                   href="/"
@@ -129,13 +115,8 @@ const Footer = () => {
                   Zynna
                 </a>
 
-
                 {/* ABOUT US */}
                 <div>
-
-                  
-
-
                   {/* MOBILE ABOUT MENU */}
                   <div
                     className={`
@@ -151,55 +132,33 @@ const Footer = () => {
                       }
                     `}
                   >
-
                     <div className="pl-3 lg:pl-0 space-y-3 text-[18px] ">
-
-                      <a
-                        href="/about/vision"
-                        className="block transition"
-                      >
+                      <a href="/about/vision" className="block transition">
                         Our Vision
                       </a>
 
-                      <a
-                        href="/about/journey"
-                        className="block transition"
-                      >
+                      <a href="/about/journey" className="block transition">
                         Our Journey
                       </a>
 
-                      <a
-                        href="/about/leadership"
-                        className="block  transition"
-                      >
+                      <a href="/about/leadership" className="block  transition">
                         Our Leadership
                       </a>
-
                     </div>
-
                   </div>
-
                 </div>
-
               </div>
-
             </div>
-
 
             {/* =================================================
                 ZYNNA OFFERINGS
             ================================================= */}
             <div>
-
               <h3 className="text-[20x] uppercase tracking-[0.08em]  mb-7">
                 Zynna Offerings
               </h3>
 
               <div className="space-y-4 text-[18px] sm:text-xs">
-
-             
-
-
                 {/* OFFERINGS */}
                 <div
                   className={`
@@ -214,9 +173,7 @@ const Footer = () => {
                     }
                   `}
                 >
-
                   <div className="space-y-4">
-
                     <a
                       href="/curtains"
                       className="block  transition text-[18px]"
@@ -238,35 +195,23 @@ const Footer = () => {
                       Projects
                     </a>
 
-                    <a
-                      href="/home"
-                      className="block transition text-[18px]"
-                    >
+                    <a href="/home" className="block transition text-[18px]">
                       Home
                     </a>
-
-                   
-
                   </div>
-
                 </div>
-
               </div>
-
             </div>
-
 
             {/* =================================================
                 RSD / MEDIA / CAREER
             ================================================= */}
             <div>
-
               <h3 className="text-[20px] uppercase tracking-[0.08em] mb-7">
                 More
               </h3>
 
               <div className="space-y-5 text-[18px] sm:text-xs">
-
                 {/* Bespokes */}
                 <a
                   href="/bespokes"
@@ -318,29 +263,23 @@ const Footer = () => {
                 >
                   Blogs
                 </a>
-
               </div>
-
             </div>
-
 
             {/* =================================================
                 ADDRESS / CONTACT
             ================================================= */}
             <div>
-
               <h3 className="text-[20px] uppercase tracking-[0.08em]  mb-7">
                 Contact Us
               </h3>
 
               <address className="not-italic text-[18px] sm:text-xs leading-6">
-
                 <p className="mb-5  text-[18px]">
                   S-56/20, DLF Phase-III
                   <br />
                   Gurgaon, India-122002
                 </p>
-
 
                 <p className="mb-4  text-[18px]">
                   Email:
@@ -356,7 +295,6 @@ const Footer = () => {
                   </a>
                 </p>
 
-
                 <a
                   href="tel:+918800361361"
                   className="
@@ -367,35 +305,24 @@ const Footer = () => {
                     transition
                   "
                 >
-
                   <FaPhoneAlt className="text-[10px]" />
 
-                  <span>
-                    8800361361
-                  </span>
-
+                  <span>8800361361</span>
                 </a>
-
               </address>
-
             </div>
-
 
             {/* =================================================
               Find us on
             ================================================= */}
             <div>
-
               {/* FIND US */}
-              <div >
-
+              <div>
                 <h3 className="text-[20px] uppercase tracking-[0.08em]  mb-4">
                   Find Us On
                 </h3>
 
-
                 <div className="flex items-center gap-4">
-
                   {socials.map(({ Icon, link }, i) => (
                     <a
                       key={i}
@@ -411,41 +338,46 @@ const Footer = () => {
                       <Icon className="text-base" />
                     </a>
                   ))}
-
                 </div>
-
               </div>
-
             </div>
-
           </div>
-
 
           {/* =================================================
               GOOGLE MAP
           ================================================= */}
           <div className="mt-14 pt-8 border-t border-[#dedcd7]">
-
             {/* Map */}
-<div className="h-[320px] sm:h-[400px] rounded-[22px] overflow-hidden border border-black/[0.06] shadow-sm">
-
-  <iframe
-    title="Zynna Gurgaon Location"
-    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3506.751809215445!2d77.10073927554767!3d28.487020175744558!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390d1ecd4521ec9f%3A0x6c87dc1abbb530c6!2sZynna!5e0!3m2!1sen!2sin!4v1787226021780!5m2!1sen!2sin"
-    className="w-full h-full border-0"
-    allowFullScreen
-    loading="lazy"
-    referrerPolicy="strict-origin-when-cross-origin"
-  ></iframe>
-
-</div>
-
+            <div className="h-[320px] sm:h-[400px] rounded-[22px] overflow-hidden border border-black/[0.06] shadow-sm">
+              <iframe
+                title="Zynna Gurgaon Location"
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3506.751809215445!2d77.10073927554767!3d28.487020175744558!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390d1ecd4521ec9f%3A0x6c87dc1abbb530c6!2sZynna!5e0!3m2!1sen!2sin!4v1787226021780!5m2!1sen!2sin"
+                className="w-full h-full border-0"
+                allowFullScreen
+                loading="lazy"
+                referrerPolicy="strict-origin-when-cross-origin"
+              ></iframe>
+            </div>
           </div>
-
         </div>
 
-      </footer>   
+        {/* =================================================
+          COPYRIGHT
+         =================================================*/}
+        
+   <div className="w-full bg-[#f8f5ef] border-t border-black/[0.08]">
+  <div className="max-w-[1400px] mx-auto px-3 sm:px-5 md:px-8 lg:px-11 py-4">
+    
+    <div className="flex items-center justify-center">
+      <p className="text-[9px] sm:text-[10px] uppercase tracking-[0.28em] text-[#6f232a] text-center">
+        © {new Date().getFullYear()} Zynna. All Rights Reserved.
+      </p>
+    </div>
 
+  </div>
+    </div>
+        
+      </footer>
     </>
   );
 };

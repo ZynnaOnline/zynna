@@ -59,40 +59,27 @@ const banners = [
 ];
 
 const projectLogos = [
-  "https://res.cloudinary.com/dbkji7rbd/image/upload/v1779088781/Banks02_beprji.png",
-  "https://res.cloudinary.com/dbkji7rbd/image/upload/v1779088781/Banks01_kisrtr.png",
-  "https://res.cloudinary.com/dbkji7rbd/image/upload/v1779088781/corporate01_zdzvga.png",
-  "https://res.cloudinary.com/dbkji7rbd/image/upload/v1779088781/corporate03_t0jhaa.png",
-  "https://res.cloudinary.com/dbkji7rbd/image/upload/v1779088781/corporate02_tn8buo.png",
-  "https://res.cloudinary.com/dbkji7rbd/image/upload/v1779088781/corporate04_inzs7p.png",
-  "https://res.cloudinary.com/dbkji7rbd/image/upload/v1779088781/corporate05_r38exz.png",
-  "https://res.cloudinary.com/dbkji7rbd/image/upload/v1779088789/corporate08_uw8gqh.png",
-  "https://res.cloudinary.com/dbkji7rbd/image/upload/v1779088789/corporate09_qm61qr.png",
-  "https://res.cloudinary.com/dbkji7rbd/image/upload/v1779088789/corporate06_ddodpj.png",
-  "https://res.cloudinary.com/dbkji7rbd/image/upload/v1779088790/corporate10_zejvp1.png",
-  "https://res.cloudinary.com/dbkji7rbd/image/upload/v1779088790/education02_kwxrlw.png",
-  "https://res.cloudinary.com/dbkji7rbd/image/upload/v1779088790/education01_dnpyxe.png",
-  "https://res.cloudinary.com/dbkji7rbd/image/upload/v1779088805/education03_il304j.png",
-  "https://res.cloudinary.com/dbkji7rbd/image/upload/v1779088826/embassy01_j616wf.png",
-  "https://res.cloudinary.com/dbkji7rbd/image/upload/v1779088845/embassy02_gon30w.png",
-  "https://res.cloudinary.com/dbkji7rbd/image/upload/v1779088865/Hospital02_elom3g.png",
-  "https://res.cloudinary.com/dbkji7rbd/image/upload/v1779088865/Hotels01_jzzlct.png",
-  "https://res.cloudinary.com/dbkji7rbd/image/upload/v1779088865/embassy03_rq7co8.png",
-  "https://res.cloudinary.com/dbkji7rbd/image/upload/v1779088865/Hotels02_ogpzxi.png",
-  "https://res.cloudinary.com/dbkji7rbd/image/upload/v1779088866/Hotels03_ys5hpe.png",
-  "https://res.cloudinary.com/dbkji7rbd/image/upload/v1779088865/Hospital01_h7xnnm.png",
-  "https://res.cloudinary.com/dbkji7rbd/image/upload/v1779088866/Hotels04_e5pmpf.png",
-  "https://res.cloudinary.com/dbkji7rbd/image/upload/v1779088866/Hotels05_btpcp4.png",
-  "https://res.cloudinary.com/dbkji7rbd/image/upload/v1779088866/Hotels07_mlfpcl.png",
-  "https://res.cloudinary.com/dbkji7rbd/image/upload/v1779088866/Hotels08_aa9ehz.png",
-  "https://res.cloudinary.com/dbkji7rbd/image/upload/v1779088866/Hotels06_p7kxvn.png",
-  "https://res.cloudinary.com/dbkji7rbd/image/upload/v1779088867/restaurant01_xilxiz.png",
-  "https://res.cloudinary.com/dbkji7rbd/image/upload/v1779088883/restaurant02_y58lmv.png",
-  "https://res.cloudinary.com/dbkji7rbd/image/upload/v1779088903/restaurant03_edpa3l.png",
-  "https://res.cloudinary.com/dbkji7rbd/image/upload/v1779088903/restaurant04_f53ybp.png",
+ 
+  "https://res.cloudinary.com/dbkji7rbd/image/upload/v1782128602/WhatsApp_Image_2026-06-11_at_13.58.23_lhguog.jpg",
+  "https://res.cloudinary.com/dbkji7rbd/image/upload/v1781089281/WhatsApp_Image_2026-05-26_at_17.01.54_g9qclk.jpg",
+  "https://res.cloudinary.com/dbkji7rbd/image/upload/v1782286501/1_ecwt02.jpg",
+  "https://res.cloudinary.com/dbkji7rbd/image/upload/v1782286501/2_nqzerl.jpg",
+  "https://res.cloudinary.com/dbkji7rbd/image/upload/v1782286502/3_mmynr0.jpg",
+  "https://res.cloudinary.com/dbkji7rbd/image/upload/v1782286506/11_d6zyy0.jpg",
+  "https://res.cloudinary.com/dbkji7rbd/image/upload/v1781089280/WhatsApp_Image_2026-05-26_at_15.20.40_ndqvwm.jpg",
+  "https://res.cloudinary.com/dbkji7rbd/image/upload/v1782286502/5_nlx6wc.jpg",
+  "https://res.cloudinary.com/dbkji7rbd/image/upload/v1782286502/4_thy5ff.jpg",
+  "https://res.cloudinary.com/dbkji7rbd/image/upload/v1782286502/6_ujwbrq.jpg",
+  "https://res.cloudinary.com/dbkji7rbd/image/upload/v1782286506/10_xajh3q.jpg",
+  "https://res.cloudinary.com/dbkji7rbd/image/upload/v1782286503/7_djhrwo.jpg",
+  "https://res.cloudinary.com/dbkji7rbd/image/upload/v1781074611/Thread_Stories_black_logo_xox24s.png",
+  "https://res.cloudinary.com/dbkji7rbd/image/upload/v1781074612/Print_Stories_black_logo_chiw9s.png",
+  "https://res.cloudinary.com/dbkji7rbd/image/upload/v1781074612/Maison_Stories_black_logo_kbtelg.png",
+  "https://res.cloudinary.com/dbkji7rbd/image/upload/v1782286505/8_khrgxw.jpg",
+  "https://res.cloudinary.com/dbkji7rbd/image/upload/v1782286506/9_v2mo5h.jpg",
 ];
 
-const Projects = () => {
+const Portfolio = () => {
   useEffect(() => {
     window.scrollTo(0, 0);
   }, []);
@@ -688,11 +675,11 @@ const Projects = () => {
               CLIENTS INTRO
           ================================================= */}
 
-          <div className="py-20 sm:py-24 lg:py-32">
+          <div className="py-10 sm:py-14 lg:py-12">
 
             <div className="text-center max-w-[750px] mx-auto">
 
-              <p className="uppercase tracking-[3px] text-[10px] sm:text-xs text-[#99928a]">
+              <p className="uppercase tracking-[3px] text-[40px] sm:text-3xl text-[#99928a]">
                 Our Clients
               </p>
 
@@ -713,16 +700,18 @@ const Projects = () => {
             </div>
 
           </div>
-
+         
+          
         </div>
 
         {/* =====================================================
             CLIENT LOGOS
         ===================================================== */}
 
-        <section className="border-y border-black/[0.10] px-6 sm:px-8 lg:px-16 py-16 sm:py-20 lg:py-28 bg-[#f8f5ef]">
-
+        <section className="border-y border-black/[0.10] px-4 sm:px-5 lg:px-10 py-10 sm:py-10 lg:py-18 bg-[#f8f5ef]">
+             
           <div className="max-w-[1280px] mx-auto">
+            
 
             <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 border-t border-l border-black/[0.08]">
 
@@ -730,13 +719,13 @@ const Projects = () => {
 
                 <div
                   key={index}
-                  className="h-[120px] sm:h-[140px] md:h-[155px] flex items-center justify-center p-5 sm:p-7 border-r border-b border-black/[0.08] bg-[#faf9f5] group"
+                  className="h-[120px] sm:h-[140px] md:h-[155px] flex items-center justify-center p-5 sm:p-7 border-r border-b border-black/[0.08]  bg-white"
                 >
 
                   <img
                     src={logo}
                     alt={`Zynna client logo ${index + 1}`}
-                    className="w-full max-w-[145px] sm:max-w-[165px] md:max-w-[180px] max-h-[75px] object-contain grayscale opacity-65 transition-all duration-500 group-hover:grayscale-0 group-hover:opacity-100 group-hover:scale-105"
+                    className="w-full max-w-[145px] sm:max-w-[165px] md:max-w-[180px] max-h-[75px] object-contain grayscale opacity-65 transition-all duration-500 "
                   />
 
                 </div>
@@ -753,7 +742,7 @@ const Projects = () => {
             FINAL CTA
         ===================================================== */}
 
-        <section className="bg-[#f8f5ef] px-6 sm:px-8 lg:px-16 py-24 sm:py-28 lg:py-36">
+        <section className="bg-white px-6 sm:px-8 lg:px-16 py-24 sm:py-28 lg:py-36">
 
           <div className="max-w-[950px] mx-auto text-center">
 
@@ -786,4 +775,4 @@ const Projects = () => {
   );
 };
 
-export default Projects;
+export default Portfolio;

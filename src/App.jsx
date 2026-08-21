@@ -12,7 +12,7 @@ import Contact from "./website/Contact"
 import Blogs from "./website/Blogs"
 
 import HomeBanner from "./website/home/HomeBanner";
-import Projects from "./website/home/zynnaofferings/Projects"
+import Portfolio from "./website/home/zynnaofferings/Protfolio"
 import Curtains from "./website/home/zynnaofferings/Curtains";
 import Textiles from "./website/home/zynnaofferings/Textiles";
 import Home from "./website/home/zynnaofferings/Home";
@@ -55,7 +55,7 @@ const AppContent = () => {
             <Route path="/curtains" element={<Curtains />} />
             <Route path="/textiles" element={<Textiles />} />
             <Route path="/home" element={<Home />} />
-            <Route path="/projects" element={<Projects />} />
+            <Route path="/portfolio" element={<Portfolio />} />
             <Route path="/rsd" element={<RSD />} />
             <Route path="/career" element={<Career />} />
             <Route path="/apply" element={<Apply />} />

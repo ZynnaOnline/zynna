@@ -29,7 +29,7 @@ const Header = () => {
 
   const menuItems = [
     { name: "Why Zynna", path: "/about/vision" },
-    { name: "Portfolio", path: "/projects" },
+    { name: "Portfolio", path: "/portfolio" },
     { name: "Bespokes", path: "/bespokes" },
     { name: "Curtains", path: "/curtains" },
     { name: "Textiles", path: "/textiles" },
