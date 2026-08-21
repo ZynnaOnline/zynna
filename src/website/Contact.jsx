@@ -23,7 +23,7 @@ const Contact = () => {
       {/* =========================================================
           HERO
       ========================================================= */}
-      <section className="relative min-h-[55vh] flex items-center justify-center px-6 lg:px-20 bg-[#202020] overflow-hidden">
+      <section className="relative min-h-[55vh] flex items-center justify-center px-6 lg:px-20  overflow-hidden">
 
         {/* Background */}
         <div
@@ -58,7 +58,7 @@ const Contact = () => {
       {/* =========================================================
           CONTACT INFORMATION + FORM
       ========================================================= */}
-      <section className="py-20 sm:py-24 lg:py-28 px-6 lg:px-20 bg-[#f8f8f6]">
+      <section className="py-20 sm:py-24 lg:py-28 px-6 lg:px-20 bg-white ">
 
         <div className="max-w-[1180px] mx-auto">
 
@@ -87,7 +87,7 @@ const Contact = () => {
             {/* =====================================================
                 LEFT CONTACT CARD
             ===================================================== */}
-            <div className="relative bg-[#202020] text-white rounded-[22px] p-8 sm:p-10 lg:p-12 overflow-hidden">
+            <div className="relative bg-[#f8f5ef] text-black rounded-[22px] p-8 sm:p-10 lg:p-12 overflow-hidden">
 
               {/* Decorative Circle */}
               <div className="absolute -right-24 -top-24 w-64 h-64 border border-white/10 rounded-full" />
@@ -97,7 +97,7 @@ const Contact = () => {
 
               <div className="relative z-10">
 
-                <p className="uppercase tracking-[3px] text-xs text-white/50">
+                <p className="uppercase tracking-[3px] text-xs">
                   Contact Details
                 </p>
 
@@ -105,7 +105,7 @@ const Contact = () => {
                   We’d love to hear from you.
                 </h3>
 
-                <p className="mt-5 text-white/60 leading-7 text-[14px] sm:text-[15px] max-w-[430px]">
+                <p className="mt-5  leading-7 text-[14px] sm:text-[15px] max-w-[430px]">
                   Visit us, write to us or give us a call. Our team will be
                   happy to assist you with your enquiry.
                 </p>
@@ -119,11 +119,11 @@ const Contact = () => {
                   </div>
 
                   <div>
-                    <p className="text-xs uppercase tracking-[2px] text-white/40 mb-2">
+                    <p className="text-xs uppercase tracking-[2px]  mb-2">
                       Visit Us
                     </p>
 
-                    <p className="text-[15px] leading-7 text-white/80">
+                    <p className="text-[15px] leading-7 ">
                       S-56/20, DLF Phase-III
                       <br />
                       Gurgaon, India - 122002
@@ -141,13 +141,13 @@ const Contact = () => {
                   </div>
 
                   <div>
-                    <p className="text-xs uppercase tracking-[2px] text-white/40 mb-2">
+                    <p className="text-xs uppercase tracking-[2px]  mb-2">
                       Email Us
                     </p>
 
                     <a
                       href="mailto:info@zynna.in"
-                      className="text-[15px] text-white/80 hover:text-white transition"
+                      className="text-[15px]  transition"
                     >
                       info@zynna.in
                     </a>
@@ -164,13 +164,13 @@ const Contact = () => {
                   </div>
 
                   <div>
-                    <p className="text-xs uppercase tracking-[2px] text-white/40 mb-2">
+                    <p className="text-xs uppercase tracking-[2px]  mb-2">
                       Call Us
                     </p>
 
                     <a
                       href="tel:8800361361"
-                      className="text-[15px] text-white/80 hover:text-white transition"
+                      className="text-[15px]  hover:text-white transition"
                     >
                       +91 88003 61361
                     </a>
@@ -194,7 +194,7 @@ const Contact = () => {
       {/* =========================================================
           MAP / LOCATION
       ========================================================= */}
-      <section className="px-6 lg:px-20 pb-20 sm:pb-24 lg:pb-28 bg-[#f8f8f6]">
+      <section className="px-6 lg:px-20 pb-20 sm:pb-24 lg:pb-28 bg-[#f8f5ef]">
 
         <div className="max-w-[1180px] mx-auto">
 
@@ -261,7 +261,7 @@ const Contact = () => {
       {/* =========================================================
           MAIN CONTAINER
       ========================================================= */}
-      <div className="w-full bg-white text-[#1a1a1a]">
+      <div className="w-full bg-white text-white">
         {/* =====================================================
        MAIN CONTAINER
   ===================================================== */}

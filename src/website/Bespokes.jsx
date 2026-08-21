@@ -111,7 +111,7 @@ const Bespokes = () => {
       {/* =========================================================
           INTRODUCTION
       ========================================================= */}
-      <section className="py-20 sm:py-24 lg:py-32 px-6 lg:px-20 bg-white">
+      <section className="py-20 sm:py-24 lg:py-32 px-6 lg:px-20 bg-[#f8f5ef]">
 
         <div className="max-w-[900px] mx-auto text-center">
 
@@ -146,7 +146,7 @@ const Bespokes = () => {
       {/* =========================================================
           FEATURE IMAGE + STORY
       ========================================================= */}
-      <section className="py-20 sm:py-24 lg:py-28 px-6 lg:px-20 bg-[#f8f8f6]">
+      <section className="py-20 sm:py-24 lg:py-28 px-6 lg:px-20 bg-white">
 
         <div className="max-w-[1180px] mx-auto grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-16 items-center">
 
@@ -253,7 +253,7 @@ const Bespokes = () => {
       {/* =========================================================
           WHAT WE BESPOKE
       ========================================================= */}
-      <section className="py-20 sm:py-24 lg:py-28 px-6 lg:px-20 bg-white">
+      <section className="py-20 sm:py-24 lg:py-28 px-6 lg:px-20 bg-[#f8f5ef]">
 
         <div className="max-w-[1180px] mx-auto">
 
@@ -287,7 +287,7 @@ const Bespokes = () => {
                   key={item.title}
                   className={`
                     p-7 sm:p-8 lg:p-9
-                    bg-[#f8f8f6]
+                   bg-white
                     min-h-[270px]
                     ${
                       index !== bespokeFeatures.length - 1
@@ -327,7 +327,7 @@ const Bespokes = () => {
       {/* =========================================================
           PROCESS
       ========================================================= */}
-      <section className="py-20 sm:py-24 lg:py-32 px-6 lg:px-20 bg-[#f1f1ed]">
+      <section className="py-20 sm:py-24 lg:py-32 px-6 lg:px-20 bg-white">
 
         <div className="max-w-[1100px] mx-auto">
 
@@ -383,7 +383,7 @@ const Bespokes = () => {
       {/* =========================================================
           BESPOKE FOR EVERY SPACE
       ========================================================= */}
-      <section className="py-20 sm:py-24 lg:py-28 px-6 lg:px-20 bg-white">
+      <section className="py-20 sm:py-24 lg:py-28 px-6 lg:px-20 bg-[#f8f5ef]">
 
         <div className="max-w-[1180px] mx-auto">
 
@@ -451,7 +451,7 @@ const Bespokes = () => {
       {/* =========================================================
           BRAND STATEMENT
       ========================================================= */}
-      <section className="py-24 sm:py-28 lg:py-32 px-6 lg:px-20 bg-[#f8f8f6]">
+      <section className="py-24 sm:py-28 lg:py-32 px-6 lg:px-20 bg-white">
 
         <div className="max-w-[900px] mx-auto text-center">
 

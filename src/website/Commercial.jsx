@@ -50,7 +50,7 @@ const Commercial = () => {
       {/* =========================================================
           HERO
       ========================================================= */}
-      <section className="relative min-h-[65vh] sm:min-h-[70vh] flex items-center justify-center px-6 lg:px-20 overflow-hidden bg-[#202020]">
+      <section className="relative min-h-[65vh] sm:min-h-[70vh] flex items-center justify-center px-6 lg:px-20 overflow-hidden bg-[#f8f5ef]">
 
         <div
           className="absolute inset-0 bg-cover bg-center"
@@ -133,7 +133,7 @@ const Commercial = () => {
       {/* =========================================================
           IMAGE + CONTENT
       ========================================================= */}
-      <section className="py-20 sm:py-24 lg:py-28 px-6 lg:px-20 bg-[#f8f8f6]">
+      <section className="py-20 sm:py-24 lg:py-28 px-6 lg:px-20 bg-[#f8f5ef]">
 
         <div className="max-w-[1180px] mx-auto grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-16 items-center">
 
@@ -268,7 +268,7 @@ const Commercial = () => {
                   key={sector.title}
                   className={`
                     p-7 sm:p-8 lg:p-9
-                    bg-[#f8f8f6]
+                    bg-[#f8f5ef]
                     min-h-[290px]
                     ${
                       index !== sectors.length - 1
@@ -308,7 +308,7 @@ const Commercial = () => {
       {/* =========================================================
           SCHOOLS / HOTEL FEATURE
       ========================================================= */}
-      <section className="py-20 sm:py-24 lg:py-28 px-6 lg:px-20 bg-[#f1f1ed]">
+      <section className="py-20 sm:py-24 lg:py-28 px-6 lg:px-20 bg-[#f8f5ef]">
 
         <div className="max-w-[1180px] mx-auto">
 
@@ -431,7 +431,7 @@ const Commercial = () => {
 
               <div
                 key={item}
-                className="flex items-center gap-4 border border-black/[0.07] rounded-xl px-5 py-5 bg-[#f8f8f6]"
+                className="flex items-center gap-4 border border-black/[0.07] rounded-xl px-5 py-5 bg-[#f8f5ef]"
               >
 
                 <span className="font-serif text-lg text-gray-300">
@@ -455,7 +455,7 @@ const Commercial = () => {
       {/* =========================================================
           PROCESS
       ========================================================= */}
-      <section className="py-20 sm:py-24 lg:py-28 px-6 lg:px-20 bg-[#f1f1ed]">
+      <section className="py-20 sm:py-24 lg:py-28 px-6 lg:px-20 bg-[#f8f5ef]">
 
         <div className="max-w-[1100px] mx-auto">
 

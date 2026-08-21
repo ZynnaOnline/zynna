@@ -5,7 +5,7 @@ import {
   FaWhatsapp,
   FaPhoneAlt,
   FaPinterest,
-  FaLinkedinIn,
+
 } from "react-icons/fa";
 import { FaXTwitter } from "react-icons/fa6";
 import { FaChevronDown } from "react-icons/fa";
@@ -35,10 +35,7 @@ const Footer = () => {
       Icon: FaPinterest,
       link: "https://in.pinterest.com/zynnashowroom",
     },
-    {
-      Icon: FaLinkedinIn,
-      link: "https://www.linkedin.com/company/zynna",
-    },
+  
   ];
 
   const handleSubmit = async (e) => {
@@ -136,39 +133,7 @@ const Footer = () => {
                 {/* ABOUT US */}
                 <div>
 
-                  <button
-                    onClick={() =>
-                      setFooterAboutOpen(!footerAboutOpen)
-                    }
-                    className="
-                      w-full
-                      flex
-                      items-center
-                      justify-between
-                      text-left
-                    
-                      transition
-                       text-[18px]
-                    "
-                  >
-
-                    <span>About Us</span>
-
-                    <FaChevronDown
-                      className={`
-                        text-[18px]
-                        transition-transform
-                        duration-300
-                        lg:hidden
-                        ${
-                          footerAboutOpen
-                            ? "rotate-180"
-                            : ""
-                        }
-                      `}
-                    />
-
-                  </button>
+                  
 
 
                   {/* MOBILE ABOUT MENU */}
@@ -280,12 +245,7 @@ const Footer = () => {
                       Home
                     </a>
 
-                    <a
-                      href="/affiliate"
-                      className="block  transition text-[18px]"
-                    >
-                      Affiliate
-                    </a>
+                   
 
                   </div>
 
@@ -305,47 +265,58 @@ const Footer = () => {
                 More
               </h3>
 
-              <div className="space-y-5 text-[20px] sm:text-xs">
+              <div className="space-y-5 text-[18px] sm:text-xs">
 
-                {/* RSD */}
+                {/* Bespokes */}
                 <a
-                  href="/rsd"
+                  href="/bespokes"
                   className="
                     block
                   
                     transition
-                    text-[20px]
+                    text-[18px]
                   "
                 >
-                  RSD
+                  Bespokes
                 </a>
 
-
-                {/* MEDIA */}
+                {/* commercial */}
                 <a
-                  href="/media"
-                  className="
-                    block
-                    
-                    transition
-                    text-[20px]
-                  "
-                >
-                  Media
-                </a>
-
-
-                {/* CAREER */}
-                <a
-                  href="/career"
+                  href="/commercial"
                   className="
                     block
                   
                     transition
-                    text-[20px]
+                    text-[18px]
                   "
                 >
-                  Career
+                  Commercial
+                </a>
+
+                {/* consultancy */}
+                <a
+                  href="/consultancy"
+                  className="
+                    block
+                  
+                    transition
+                    text-[18px]
+                  "
+                >
+                  Consultancy
+                </a>
+
+                {/* Blogs */}
+                <a
+                  href="/blogs"
+                  className="
+                    block
+                  
+                    transition
+                    text-[18px]
+                  "
+                >
+                  Blogs
                 </a>
 
               </div>
@@ -429,7 +400,7 @@ const Footer = () => {
                     <a
                       key={i}
                       href={link}
-                      target="_blank"
+                      target="_self"
                       rel="noopener noreferrer"
                       className="
                         

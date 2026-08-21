@@ -77,7 +77,7 @@ const Consultancy = () => {
       {/* =========================================================
           HERO
       ========================================================= */}
-      <section className="relative min-h-[68vh] sm:min-h-[72vh] flex items-center justify-center px-6 lg:px-20 overflow-hidden bg-[#202020]">
+      <section className="relative min-h-[68vh] sm:min-h-[72vh] flex items-center justify-center px-6 lg:px-20 overflow-hidden bg-[#f8f5ef]">
 
         <div
           className="absolute inset-0 bg-cover bg-center"
@@ -167,7 +167,7 @@ const Consultancy = () => {
       {/* =========================================================
           ABOUT RETEISH
       ========================================================= */}
-      <section className="py-20 sm:py-24 lg:py-28 px-6 lg:px-20 bg-[#f8f8f6]">
+      <section className="py-20 sm:py-24 lg:py-28 px-6 lg:px-20 bg-[#f8f5ef]">
 
         <div className="max-w-[1180px] mx-auto grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-16 items-center">
 
@@ -183,13 +183,13 @@ const Consultancy = () => {
 
             <div className="absolute bottom-5 left-5 right-5">
 
-              <div className="bg-white/90 backdrop-blur-md rounded-xl p-5">
+              <div className="bg-[#f8f5ef] backdrop-blur-md rounded-xl p-5">
 
                 <p className="uppercase tracking-[2px] text-[9px] text-gray-400">
                   Reteish Sharma
                 </p>
 
-                <p className="font-serif text-xl text-[#252525] mt-2">
+                <p className="font-serif text-xl  mt-2">
                   Entrepreneur & Private Business Coach
                 </p>
 
@@ -285,7 +285,7 @@ const Consultancy = () => {
 
               <div
                 key={item}
-                className="bg-[#f8f8f6] border border-black/[0.06] rounded-[18px] p-7 sm:p-9 min-h-[230px]"
+                className="bg-[#f8f5ef] border border-black/[0.06] rounded-[18px] p-7 sm:p-9 min-h-[230px]"
               >
 
                 <span className="font-serif text-[30px] text-gray-300">
@@ -321,7 +321,7 @@ const Consultancy = () => {
       ========================================================= */}
       <section
         id="programs"
-        className="py-20 sm:py-24 lg:py-32 px-6 lg:px-20 bg-[#f1f1ed]"
+        className="py-20 sm:py-24 lg:py-32 px-6 lg:px-20 bg-[#f8f5ef]"
       >
 
         <div className="max-w-[1180px] mx-auto">
@@ -495,7 +495,7 @@ const Consultancy = () => {
       {/* =========================================================
           WHO IT IS FOR
       ========================================================= */}
-      <section className="py-20 sm:py-24 lg:py-28 px-6 lg:px-20 bg-[#f8f8f6]">
+      <section className="py-20 sm:py-24 lg:py-28 px-6 lg:px-20 bg-[#f8f5ef]">
 
         <div className="max-w-[1100px] mx-auto text-center">
 

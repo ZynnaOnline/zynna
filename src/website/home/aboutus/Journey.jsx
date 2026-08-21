@@ -37,177 +37,570 @@ const Journey = () => {
   ];
 
   return (
-    <main className="bg-[#faf9f5] text-[#4b4b4b]">
+    <main className="w-full overflow-hidden bg-white text-[#292929]">
 
-      {/* Hero Banner */}
-      <section className="w-full border-b border-[#d8d6d0]">
-        <picture>
-          <source media="(max-width:768px)" srcSet={mobileBanner} />
+      {/* =========================================================
+          HERO
+      ========================================================= */}
+
+      <section
+        className="
+          relative
+          w-full
+          min-h-[72vh]
+          sm:min-h-[76vh]
+          overflow-hidden
+          bg-[#f8f5ef]
+        "
+      >
+        <picture className="absolute inset-0 block w-full h-full">
+          <source
+            media="(max-width:768px)"
+            srcSet={mobileBanner}
+          />
 
           <img
             src={desktopBanner}
             alt="Zynna Journey"
-            className="w-full h-[58vh] sm:h-[68vh] md:h-[82vh] object-cover block"
+            className="
+              block
+              w-full
+              h-full
+              object-cover
+              object-center
+            "
           />
         </picture>
+
+        <div className="absolute inset-0 bg-black/10 pointer-events-none" />
+
+        <div
+          className="
+            absolute
+            bottom-0
+            left-0
+            right-0
+            w-full
+            px-6
+            sm:px-8
+            md:px-12
+            lg:px-16
+            pb-8
+            sm:pb-10
+            lg:pb-14
+          "
+        >
+          <div className="w-full max-w-[1400px] mx-auto">
+            <p
+              className="
+                uppercase
+                tracking-[4px]
+                text-[9px]
+                sm:text-[10px]
+                text-white/80
+              "
+            >
+              Zynna Journey
+            </p>
+          </div>
+        </div>
       </section>
 
-      {/* Heading */}
-      <section className="border-b border-[#cfcfc9] bg-[#faf9f5]">
-        <div className="max-w-6xl mx-auto px-6 sm:px-10 md:px-16 py-20 md:py-28">
-          <div className="max-w-4xl mx-auto text-center">
+      {/* =========================================================
+          STORY HEADING
+      ========================================================= */}
 
-            <p className="text-[11px] md:text-xs tracking-[0.28em] uppercase text-[#666] mb-7">
+      <section className="w-full bg-white border-b border-black/[0.08]">
+        <div
+          className="
+            max-w-[1400px]
+            mx-auto
+            px-6
+            sm:px-8
+            md:px-12
+            lg:px-16
+            py-20
+            sm:py-24
+            lg:py-32
+          "
+        >
+          <div className="max-w-[1000px] mx-auto text-center">
+
+            <p
+              className="
+                uppercase
+                tracking-[0.28em]
+                text-[10px]
+                sm:text-[11px]
+                text-[#6f232a]
+                mb-6
+              "
+            >
               OUR STORY
             </p>
 
-            <h1 className="font-serif text-[38px] sm:text-5xl md:text-6xl lg:text-[68px] leading-[1.08] font-normal text-[#454545]">
+            <div className="w-14 h-px bg-[#6f232a] mx-auto mb-8" />
+
+            <h1
+              className="
+                font-serif
+                text-[38px]
+                sm:text-[48px]
+                md:text-[58px]
+                lg:text-[68px]
+                leading-[1.05]
+                font-normal
+                tracking-[-0.025em]
+                text-[#6f232a]
+              "
+            >
               A Legacy of Craftsmanship &amp; Luxury
             </h1>
 
-            <div className="w-16 h-px bg-[#777] mx-auto mt-9" />
+          </div>
+        </div>
+      </section>
+
+      {/* =========================================================
+          STORY CONTENT
+      ========================================================= */}
+
+      <section
+        className="
+          w-full
+          bg-[#f8f5ef]
+          border-b
+          border-black/[0.08]
+        "
+      >
+        <div
+          className="
+            max-w-[1400px]
+            mx-auto
+            px-6
+            sm:px-8
+            md:px-12
+            lg:px-16
+            py-20
+            sm:py-24
+            lg:py-32
+          "
+        >
+          <div
+            className="
+              max-w-[1000px]
+              mx-auto
+              grid
+              grid-cols-1
+              lg:grid-cols-12
+              gap-10
+              lg:gap-20
+            "
+          >
+
+            {/* LEFT LABEL */}
+
+            <div className="lg:col-span-3">
+              <p
+                className="
+                  uppercase
+                  tracking-[0.28em]
+                  text-[10px]
+                  sm:text-[11px]
+                  text-[#6f232a]
+                "
+              >
+                OUR STORY
+              </p>
+
+              <div className="w-12 h-px bg-[#6f232a] mt-5" />
+            </div>
+
+            {/* RIGHT CONTENT */}
+
+            <div
+              className="
+                lg:col-span-9
+                space-y-7
+                md:space-y-8
+                text-[15px]
+                sm:text-[16px]
+                md:text-[17px]
+                leading-[1.9]
+                text-[#555]
+              "
+            >
+              <p>
+                Zynna was born from a passion for creating elegant, timeless, and
+                luxurious living spaces through premium window treatments and
+                home furnishings.
+              </p>
+
+              <p>
+                With roots dating back to <strong>1970</strong>, the journey began
+                with <strong>Deepak Furnishings</strong>, where decades of
+                craftsmanship, quality, and customer trust built a strong
+                foundation.
+              </p>
+
+              <p>
+                Driven by a vision to bring customised, world-class drapery and
+                furnishing solutions under one roof, Zynna evolved into a premium
+                brand specialising in curtains, blinds, drapes, upholstery, and
+                luxury furnishing solutions.
+              </p>
+
+              <p>
+                Today, Zynna stands as a multi-dimensional furnishing ecosystem,
+                built to serve both lifestyle and business needs through five
+                specialised verticals that shape our identity and growth.
+              </p>
+            </div>
 
           </div>
         </div>
       </section>
 
-      {/* Story Content */}
-      <section className="bg-[#faf9f5] border-b border-[#d2d1cb]">
-        <div className="max-w-5xl mx-auto px-6 sm:px-10 md:px-16 py-16 md:py-24">
+       {/* =========================================================
+          FIVE PILLARS OF ZYNNA
+      ========================================================= */}
 
-          <div className="max-w-4xl mx-auto space-y-7 md:space-y-8 text-[15px] md:text-base leading-7 md:leading-8 text-[#5e5e5e]">
+      <section
+        className="
+          w-full
+          bg-white
+          border-b
+          border-black/[0.08]
+        "
+      >
+        <div
+          className="
+            max-w-[1400px]
+            mx-auto
+            px-6
+            sm:px-8
+            md:px-12
+            lg:px-16
+            py-20
+            sm:py-24
+            lg:py-32
+          "
+        >
 
-            <p>
-              Zynna was born from a passion for creating elegant, timeless, and
-              luxurious living spaces through premium window treatments and
-              home furnishings.
-            </p>
+          {/* SECTION HEADER */}
 
-            <p>
-              With roots dating back to <strong>1970</strong>, the journey began
-              with <strong>Deepak Furnishings</strong>, where decades of
-              craftsmanship, quality, and customer trust built a strong
-              foundation.
-            </p>
+          <div
+            className="
+              grid
+              grid-cols-1
+              lg:grid-cols-12
+              gap-10
+              lg:gap-20
+              mb-14
+              lg:mb-16
+            "
+          >
 
-            <p>
-              Driven by a vision to bring customised, world-class drapery and
-              furnishing solutions under one roof, Zynna evolved into a premium
-              brand specialising in curtains, blinds, drapes, upholstery, and
-              luxury furnishing solutions.
-            </p>
+            {/* LEFT */}
 
-            <p>
-              Today, Zynna stands as a multi-dimensional furnishing ecosystem,
-              built to serve both lifestyle and business needs through five
-              specialised verticals that shape our identity and growth.
-            </p>
+            <div className="lg:col-span-4">
+              <p
+                className="
+                  uppercase
+                  tracking-[0.28em]
+                  text-[10px]
+                  sm:text-[11px]
+                  text-[#6f232a]
+                  mb-5
+                "
+              >
+                Zynna Ecosystem
+              </p>
+
+              <div className="w-14 h-px bg-[#6f232a] mb-7" />
+
+              <h2
+                className="
+                  font-serif
+                  text-[36px]
+                  sm:text-[44px]
+                  md:text-[52px]
+                  lg:text-[58px]
+                  leading-[1.05]
+                  font-normal
+                  tracking-[-0.025em]
+                  text-[#6f232a]
+                "
+              >
+                The Five Pillars
+                <br />
+                of Zynna
+              </h2>
+            </div>
+
+            {/* RIGHT INTRO */}
+
+            <div
+              className="
+                lg:col-span-8
+                lg:pt-2
+                flex
+                items-end
+              "
+            >
+              <p
+                className="
+                  max-w-2xl
+                  text-[15px]
+                  sm:text-[16px]
+                  md:text-[17px]
+                  leading-[1.9]
+                  text-[#555]
+                "
+              >
+                Today, Zynna stands as a multi-dimensional furnishing ecosystem,
+                built to serve both lifestyle and business needs through five
+                specialised verticals that shape our identity and growth.
+              </p>
+            </div>
 
           </div>
-        </div>
-      </section>
 
-      {/* Five Verticals */}
-      <section className="bg-[#f5f3ed] border-b border-[#cfcfc9]">
+          {/* PILLARS GRID */}
 
-        <div className="max-w-7xl mx-auto px-6 sm:px-10 md:px-16 py-20 md:py-28">
-
-          <div className="text-center max-w-3xl mx-auto mb-14 md:mb-20">
-
-            <h2 className="font-serif text-4xl md:text-5xl lg:text-6xl font-normal text-[#454545] leading-tight">
-              The Five Pillars of Zynna
-            </h2>
-
-            <div className="w-16 h-px bg-[#777] mx-auto mt-7" />
-
-          </div>
-
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 border-t border-l border-[#c9c8c2]">
-
+          <div
+            className="
+              grid
+              grid-cols-1
+              sm:grid-cols-2
+              xl:grid-cols-3
+              border-t
+              border-l
+              border-black/[0.10]
+            "
+          >
             {verticals.map((item, index) => (
               <Link
                 key={index}
                 to={item.link}
-                className="group block border-r border-b border-[#c9c8c2] bg-[#faf9f5] min-h-[250px] md:min-h-[285px] transition-colors duration-300 hover:bg-[#efede6]"
+                className="
+                  group
+                  block
+                  bg-[#f8f5ef]
+                  border-r
+                  border-b
+                  border-black/[0.10]
+                  min-h-[250px]
+                  sm:min-h-[270px]
+                  lg:min-h-[300px]
+                  transition-colors
+                  duration-500
+                  hover:bg-[#6f232a]
+                "
               >
-                <article className="h-full p-7 sm:p-9 md:p-10 flex flex-col">
+                <article
+                  className="
+                    h-full
+                    p-7
+                    sm:p-8
+                    lg:p-10
+                    flex
+                    flex-col
+                    justify-between
+                  "
+                >
 
-                  <div className="flex items-start justify-between gap-4 mb-12">
+                  {/* TOP */}
 
-                    <span className="text-xs tracking-[0.18em] text-[#777]">
+                  <div className="flex items-start justify-between">
+                    <span
+                      className="
+                        uppercase
+                        tracking-[0.2em]
+                        text-[10px]
+                        text-[#8b7d76]
+                        group-hover:text-white/60
+                        transition-colors
+                        duration-300
+                      "
+                    >
                       0{index + 1}
                     </span>
 
-                    <span className="text-xl text-[#666] transition-transform duration-300 group-hover:translate-x-1">
+                    <span
+                      className="
+                        w-9
+                        h-9
+                        rounded-full
+                        border
+                        border-[#6f232a]/30
+                        flex
+                        items-center
+                        justify-center
+                        text-[#6f232a]
+                        text-sm
+                        transition-all
+                        duration-500
+                        group-hover:border-white/40
+                        group-hover:text-white
+                        group-hover:translate-x-1
+                      "
+                    >
                       →
                     </span>
-
                   </div>
 
-                  <h3 className="font-serif text-2xl md:text-3xl font-normal text-[#454545] mb-5">
-                    {item.title}
-                  </h3>
+                  {/* CONTENT */}
 
-                  <p className="text-sm md:text-[15px] leading-6 md:leading-7 text-[#666] max-w-md">
-                    {item.desc}
-                  </p>
+                  <div className="mt-12">
+                    <h3
+                      className="
+                        font-serif
+                        text-[25px]
+                        sm:text-[27px]
+                        lg:text-[30px]
+                        leading-[1.15]
+                        font-normal
+                        text-[#6f232a]
+                        mb-5
+                        group-hover:text-white
+                        transition-colors
+                        duration-300
+                      "
+                    >
+                      {item.title}
+                    </h3>
+
+                    <p
+                      className="
+                        text-[14px]
+                        sm:text-[15px]
+                        leading-[1.85]
+                        text-[#555]
+                        max-w-[380px]
+                        group-hover:text-white/80
+                        transition-colors
+                        duration-300
+                      "
+                    >
+                      {item.desc}
+                    </p>
+                  </div>
 
                 </article>
               </Link>
             ))}
-
           </div>
+
         </div>
       </section>
-            {/* Brand Statement */}
-      <section className="bg-[#faf9f5] border-b border-[#cfcfc9]">
 
-        <div className="max-w-6xl mx-auto px-6 sm:px-10 md:px-16 py-20 md:py-32">
+        {/* =========================================================
+          BRAND STATEMENT
+      ========================================================= */}
 
-          <div className="max-w-4xl mx-auto text-center">
+      <section
+        className="
+          w-full
+          bg-[#f8f5ef]
+          border-b
+          border-black/[0.08]
+        "
+      >
+        <div
+          className="
+            max-w-[1400px]
+            mx-auto
+            px-6
+            sm:px-8
+            md:px-12
+            lg:px-16
+            py-20
+            sm:py-24
+            lg:py-32
+          "
+        >
+          <div
+            className="
+              grid
+              grid-cols-1
+              lg:grid-cols-12
+              gap-12
+              lg:gap-20
+              items-start
+            "
+          >
 
-            <h2 className="font-serif text-4xl md:text-5xl lg:text-6xl font-normal text-[#454545] leading-tight mb-12">
-              More Than A Furnishing Brand
-            </h2>
+            {/* LEFT */}
 
-            <div className="space-y-7 md:space-y-8 text-[15px] md:text-base leading-7 md:leading-8 text-[#5e5e5e]">
-
-              <p>
-                Together, these five verticals make Zynna more than a furnishing
-                brand.
+            <div className="lg:col-span-4">
+              <p
+                className="
+                  uppercase
+                  tracking-[0.28em]
+                  text-[10px]
+                  sm:text-[11px]
+                  text-[#6f232a]
+                  mb-5
+                "
+              >
+                Zynna
               </p>
 
-              <p>
-                They create a trusted ecosystem built on heritage,
-                craftsmanship, innovation, and growth, shaping premium
-                furnishing experiences across homes, businesses, and industries.
-              </p>
+              <div className="w-14 h-px bg-[#6f232a] mb-7" />
 
+              <h2
+                className="
+                  font-serif
+                  text-[36px]
+                  sm:text-[44px]
+                  md:text-[52px]
+                  lg:text-[58px]
+                  font-normal
+                  leading-[1.05]
+                  tracking-[-0.025em]
+                  text-[#6f232a]
+                "
+              >
+                More Than A
+                <br />
+                Furnishing Brand
+              </h2>
             </div>
+
+            {/* RIGHT */}
+
+            <div className="lg:col-span-8 lg:pt-2">
+              <div
+                className="
+                  max-w-3xl
+                  space-y-7
+                  md:space-y-8
+                  text-[15px]
+                  sm:text-[16px]
+                  md:text-[17px]
+                  leading-[1.9]
+                  text-[#555]
+                "
+              >
+                <p>
+                  Together, these five verticals make Zynna more than a furnishing
+                  brand.
+                </p>
+
+                <p>
+                  They create a trusted ecosystem built on heritage,
+                  craftsmanship, innovation, and growth, shaping premium
+                  furnishing experiences across homes, businesses, and industries.
+                </p>
+              </div>
+            </div>
+
           </div>
         </div>
       </section>
 
-      {/* Closing */}
-      <section className="bg-[#f5f3ed]">
-
-        <div className="min-h-[55vh] md:min-h-[65vh] flex items-center justify-center px-6 py-24 md:py-32">
-
-          <div className="text-center">
-
-            <h2 className="font-serif text-5xl sm:text-6xl md:text-7xl lg:text-[92px] font-normal text-[#454545] leading-[0.95]">
-              Think Curtains.
-            </h2>
-
-            <h2 className="font-serif text-5xl sm:text-6xl md:text-7xl lg:text-[92px] font-normal text-[#454545] leading-[0.95] mt-3 md:mt-5">
-              Think Zynna.
-            </h2>
-
-            <div className="w-16 h-px bg-[#777] mx-auto mt-10" />
-
-          </div>
-        </div>
-      </section>
+   
 
     </main>
   );

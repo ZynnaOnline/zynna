@@ -26,11 +26,15 @@ const Curtains = () => {
   }, []);
 
   return (
-    <main className="bg-white text-[#1a1a1a] overflow-hidden">
+    <main className="w-full overflow-hidden bg-white text-[#1a1a1a]">
 
-      {/* HERO BANNER */}
+      {/* =========================================================
+          HERO
+      ========================================================= */}
       <section className="w-full bg-black">
+
         <picture className="block w-full">
+
           <source
             media="(max-width: 768px)"
             srcSet={banners[0].mobileImage}
@@ -40,42 +44,73 @@ const Curtains = () => {
             src={banners[0].desktopImage}
             alt="Zynna Curtains"
             className="
+              block
               w-full
-              h-[68vh]
-              sm:h-[70vh]
-              md:h-[78vh]
-              lg:h-[92vh]
+              h-[62vh]
+              min-h-[68vh] 
+             
               object-cover
+              object-center
             "
           />
+
         </picture>
+
       </section>
 
-      {/* INTRODUCTION */}
-      <section className="py-20 md:py-28 lg:py-32">
-        <div className="max-w-[1400px] mx-auto px-6 sm:px-8 md:px-12 lg:px-16">
 
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-20">
+      {/* =========================================================
+          INTRODUCTION
+      ========================================================= */}
+      <section className="w-full bg-white">
+
+        <div className="
+          w-full
+          max-w-[1400px]
+          mx-auto
+          px-6
+          sm:px-8
+          md:px-10
+          lg:px-16
+          xl:px-20
+          py-20
+          sm:py-24
+          md:py-28
+          lg:py-32
+        ">
+
+          <div className="
+            grid
+            grid-cols-1
+            lg:grid-cols-12
+            gap-12
+            lg:gap-20
+            items-start
+          ">
 
             {/* LEFT */}
             <div className="lg:col-span-4">
+
               <p className="
                 uppercase
                 tracking-[0.28em]
-                text-[11px]
+                text-[10px]
+                sm:text-[11px]
                 text-[#6f232a]
                 mb-5
               ">
                 Zynna Curtains
               </p>
 
-              <div className="w-16 h-[1px] bg-[#6f232a] mb-7"></div>
+              <div className="w-16 h-[1px] bg-[#6f232a] mb-7" />
 
               <h1 className="
-                text-[38px]
-                sm:text-[46px]
-                md:text-[54px]
+                font-serif
+                text-[40px]
+                sm:text-[48px]
+                md:text-[56px]
                 lg:text-[62px]
+                xl:text-[68px]
                 font-light
                 leading-[1.02]
                 tracking-[-0.03em]
@@ -85,10 +120,12 @@ const Curtains = () => {
                 <br />
                 Curtains
               </h1>
+
             </div>
 
+
             {/* RIGHT */}
-            <div className="lg:col-span-8 lg:pt-2">
+            <div className="lg:col-span-8 lg:pt-1">
 
               <p className="
                 text-[16px]
@@ -96,7 +133,7 @@ const Curtains = () => {
                 md:text-[18px]
                 leading-[1.9]
                 text-[#444]
-                max-w-4xl
+                max-w-[850px]
               ">
                 Zynna Curtains is the flagship retail and design arm of the Zynna
                 ecosystem, representing the brand’s couture approach to luxury
@@ -112,7 +149,7 @@ const Curtains = () => {
                 md:text-[18px]
                 leading-[1.9]
                 text-[#444]
-                max-w-4xl
+                max-w-[850px]
               ">
                 More than a retail offering, Zynna Curtains functions as a
                 design-led studio, bridging aesthetics with technical precision.
@@ -123,15 +160,42 @@ const Curtains = () => {
               </p>
 
             </div>
+
           </div>
+
         </div>
+
       </section>
 
-      {/* PHILOSOPHY */}
-      <section className="bg-[#faf8f6] py-20 md:py-28 lg:py-32">
-        <div className="max-w-[1400px] mx-auto px-6 sm:px-8 md:px-12 lg:px-16">
 
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-20">
+      {/* =========================================================
+          PHILOSOPHY
+      ========================================================= */}
+      <section className="w-full bg-[#f8f5ef] border-y border-[#e8dfd9]">
+
+        <div className="
+          w-full
+          max-w-[1400px]
+          mx-auto
+          px-6
+          sm:px-8
+          md:px-10
+          lg:px-16
+          xl:px-20
+          py-20
+          sm:py-24
+          md:py-28
+          lg:py-32
+        ">
+
+          <div className="
+            grid
+            grid-cols-1
+            lg:grid-cols-12
+            gap-12
+            lg:gap-20
+            items-start
+          ">
 
             {/* LEFT */}
             <div className="lg:col-span-4">
@@ -139,21 +203,25 @@ const Curtains = () => {
               <p className="
                 uppercase
                 tracking-[0.28em]
-                text-[11px]
+                text-[10px]
+                sm:text-[11px]
                 text-[#6f232a]
                 mb-5
               ">
                 Our Philosophy
               </p>
 
-              <div className="w-16 h-[1px] bg-[#6f232a] mb-7"></div>
+              <div className="w-16 h-[1px] bg-[#6f232a] mb-7" />
 
               <h2 className="
-                text-[34px]
-                sm:text-[42px]
+                font-serif
+                text-[36px]
+                sm:text-[44px]
                 md:text-[50px]
+                lg:text-[56px]
                 font-light
                 leading-[1.08]
+                tracking-[-0.02em]
                 text-[#6f232a]
               ">
                 Our Philosophy
@@ -163,30 +231,40 @@ const Curtains = () => {
 
             </div>
 
-            {/* RIGHT */}
-            <div className="lg:col-span-8 space-y-10">
 
+            {/* RIGHT */}
+            <div className="lg:col-span-8 space-y-6 lg:space-y-8">
+
+              {/* CARD 01 */}
               <div className="
                 bg-white
                 border
-                border-[#eadfd9]
+                border-[#e5dbd5]
                 p-7
                 sm:p-9
                 md:p-11
               ">
-                <p className="
-                  text-[11px]
-                  uppercase
-                  tracking-[0.24em]
-                  text-[#8b7d76]
-                  mb-5
-                ">
-                  01
-                </p>
+
+                <div className="flex items-center justify-between mb-7">
+
+                  <p className="
+                    text-[10px]
+                    uppercase
+                    tracking-[0.24em]
+                    text-[#8b7d76]
+                  ">
+                    01
+                  </p>
+
+                  <div className="w-10 h-[1px] bg-[#6f232a]" />
+
+                </div>
 
                 <h3 className="
-                  text-[24px]
-                  md:text-[28px]
+                  font-serif
+                  text-[25px]
+                  sm:text-[28px]
+                  md:text-[30px]
                   font-light
                   text-[#6f232a]
                   mb-5
@@ -200,35 +278,47 @@ const Curtains = () => {
                   md:text-[17px]
                   leading-[1.9]
                   text-[#555]
+                  max-w-[800px]
                 ">
                   At Zynna, luxury is a tailored experience. Every space is
                   unique, and each solution is custom-designed with careful
                   attention to architecture, lifestyle, materials, and
                   proportions, ensuring timeless elegance over trends.
                 </p>
+
               </div>
 
+
+              {/* CARD 02 */}
               <div className="
                 bg-white
                 border
-                border-[#eadfd9]
+                border-[#e5dbd5]
                 p-7
                 sm:p-9
                 md:p-11
               ">
-                <p className="
-                  text-[11px]
-                  uppercase
-                  tracking-[0.24em]
-                  text-[#8b7d76]
-                  mb-5
-                ">
-                  02
-                </p>
+
+                <div className="flex items-center justify-between mb-7">
+
+                  <p className="
+                    text-[10px]
+                    uppercase
+                    tracking-[0.24em]
+                    text-[#8b7d76]
+                  ">
+                    02
+                  </p>
+
+                  <div className="w-10 h-[1px] bg-[#6f232a]" />
+
+                </div>
 
                 <h3 className="
-                  text-[24px]
-                  md:text-[28px]
+                  font-serif
+                  text-[25px]
+                  sm:text-[28px]
+                  md:text-[30px]
                   font-light
                   text-[#6f232a]
                   mb-5
@@ -242,23 +332,52 @@ const Curtains = () => {
                   md:text-[17px]
                   leading-[1.9]
                   text-[#555]
+                  max-w-[800px]
                 ">
                   Our approach is built on clarity and trust. We guide clients
                   through informed design decisions by explaining materials,
                   craftsmanship, and long-term value, aligning aesthetics with
                   functionality, durability, and transparent budgeting.
                 </p>
+
               </div>
 
             </div>
-          </div>
-        </div>
-      </section>
-            {/* CLIENTS */}
-      <section className="py-20 md:py-28 lg:py-32 bg-white">
-        <div className="max-w-[1400px] mx-auto px-6 sm:px-8 md:px-12 lg:px-16">
 
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-20">
+          </div>
+
+        </div>
+
+      </section>
+
+            {/* =========================================================
+          CLIENTS
+      ========================================================= */}
+      <section className="w-full bg-white">
+
+        <div className="
+          w-full
+          max-w-[1400px]
+          mx-auto
+          px-6
+          sm:px-8
+          md:px-10
+          lg:px-16
+          xl:px-20
+          py-20
+          sm:py-24
+          md:py-28
+          lg:py-32
+        ">
+
+          <div className="
+            grid
+            grid-cols-1
+            lg:grid-cols-12
+            gap-12
+            lg:gap-20
+            items-start
+          ">
 
             {/* LEFT */}
             <div className="lg:col-span-4">
@@ -266,21 +385,25 @@ const Curtains = () => {
               <p className="
                 uppercase
                 tracking-[0.28em]
-                text-[11px]
+                text-[10px]
+                sm:text-[11px]
                 text-[#6f232a]
                 mb-5
               ">
                 Our Clients
               </p>
 
-              <div className="w-16 h-[1px] bg-[#6f232a] mb-7"></div>
+              <div className="w-16 h-[1px] bg-[#6f232a] mb-7" />
 
               <h2 className="
+                font-serif
                 text-[36px]
                 sm:text-[44px]
                 md:text-[50px]
+                lg:text-[56px]
                 font-light
                 leading-[1.08]
+                tracking-[-0.02em]
                 text-[#6f232a]
                 mb-6
               ">
@@ -293,7 +416,7 @@ const Curtains = () => {
                 md:text-[17px]
                 leading-[1.9]
                 text-[#555]
-                max-w-md
+                max-w-[460px]
               ">
                 Zynna Window Dressings works with a discerning clientele who
                 value quality, craftsmanship, and reliability.
@@ -301,95 +424,144 @@ const Curtains = () => {
 
             </div>
 
+
             {/* RIGHT */}
             <div className="
               lg:col-span-8
               grid
               grid-cols-1
               md:grid-cols-2
-              gap-6
-              md:gap-8
+              gap-5
+              sm:gap-6
+              lg:gap-8
             ">
 
               {clientTypes.map((item, index) => (
+
                 <div
                   key={index}
                   className="
                     group
+                    min-h-[300px]
+                    sm:min-h-[320px]
                     border
-                    border-[#e8dfd9]
-                    bg-[#faf8f6]
+                    border-[#e5dbd5]
+                   bg-[#f8f5ef]
                     p-7
                     sm:p-9
                     md:p-10
+                    flex
+                    flex-col
+                    justify-between
                     transition-all
                     duration-500
-                    hover:bg-[#6f232a]
-                    hover:border-[#6f232a]
+                    
                   "
                 >
 
-                  <div className="
-                    flex
-                    items-center
-                    justify-between
-                    mb-8
-                  ">
-                    <span className="
-                      text-[11px]
-                      uppercase
-                      tracking-[0.24em]
-                      text-[#8b7d76]
-                      group-hover:text-white/60
-                    ">
-                      0{index + 1}
-                    </span>
+                  {/* TOP */}
+                  <div>
 
-                    <span className="
-                      w-8
-                      h-[1px]
-                      bg-[#6f232a]
-                      group-hover:bg-white/50
-                      transition
-                    " />
+                    <div className="
+                      flex
+                      items-center
+                      justify-between
+                      mb-10
+                    ">
+
+                      <span className="
+                        text-[10px]
+                        sm:text-[11px]
+                        uppercase
+                        tracking-[0.24em]
+                        text-[#8b7d76]
+                        group-hover:text-white/60
+                        transition-colors
+                        duration-300
+                      ">
+                        0{index + 1}
+                      </span>
+
+                      <span className="
+                        block
+                        w-10
+                        h-[1px]
+                        bg-[#f8f5ef]
+                        transition-colors
+                        duration-300
+                      " />
+
+                    </div>
+
+
+                    <h3 className="
+                      font-serif
+                      text-[23px]
+                      sm:text-[25px]
+                      md:text-[27px]
+                      lg:text-[29px]
+                      font-light
+                      leading-[1.2]
+                      text-[#6f232a]
+                      mb-5
+                      transition-colors
+                      duration-300
+                    ">
+                      {item.title}
+                    </h3>
+
                   </div>
 
-                  <h3 className="
-                    text-[22px]
-                    sm:text-[25px]
-                    md:text-[27px]
-                    font-light
-                    leading-tight
-                    text-[#6f232a]
-                    group-hover:text-white
-                    mb-5
-                    transition
-                  ">
-                    {item.title}
-                  </h3>
 
+                  {/* DESCRIPTION */}
                   <p className="
                     text-[15px]
                     sm:text-[16px]
                     leading-[1.9]
                     text-[#555]
-                    group-hover:text-white/80
-                    transition
+                    transition-colors
+                    duration-300
                   ">
                     {item.text}
                   </p>
 
                 </div>
+
               ))}
 
             </div>
+
           </div>
+
         </div>
+
       </section>
 
-      {/* PROCESS INTRO */}
-      <section className="bg-[#faf8f6] py-20 md:py-28 lg:py-32">
-        <div className="max-w-[1400px] mx-auto px-6 sm:px-8 md:px-12 lg:px-16">
+
+      {/* =========================================================
+          PROCESS INTRO
+      ========================================================= */}
+      <section className="
+        w-full
+       bg-[#f8f5ef]
+        border-y
+        border-[#e8dfd9]
+      ">
+
+        <div className="
+          w-full
+          max-w-[1400px]
+          mx-auto
+          px-6
+          sm:px-8
+          md:px-10
+          lg:px-16
+          xl:px-20
+          py-20
+          sm:py-24
+          md:py-28
+          lg:py-32
+        ">
 
           <div className="
             grid
@@ -400,26 +572,31 @@ const Curtains = () => {
             items-start
           ">
 
+            {/* LEFT */}
             <div className="lg:col-span-4">
 
               <p className="
                 uppercase
                 tracking-[0.28em]
-                text-[11px]
+                text-[10px]
+                sm:text-[11px]
                 text-[#6f232a]
                 mb-5
               ">
                 Our Process
               </p>
 
-              <div className="w-16 h-[1px] bg-[#6f232a] mb-7"></div>
+              <div className="w-16 h-[1px] bg-[#6f232a] mb-7" />
 
               <h2 className="
+                font-serif
                 text-[36px]
                 sm:text-[44px]
                 md:text-[52px]
+                lg:text-[58px]
                 font-light
                 leading-[1.05]
+                tracking-[-0.02em]
                 text-[#6f232a]
               ">
                 Our Process
@@ -427,55 +604,88 @@ const Curtains = () => {
 
             </div>
 
+
+            {/* RIGHT IMAGE */}
             <div className="lg:col-span-8">
 
               <div className="
+                w-full
                 overflow-hidden
                 border
-                border-[#e6ddd7]
+                border-[#e5dbd5]
                 bg-white
               ">
+
                 <img
                   src="https://res.cloudinary.com/dbkji7rbd/image/upload/v1779085678/WhatsApp_Image_2026-05-15_at_17.06.20_jyvkju.jpg"
                   alt="Our Process"
                   className="
+                    block
                     w-full
                     h-auto
                     object-cover
                     transition-transform
                     duration-700
+                    group-hover:scale-[1.02]
                     hover:scale-[1.02]
                   "
                 />
+
               </div>
 
             </div>
+
           </div>
+
         </div>
+
       </section>
 
-      {/* PROCESS STEPS */}
-      <section className="bg-white py-20 md:py-28">
-        <div className="max-w-[1400px] mx-auto px-6 sm:px-8 md:px-12 lg:px-16">
+
+      {/* =========================================================
+          PROCESS STEPS
+      ========================================================= */}
+      <section className="w-full bg-white">
+
+        <div className="
+          w-full
+          max-w-[1400px]
+          mx-auto
+          px-6
+          sm:px-8
+          md:px-10
+          lg:px-16
+          xl:px-20
+          py-20
+          sm:py-24
+          md:py-28
+        ">
 
           <div className="
             grid
             grid-cols-1
             sm:grid-cols-2
             lg:grid-cols-5
-            gap-8
-            lg:gap-6
+            gap-x-6
+            lg:gap-x-7
+            gap-y-12
+            lg:gap-y-0
           ">
 
-            {/* STEP 1 */}
+
+            {/* =====================================================
+                STEP 01
+            ===================================================== */}
             <div className="
               border-t
               border-[#dcd2cb]
               pt-6
               group
             ">
+
               <p className="
-                text-[11px]
+                text-[10px]
+                sm:text-[11px]
                 uppercase
                 tracking-[0.25em]
                 text-[#8d8179]
@@ -485,9 +695,11 @@ const Curtains = () => {
               </p>
 
               <h3 className="
-                text-[21px]
-                md:text-[23px]
+                font-serif
+                text-[22px]
+                md:text-[24px]
                 font-light
+                leading-[1.2]
                 text-[#6f232a]
                 mb-5
               ">
@@ -501,17 +713,23 @@ const Curtains = () => {
               ">
                 A personalised discussion to understand your style, space, and functional needs, guided by our design experts.
               </p>
+
             </div>
 
-            {/* STEP 2 */}
+
+            {/* =====================================================
+                STEP 02
+            ===================================================== */}
             <div className="
               border-t
               border-[#dcd2cb]
               pt-6
               group
             ">
+
               <p className="
-                text-[11px]
+                text-[10px]
+                sm:text-[11px]
                 uppercase
                 tracking-[0.25em]
                 text-[#8d8179]
@@ -521,9 +739,11 @@ const Curtains = () => {
               </p>
 
               <h3 className="
-                text-[21px]
-                md:text-[23px]
+                font-serif
+                text-[22px]
+                md:text-[24px]
                 font-light
+                leading-[1.2]
                 text-[#6f232a]
                 mb-5
               ">
@@ -537,17 +757,23 @@ const Curtains = () => {
               ">
                 Clear and detailed pricing outlining specifications and costs, ensuring complete transparency.
               </p>
+
             </div>
 
-            {/* STEP 3 */}
+
+            {/* =====================================================
+                STEP 03
+            ===================================================== */}
             <div className="
               border-t
               border-[#dcd2cb]
               pt-6
               group
             ">
+
               <p className="
-                text-[11px]
+                text-[10px]
+                sm:text-[11px]
                 uppercase
                 tracking-[0.25em]
                 text-[#8d8179]
@@ -557,9 +783,11 @@ const Curtains = () => {
               </p>
 
               <h3 className="
-                text-[21px]
-                md:text-[23px]
+                font-serif
+                text-[22px]
+                md:text-[24px]
                 font-light
+                leading-[1.2]
                 text-[#6f232a]
                 mb-5
               ">
@@ -573,17 +801,23 @@ const Curtains = () => {
               ">
                 Precise on-site measurements to guarantee a perfect fit and flawless execution.
               </p>
+
             </div>
 
-            {/* STEP 4 */}
+
+            {/* =====================================================
+                STEP 04
+            ===================================================== */}
             <div className="
               border-t
               border-[#dcd2cb]
               pt-6
               group
             ">
+
               <p className="
-                text-[11px]
+                text-[10px]
+                sm:text-[11px]
                 uppercase
                 tracking-[0.25em]
                 text-[#8d8179]
@@ -593,9 +827,11 @@ const Curtains = () => {
               </p>
 
               <h3 className="
-                text-[21px]
-                md:text-[23px]
+                font-serif
+                text-[22px]
+                md:text-[24px]
                 font-light
+                leading-[1.2]
                 text-[#6f232a]
                 mb-5
               ">
@@ -609,17 +845,23 @@ const Curtains = () => {
               ">
                 Expertly crafted by skilled artisans using premium materials and meticulous detailing..
               </p>
+
             </div>
 
-            {/* STEP 5 */}
+
+            {/* =====================================================
+                STEP 05
+            ===================================================== */}
             <div className="
               border-t
               border-[#dcd2cb]
               pt-6
               group
             ">
+
               <p className="
-                text-[11px]
+                text-[10px]
+                sm:text-[11px]
                 uppercase
                 tracking-[0.25em]
                 text-[#8d8179]
@@ -629,9 +871,11 @@ const Curtains = () => {
               </p>
 
               <h3 className="
-                text-[21px]
-                md:text-[23px]
+                font-serif
+                text-[22px]
+                md:text-[24px]
                 font-light
+                leading-[1.2]
                 text-[#6f232a]
                 mb-5
               ">
@@ -645,42 +889,89 @@ const Curtains = () => {
               ">
                 Professional installation ensures seamless functionality and a refined final finish.
               </p>
+
             </div>
 
           </div>
+
         </div>
+
       </section>
-            {/* CLOSING SECTION */}
-      <section className="bg-[#faf8f6] py-20 md:py-28 lg:py-32">
-        <div className="max-w-[1200px] mx-auto px-6 sm:px-8 md:px-12 lg:px-16">
 
-          <div className="border-t border-[#e2d8d1] pt-14 md:pt-20">
+            {/* =========================================================
+          CLOSING SECTION
+      ========================================================= */}
+      <section className="
+        w-full
+       bg-[#f8f5ef]
+        border-t
+        border-[#e8dfd9]
+      ">
 
-            <div className="grid grid-cols-1 md:grid-cols-12 gap-10 md:gap-16 items-start">
+        <div className="
+          w-full
+          max-w-[1400px]
+          mx-auto
+          px-6
+          sm:px-8
+          md:px-10
+          lg:px-16
+          xl:px-20
+          py-20
+          sm:py-24
+          md:py-28
+          lg:py-32
+        ">
 
-              {/* LABEL */}
+          <div className="
+            border-t
+            border-[#e2d8d1]
+            pt-12
+            sm:pt-14
+            md:pt-20
+          ">
+
+            <div className="
+              grid
+              grid-cols-1
+              md:grid-cols-12
+              gap-10
+              md:gap-16
+              items-start
+            ">
+
+              {/* =====================================================
+                  LABEL
+              ===================================================== */}
               <div className="md:col-span-4">
+
                 <p className="
                   uppercase
                   tracking-[0.28em]
-                  text-[11px]
+                  text-[10px]
+                  sm:text-[11px]
                   text-[#6f232a]
                   mb-5
                 ">
                   Zynna Curtains
                 </p>
 
-                <div className="w-16 h-[1px] bg-[#6f232a]"></div>
+                <div className="w-16 h-[1px] bg-[#6f232a]" />
+
               </div>
 
-              {/* CONTENT */}
+
+              {/* =====================================================
+                  CONTENT
+              ===================================================== */}
               <div className="md:col-span-8">
 
                 <h2 className="
-                  text-[30px]
-                  sm:text-[38px]
+                  font-serif
+                  text-[32px]
+                  sm:text-[40px]
                   md:text-[48px]
-                  lg:text-[54px]
+                  lg:text-[56px]
                   font-light
                   leading-[1.08]
                   tracking-[-0.02em]
@@ -698,7 +989,7 @@ const Curtains = () => {
                   md:text-[17px]
                   leading-[1.9]
                   text-[#555]
-                  max-w-3xl
+                  max-w-[780px]
                 ">
                   Zynna Curtains brings together design, craftsmanship and
                   technical expertise to create refined window treatments
@@ -706,24 +997,31 @@ const Curtains = () => {
                 </p>
 
               </div>
+
             </div>
+
           </div>
 
         </div>
+
       </section>
 
-  
 
-      {/* MOBILE FRIENDLY SPACING */}
-      <section className="bg-white h-8 md:h-12">
-        <div className="max-w-[1400px] mx-auto px-6">
-          <div className="hidden md:block">
-            <span className="sr-only">
-              Zynna Curtains luxury window dressing solutions
-            </span>
-          </div>
+      {/* =========================================================
+          BOTTOM SPACING
+      ========================================================= */}
+      <section className="w-full bg-white h-8 sm:h-10 md:h-12">
+
+        <div className="w-full max-w-[1400px] mx-auto px-6 sm:px-8 md:px-10 lg:px-16 xl:px-20">
+
+          <span className="sr-only">
+            Zynna Curtains luxury window dressing solutions
+          </span>
+
         </div>
+
       </section>
+
 
     </main>
   );

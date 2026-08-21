@@ -25,7 +25,7 @@ import Leadership from "./website/home/aboutus/Leadership"
 import Bespokes from "./website/Bespokes";
 import Commercial from "./website/Commercial";
 import Consultancy from "./website/Consultancy"
-import Homes from "./website/Home"
+
 
 const ScrollToTop = () => {
   const { pathname } = useLocation();
@@ -51,7 +51,7 @@ const AppContent = () => {
             <Route path="/" element={<HomeBanner />} />
 
             {/* Other Pages */}
-            <Route path="/" element={<Homes />} />
+            
             <Route path="/curtains" element={<Curtains />} />
             <Route path="/textiles" element={<Textiles />} />
             <Route path="/home" element={<Home />} />

@@ -49,7 +49,7 @@ const Header = () => {
           <div className="relative max-w-[1800px] mx-auto h-[40px] px-5 md:px-10 flex items-center justify-center">
 
             <p className="text-[11px] sm:text-xs md:text-sm text-gray-500 tracking-wide text-center">
-              Get in touch with our Relationship Managers on
+              Think curtains think zynna
               <span className="hidden sm:inline"> &nbsp;&nbsp; India </span>
              
              
@@ -69,7 +69,7 @@ const Header = () => {
 
             {/* LOGO */}
             <Link to="/" aria-label="Zynna Home" className="block">
-              <div className="h-[80px] md:h-[200px] w-[180px] md:w-[300px]">
+              <div className="h-[80px] md:h-[135px] w-[180px] md:w-[300px]">
                 <img
                   src={currentLogo}
                   alt="Zynna"
@@ -229,7 +229,7 @@ const Header = () => {
 
         {/* MOBILE LOGO */}
         <div className="px-7 pt-7">
-          <div className="h-[55px] w-[160px]">
+          <div className="h-[30px] w-[100px]">
             <img
               src={currentLogo}
               alt="Zynna"

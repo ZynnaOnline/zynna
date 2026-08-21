@@ -60,7 +60,7 @@ const Blogs = () => {
   ];
 
   return (
-    <main className="w-full overflow-hidden bg-[#f8f8f6]">
+    <main className="w-full overflow-hidden bg-[#f8f5ef]">
 
   
       {/* =========================================================
@@ -68,7 +68,7 @@ const Blogs = () => {
       ========================================================= */}
       <section
         id="stories"
-        className="py-20 sm:py-24 lg:py-28 px-6 lg:px-20 bg-[#f8f8f6]"
+        className="py-20 sm:py-24 lg:py-28 px-6 lg:px-20 "
       >
 
         <div className="w-full mx-auto">

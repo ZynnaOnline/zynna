@@ -37,101 +37,365 @@ const Leadership = () => {
   ];
 
   return (
-    <main className="bg-[#faf9f5] text-[#4b4b4b]">
+    <main className="w-full overflow-hidden bg-white text-[#292929]">
 
-      {/* Hero Banner */}
-      <section className="w-full border-b border-[#d3d1ca]">
-        <picture>
-          <source media="(max-width:768px)" srcSet={mobileBanner} />
+      {/* =========================================================
+          HERO
+      ========================================================= */}
+
+      <section
+        className="
+          relative
+          w-full
+          min-h-[68vh]
+          sm:min-h-[72vh]
+          overflow-hidden
+          bg-[#f8f5ef]
+        "
+      >
+        <picture className="absolute inset-0 block w-full h-full">
+
+          <source
+            media="(max-width:768px)"
+            srcSet={mobileBanner}
+          />
 
           <img
             src={desktopBanner}
             alt="Leadership"
-            className="w-full h-[58vh] sm:h-[68vh] md:h-[82vh] object-cover block"
+            className="
+              block
+              w-full
+              h-full
+              object-cover
+              object-center
+            "
           />
+
         </picture>
+
+        {/* Soft Overlay */}
+        <div className="absolute inset-0 bg-black/10 pointer-events-none" />
+
+        {/* Hero Label */}
+        <div
+          className="
+            absolute
+            bottom-0
+            left-0
+            right-0
+            w-full
+            px-6
+            sm:px-8
+            md:px-12
+            lg:px-16
+            pb-8
+            sm:pb-10
+            lg:pb-14
+          "
+        >
+          <div className="max-w-[1400px] mx-auto">
+
+
+          </div>
+        </div>
       </section>
 
-      {/* Leadership Section */}
-      <section className="bg-[#faf9f5]">
+      {/* =========================================================
+          LEADERSHIP INTRO
+      ========================================================= */}
 
-        <div className="max-w-7xl mx-auto px-6 sm:px-10 md:px-16 py-20 md:py-28">
+      <section
+        className="
+          w-full
+          bg-white
+          border-b
+          border-black/[0.08]
+        "
+      >
+        <div
+          className="
+            max-w-[1400px]
+            mx-auto
+            px-6
+            sm:px-8
+            md:px-12
+            lg:px-16
+            py-20
+            sm:py-24
+            lg:py-32
+          "
+        >
 
-          {/* Section Heading */}
-          <div className="text-center max-w-3xl mx-auto mb-16 md:mb-20">
+          <div
+            className="
+              max-w-[1000px]
+              mx-auto
+              text-center
+            "
+          >
 
-            <p className="text-[11px] md:text-xs tracking-[0.28em] uppercase text-[#666] mb-6">
+            <p
+              className="
+                uppercase
+                tracking-[0.28em]
+                text-[10px]
+                sm:text-[11px]
+                text-[#6f232a]
+                mb-6
+              "
+            >
               LEADERSHIP
             </p>
 
-            <h1 className="font-serif text-4xl sm:text-5xl md:text-6xl font-normal text-[#454545] leading-tight">
+            <div className="w-14 h-px bg-[#6f232a] mx-auto mb-8" />
+
+            <h1
+              className="
+                font-serif
+                text-[40px]
+                sm:text-[48px]
+                md:text-[60px]
+                lg:text-[70px]
+                font-normal
+                leading-[1.05]
+                tracking-[-0.025em]
+                text-[#6f232a]
+              "
+            >
               Our Leadership
             </h1>
 
-            <div className="w-16 h-px bg-[#777] mx-auto mt-8" />
-
           </div>
 
-          {/* Leaders Grid */}
-          <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 border-t border-l border-[#c9c8c2]">
+        </div>
+      </section>
+
+      {/* =========================================================
+          LEADERS GRID
+      ========================================================= */}
+
+      <section
+        className="
+          w-full
+          bg-[#f8f5ef]
+          border-b
+          border-black/[0.08]
+        "
+      >
+        <div
+          className="
+            max-w-[1400px]
+            mx-auto
+            px-6
+            sm:px-8
+            md:px-12
+            lg:px-16
+            py-20
+            sm:py-24
+            lg:py-32
+          "
+        >
+
+          <div
+            className="
+              grid
+              grid-cols-1
+              md:grid-cols-2
+              xl:grid-cols-3
+              border-t
+              border-l
+              border-black/[0.10]
+            "
+          >
 
             {leaders.map((leader, index) => (
               <article
                 key={index}
-                className="group bg-[#faf9f5] border-r border-b border-[#c9c8c2] overflow-hidden transition-colors duration-500 hover:bg-[#f1efe8]"
+                className="
+                  group
+                  bg-white
+                  border-r
+                  border-b
+                  border-black/[0.10]
+                  overflow-hidden
+                  transition-all
+                  duration-500
+                  hover:bg-[#f8f5ef]
+                "
               >
 
-                {/* Image */}
-                <div className="overflow-hidden bg-[#e8e5dc]">
+                {/* =================================================
+                    IMAGE
+                ================================================= */}
+
+                <div
+                  className="
+                    relative
+                    overflow-hidden
+                    bg-[#f8f5ef]
+                  "
+                >
+
                   <img
                     src={leader.image}
                     alt={leader.name}
-                    className="w-full h-[420px] sm:h-[470px] md:h-[500px] object-cover block transition-transform duration-700 ease-out group-hover:scale-[1.025]"
+                    className="
+                      w-full
+                      h-[430px]
+                      sm:h-[480px]
+                      md:h-[500px]
+                      lg:h-[520px]
+                      object-cover
+                      object-center
+                      block
+                      transition-transform
+                      duration-700
+                      ease-out
+                      group-hover:scale-[1.025]
+                    "
                   />
+
                 </div>
 
-                {/* Content */}
-                <div className="p-7 sm:p-9 md:p-10">
+                {/* =================================================
+                    CARD CONTENT
+                ================================================= */}
 
-                  {/* Number */}
-                  <div className="flex items-center justify-between mb-8">
+                <div
+                  className="
+                    p-7
+                    sm:p-9
+                    md:p-10
+                    lg:p-11
+                  "
+                >
 
-                    <span className="text-xs tracking-[0.18em] text-[#777]">
+                  {/* TOP ROW */}
+
+                  <div
+                    className="
+                      flex
+                      items-center
+                      justify-between
+                      mb-9
+                    "
+                  >
+
+                    <span
+                      className="
+                        uppercase
+                        tracking-[0.2em]
+                        text-[10px]
+                        text-[#8b7d76]
+                      "
+                    >
                       0{index + 1}
                     </span>
 
-                    <span className="text-lg text-[#777]">
+                    <span
+                      className="
+                        w-9
+                        h-9
+                        rounded-full
+                        border
+                        border-[#6f232a]/30
+                        flex
+                        items-center
+                        justify-center
+                        text-[#6f232a]
+                        text-sm
+                        transition-all
+                        duration-500
+                        group-hover:translate-x-1
+                      "
+                    >
                       →
                     </span>
 
                   </div>
 
-                  <h3 className="font-serif text-2xl md:text-3xl font-normal text-[#454545] mb-3">
+                  {/* NAME */}
+
+                  <h3
+                    className="
+                      font-serif
+                      text-[25px]
+                      sm:text-[27px]
+                      md:text-[30px]
+                      lg:text-[32px]
+                      font-normal
+                      leading-[1.1]
+                      tracking-[-0.015em]
+                      text-[#6f232a]
+                      mb-3
+                    "
+                  >
                     {leader.name}
                   </h3>
 
-                  <p className="text-[11px] md:text-xs uppercase tracking-[0.16em] text-[#777] mb-7">
+                  {/* ROLE */}
+
+                  <p
+                    className="
+                      text-[10px]
+                      sm:text-[11px]
+                      md:text-xs
+                      uppercase
+                      tracking-[0.18em]
+                      text-[#777]
+                      mb-7
+                    "
+                  >
                     {leader.role}
                   </p>
 
-                  <div className="border-t border-[#d1d0ca] pt-6">
+                  {/* DESCRIPTION */}
 
-                    <p className="text-sm md:text-[15px] leading-7 text-[#626262]">
+                  <div className="border-t border-black/[0.10] pt-6">
+
+                    <p
+                      className="
+                        text-[14px]
+                        sm:text-[15px]
+                        leading-[1.85]
+                        text-[#555]
+                      "
+                    >
                       {expandedCard === index
                         ? leader.description
                         : `${leader.description.slice(0, 150)}${
-                            leader.description.length > 150 ? "..." : ""
+                            leader.description.length > 150
+                              ? "..."
+                              : ""
                           }`}
                     </p>
 
                     {leader.description.length > 150 && (
                       <button
+                        type="button"
                         onClick={() =>
                           setExpandedCard(
                             expandedCard === index ? null : index
                           )
                         }
-                        className="mt-6 inline-flex items-center gap-3 text-[11px] md:text-xs uppercase tracking-[0.16em] text-[#454545] border-b border-[#777] pb-1 hover:text-[#777] transition-colors duration-300"
+                        className="
+                          mt-7
+                          inline-flex
+                          items-center
+                          gap-3
+                          text-[10px]
+                          sm:text-[11px]
+                          uppercase
+                          tracking-[0.18em]
+                          text-[#6f232a]
+                          border-b
+                          border-[#6f232a]/50
+                          pb-1.5
+                          hover:border-[#6f232a]
+                          transition-all
+                          duration-300
+                        "
                       >
                         {expandedCard === index
                           ? "Read Less"
@@ -144,13 +408,17 @@ const Leadership = () => {
                     )}
 
                   </div>
+
                 </div>
+
               </article>
             ))}
 
           </div>
+
         </div>
       </section>
+   
 
     </main>
   );

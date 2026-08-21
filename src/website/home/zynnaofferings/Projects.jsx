@@ -98,275 +98,584 @@ const Projects = () => {
   }, []);
 
   return (
-    <>
-      {/* HERO BANNER */}
-      <section className="w-full h-[58vh] sm:h-[65vh] md:h-[75vh] lg:h-[88vh] overflow-hidden bg-[#454545]">
-        <div className="w-full h-full">
-          {banners.map((item, index) => (
-            <picture key={index}>
-              <source
-                media="(max-width: 768px)"
-                srcSet={item.mobileImage}
-              />
+    <main className=" overflow-hidden bg-[#f8f8f6] text-[#3f3f3f]">
 
-              <img
-                src={item.desktopImage}
-                alt="Affiliate Banner"
-                className="w-full h-full object-cover"
-              />
-            </picture>
-          ))}
-        </div>
+      {/* =====================================================
+          HERO BANNER
+      ===================================================== */}
+
+      <section className="
+  relative
+  w-full
+  min-h-[68vh]
+  sm:min-h-[72vh]
+  overflow-hidden
+  bg-[#f8f5ef]
+">
+
+  {/* HERO IMAGE */}
+  <picture className="
+    absolute
+    inset-0
+    block
+    w-full
+    h-full
+  ">
+
+    <source
+      media="(max-width: 768px)"
+      srcSet={banners[0].mobileImage}
+    />
+
+    <img
+      src={banners[0].desktopImage}
+      alt="Zynna Projects"
+      className="
+        block
+        w-full
+        h-full
+        object-cover
+        object-center
+      "
+    />
+
+  </picture>
+
+
+  {/* OVERLAY */}
+  <div className="
+    absolute
+    inset-0
+    bg-black/10
+    pointer-events-none
+  " />
+
+
+  {/* BOTTOM LABEL */}
+  <div className="
+    absolute
+    bottom-0
+    left-0
+    right-0
+    w-full
+    px-6
+    sm:px-8
+    md:px-12
+    lg:px-16
+    pb-8
+    sm:pb-10
+    lg:pb-14
+  ">
+
+    <div className="
+      w-full
+      max-w-[1400px]
+      mx-auto
+    ">
+
+     
+
+    </div>
+
+  </div>
+
       </section>
 
-      {/* MAIN */}
-      <section className="bg-[#faf9f5] text-[#454545] min-h-screen">
-        <div className="max-w-[1380px] mx-auto px-5 sm:px-8 md:px-12 lg:px-16 xl:px-20 py-16 md:py-24 lg:py-28">
+      {/* =====================================================
+          MAIN CONTENT
+      ===================================================== */}
 
-          {/* HERO CONTENT */}
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-20 items-start border-b border-[#d1d0ca] pb-16 md:pb-20">
+      <section className="w-full bg-white text-[blsck">
+
+        <div className=" px-6 sm:px-8 lg:px-16">
+
+          {/* INTRODUCTION */}
+
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-20 py-20 sm:py-24 lg:py-32 border-b border-black/[0.10]">
 
             <div className="lg:col-span-7">
 
-              <p className="uppercase tracking-[0.28em] text-[10px] sm:text-[11px] text-[#777] mb-6">
+              <p className="uppercase tracking-[3px] text-[10px] sm:text-xs text-[#99928a] mb-6">
                 Zynna Projects
               </p>
 
-              <h1 className="font-serif text-[2.5rem] sm:text-[3.2rem] md:text-[4rem] lg:text-[4.6rem] font-normal leading-[1.02] tracking-[-0.025em] mb-7 text-[#454545]">
+              <h1 className="font-serif text-[45px] sm:text-[58px] md:text-[68px] lg:text-[78px] leading-[0.98] tracking-[-0.035em] font-normal text-[#292929]">
                 Engineered for Scale.
                 <br />
-                Designed for Excellence.
+                <span className="italic">Designed for Excellence.</span>
               </h1>
 
-              <div className="w-16 h-px bg-[#777] mb-8" />
+              <div className="w-14 h-px bg-[#7f7466] mt-8 mb-8" />
 
-              <p className="text-[15px] sm:text-base md:text-[17px] leading-8 text-[#606060] max-w-3xl">
-                Zynna Projects is the commercial B2B division of the Zynna ecosystem,
-                specializing in large-scale institutional and contract solutions. It
-                caters to the evolving needs of the hospitality, healthcare, and
-                corporate sectors with precision, reliability, and design expertise.
+              <p className="max-w-[700px] text-[14px] sm:text-[15px] lg:text-[16px] leading-8 text-[#66615c]">
+                Zynna Projects is the commercial B2B division of the Zynna
+                ecosystem, specializing in large-scale institutional and
+                contract solutions. It caters to the evolving needs of the
+                hospitality, healthcare, and corporate sectors with precision,
+                reliability, and design expertise.
               </p>
 
             </div>
 
             <div className="lg:col-span-5">
 
-              <img
-                src={projects[0].image}
-                alt="Zynna Projects luxury furnishing and curtain installation"
-                className="w-full h-[300px] sm:h-[380px] md:h-[460px] lg:h-[540px] object-cover"
-              />
+              <div className="overflow-hidden">
+                <img
+                  src={projects[0].image}
+                  alt="Zynna Projects luxury furnishing"
+                  className="w-full h-[330px] sm:h-[420px] lg:h-[560px] object-cover"
+                />
+              </div>
 
             </div>
 
           </div>
 
-          {/* WHAT WE DO */}
-          <div className="py-16 md:py-20 border-b border-[#d1d0ca]">
+          {/* =================================================
+           WHAT WE DO
+          ================================================= */}
 
-            <div className="max-w-5xl mb-12 md:mb-14">
+           <div className="w-full py-20 sm:py-24 lg:py-32 bg-[#f8f5ef] border-b border-black/[0.10]">
 
-              <p className="uppercase tracking-[0.24em] text-[10px] sm:text-[11px] text-[#777] mb-5">
-                What We Do
-              </p>
+  {/* CONTENT WRAPPER */}
+  <div className="w-full px-6 sm:px-8 md:px-10 lg:px-16 xl:px-20">
 
-              <h2 className="font-serif text-[2rem] sm:text-[2.6rem] md:text-[3.3rem] lg:text-[3.6rem] font-normal leading-[1.08] tracking-[-0.02em]">
-                End-to-end furnishing solutions for large-format spaces.
-              </h2>
+    <div className="grid grid-cols-1 lg:grid-cols-[0.65fr_1.35fr] gap-10 lg:gap-24 mb-12 lg:mb-16">
 
-            </div>
+      <div>
 
-            <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 border-t border-l border-[#c9c8c2]">
+        <p className="uppercase tracking-[3px] text-[10px] sm:text-xs text-[#99928a]">
+          What We Do
+        </p>
 
-              {whatWeDo.map((item, index) => (
-                <div
-                  key={index}
-                  className="border-r border-b border-[#c9c8c2] bg-[#faf9f5] p-7 sm:p-8 md:p-10 min-h-[130px] flex items-center hover:bg-[#f2f0e9] transition-colors duration-300"
-                >
-                  <p className="text-[15px] md:text-base leading-8 text-[#454545]">
-                    {item}
-                  </p>
-                </div>
-              ))}
+        <h2 className="font-serif text-[38px] sm:text-[48px] lg:text-[58px] leading-[1.05] text-[#292929] mt-5">
+          Complete
+          <br />
+          furnishing
+          <br />
+          solutions.
+        </h2>
 
-            </div>
+      </div>
 
-          </div>
-                    {/* INDUSTRIES */}
-          <div className="py-16 md:py-20 border-b border-[#d1d0ca]">
+      <div className="lg:pt-10">
 
-            <div className="max-w-5xl mb-12 md:mb-14">
+        <p className="max-w-[600px] text-[14px] sm:text-[15px] lg:text-[16px] leading-8 text-[#706b65]">
+          End-to-end furnishing solutions for large-format spaces,
+          designed around functionality, refinement and dependable
+          execution.
+        </p>
 
-              <p className="uppercase tracking-[0.24em] text-[10px] sm:text-[11px] text-[#777] mb-5">
-                Industries We Serve
-              </p>
+      </div>
 
-              <h2 className="font-serif text-[2rem] sm:text-[2.6rem] md:text-[3.3rem] lg:text-[3.6rem] font-normal leading-[1.08] tracking-[-0.02em]">
-                Solutions tailored for hospitality, healthcare, and corporate environments.
-              </h2>
+    </div>
 
-            </div>
+    {/* SERVICES GRID */}
 
-            <div className="grid grid-cols-1 md:grid-cols-3 border-t border-l border-[#c9c8c2]">
+    <div className="w-full grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 border-t border-l border-black/[0.10]">
 
-              {industriesWeServe.map((item, index) => (
-                <div
-                  key={index}
-                  className="border-r border-b border-[#c9c8c2] bg-[#f5f3ed] p-7 sm:p-8 md:p-10 min-h-[180px] flex items-center hover:bg-[#eeece5] transition-colors duration-300"
-                >
-                  <p className="text-[15px] md:text-base leading-8 text-[#454545]">
-                    {item}
-                  </p>
-                </div>
-              ))}
+      {whatWeDo.map((item, index) => (
 
-            </div>
+        <div
+          key={item}
+          className="group min-h-[170px] sm:min-h-[190px] bg-white border-r border-b border-black/[0.10] p-7 sm:p-8 lg:p-10 flex flex-col justify-between transition-all duration-300 "
+        >
 
-          </div>
+          <div className="flex justify-between items-start">
 
-          {/* EXECUTION */}
-          <div className="py-16 md:py-20 border-b border-[#d1d0ca]">
+            <span className="font-serif text-[28px] text-[#c5beb5]">
+              {String(index + 1).padStart(2, "0")}
+            </span>
 
-            <div className="max-w-5xl mb-12 md:mb-14">
-
-              <p className="uppercase tracking-[0.24em] text-[10px] sm:text-[11px] text-[#777] mb-5">
-                End-to-End Execution
-              </p>
-
-              <h2 className="font-serif text-[2rem] sm:text-[2.6rem] md:text-[3.3rem] lg:text-[3.6rem] font-normal leading-[1.08] tracking-[-0.02em]">
-                From concept to completion, we manage the entire process.
-              </h2>
-
-            </div>
-
-            <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 border-t border-l border-[#c9c8c2]">
-
-              {executionSteps.map((step, index) => (
-                <div
-                  key={index}
-                  className="border-r border-b border-[#c9c8c2] bg-[#faf9f5] p-7 sm:p-8 md:p-10 min-h-[190px]"
-                >
-
-                  <span className="text-[10px] uppercase tracking-[0.22em] text-[#888] block mb-5">
-                    {String(index + 1).padStart(2, "0")}
-                  </span>
-
-                  <p className="font-serif text-[1.25rem] md:text-[1.4rem] leading-[1.35] text-[#454545]">
-                    {step}
-                  </p>
-
-                </div>
-              ))}
-
-            </div>
+            <span className="w-7 h-7 rounded-full border border-black/[0.12] flex items-center justify-center text-xs text-[#77716a] transition-transform duration-300 group-hover:rotate-45">
+              ↗
+            </span>
 
           </div>
 
-          {/* WHY CHOOSE */}
-          <div className="py-16 md:py-20 border-b border-[#d1d0ca]">
+          <p className="font-serif text-[20px] sm:text-[22px] lg:text-[24px] leading-[1.3] text-[#353535] max-w-[280px]">
+            {item}
+          </p>
 
-            <div className="max-w-5xl mb-12 md:mb-14">
+        </div>
 
-              <p className="uppercase tracking-[0.24em] text-[10px] sm:text-[11px] text-[#777] mb-5">
-                Why Choose Zynna Projects
-              </p>
+      ))}
 
-              <h2 className="font-serif text-[2rem] sm:text-[2.6rem] md:text-[3.3rem] lg:text-[3.6rem] font-normal leading-[1.08] tracking-[-0.02em]">
-                A reliable partner for premium large-scale furnishing execution.
-              </h2>
+    </div>
 
-            </div>
+  </div>
 
-            <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 border-t border-l border-[#c9c8c2]">
+           </div>
+              
+               {/* =================================================
+              INDUSTRIES WE SERVE
+          ================================================= */}
 
-              {whyChoose.map((item, index) => (
-                <div
-                  key={index}
-                  className="border-r border-b border-[#c9c8c2] bg-[#f5f3ed] p-7 sm:p-8 md:p-10 min-h-[150px] flex items-start gap-4 hover:bg-[#eeece5] transition-colors duration-300"
-                >
+          <div className="py-20 sm:py-24 lg:py-32 border-b border-black/[0.10]">
 
-                  <span className="mt-[10px] h-[5px] w-[5px] rounded-full bg-[#454545] flex-shrink-0" />
+            <div className="grid grid-cols-1 lg:grid-cols-[0.7fr_1.3fr] gap-10 lg:gap-24">
 
-                  <p className="text-[15px] md:text-base leading-8 text-[#454545]">
-                    {item}
-                  </p>
+              <div>
 
-                </div>
-              ))}
+                <p className="uppercase tracking-[3px] text-[10px] sm:text-xs text-[#99928a]">
+                  Industries We Serve
+                </p>
 
-            </div>
+                <h2 className="font-serif text-[38px] sm:text-[48px] lg:text-[58px] leading-[1.05] text-[#292929] mt-5">
+                  Built for
+                  <br />
+                  demanding
+                  <br />
+                  environments.
+                </h2>
 
-          </div>
+              </div>
 
-          {/* SELECTED PROJECTS */}
-          <div className="py-16 md:py-20 border-b border-[#d1d0ca]">
+              <div>
 
-            <div className="mb-12 md:mb-14">
+                <p className="text-[14px] sm:text-[15px] lg:text-[16px] leading-8 text-[#706b65] max-w-[650px] mb-10">
+                  Solutions tailored for hospitality, healthcare, and corporate
+                  environments where performance, aesthetics and consistency
+                  matter at every stage.
+                </p>
 
-              <p className="uppercase tracking-[0.24em] text-[10px] sm:text-[11px] text-[#777] mb-5">
-                Selected Project Presence
-              </p>
+                <div className="border-t border-black/[0.10]">
 
-              <h2 className="font-serif text-[2rem] sm:text-[2.5rem] md:text-[3.2rem] lg:text-[3.5rem] font-normal leading-[1.08] tracking-[-0.02em]">
-                Spaces shaped with quiet luxury.
-              </h2>
+                  {industriesWeServe.map((item, index) => (
+                    <div
+                      key={item}
+                      className="grid grid-cols-[50px_1fr] sm:grid-cols-[65px_1fr] gap-5 sm:gap-8 py-8 sm:py-10 border-b border-black/[0.10]"
+                    >
 
-            </div>
+                      <span className="font-serif text-xl sm:text-2xl text-[#c5beb5]">
+                        0{index + 1}
+                      </span>
 
-            <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-8 md:gap-10">
+                      <p className="font-serif text-[21px] sm:text-[24px] lg:text-[27px] leading-[1.35] text-[#353535]">
+                        {item}
+                      </p>
 
-              {projects.map((project, index) => (
-                <div key={index} className="group">
-
-                  <div className="overflow-hidden bg-[#e8e5dd]">
-
-                    <img
-                      src={project.image}
-                      alt={`Zynna Projects in ${project.title}`}
-                      className="w-full h-[280px] sm:h-[330px] md:h-[360px] object-cover transition-transform duration-700 group-hover:scale-105"
-                    />
-
-                  </div>
-
-                  <div className="pt-5 pb-5 border-b border-[#d1d0ca]">
-
-                    <h3 className="font-serif text-[1.35rem] md:text-[1.5rem] font-normal text-[#454545]">
-                      {project.title}
-                    </h3>
-
-                  </div>
+                    </div>
+                  ))}
 
                 </div>
-              ))}
+
+              </div>
 
             </div>
 
           </div>
-                    {/* OUR APPROACH */}
-          <div className="py-16 md:py-20 border-b border-[#d1d0ca]">
 
-            <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 items-start">
+          {/* =================================================
+           EXECUTION
+     ================================================= */}
+
+       <section className="w-full border-b border-black/[0.10] bg-[#f8f5ef]">
+
+  {/* FULL WIDTH CONTENT */}
+  <div className="w-full px-5 sm:px-8 md:px-10 lg:px-12 xl:px-16 2xl:px-20 py-20 sm:py-24 lg:py-32">
+
+    {/* SECTION HEADER */}
+    <div className="w-full mb-12 sm:mb-14 lg:mb-16">
+
+      <p className="uppercase tracking-[3px] text-[10px] sm:text-xs text-[#99928a] mb-5">
+        End-to-End Execution
+      </p>
+
+      <h2 className="font-serif text-[38px] sm:text-[48px] lg:text-[58px] xl:text-[64px] leading-[1.05] text-[#292929] max-w-[900px]">
+        From concept to completion,
+        <br className="hidden sm:block" />
+        <span className="italic">
+          we manage the entire process.
+        </span>
+      </h2>
+
+    </div>
+
+    {/* EXECUTION GRID */}
+    <div className="w-full grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 border-t border-l border-black/[0.10]">
+
+      {executionSteps.map((step, index) => (
+
+        <div
+          key={step}
+          className="
+            w-full
+            min-h-[220px]
+            sm:min-h-[240px]
+            lg:min-h-[260px]
+            bg-white
+            border-r
+            border-b
+            border-black/[0.10]
+            p-7
+            sm:p-8
+            lg:p-10
+            flex
+            flex-col
+            justify-between
+            group
+            hover:bg-[#eeeae2]
+            transition-colors
+            duration-300
+          "
+        >
+
+          {/* TOP */}
+          <div className="w-full flex justify-between items-start">
+
+            <span className="uppercase tracking-[2px] text-[9px] sm:text-[10px] text-[#99928a]">
+              Step
+            </span>
+
+            <span className="font-serif text-[28px] sm:text-[32px] text-[#c5beb5] leading-none">
+              {String(index + 1).padStart(2, "0")}
+            </span>
+
+          </div>
+
+          {/* TITLE */}
+          <h3 className="
+            font-serif
+            text-[24px]
+            sm:text-[27px]
+            lg:text-[30px]
+            xl:text-[32px]
+            leading-[1.2]
+            text-[#353535]
+            max-w-[360px]
+          ">
+            {step}
+          </h3>
+
+        </div>
+
+      ))}
+
+    </div>
+
+  </div>
+
+</section>
+
+          {/* =================================================
+              WHY CHOOSE ZYNNA
+          ================================================= */}
+
+          <div className="py-20 sm:py-24 lg:py-32 border-b border-black/[0.10]">
+
+            <div className="grid grid-cols-1 lg:grid-cols-[0.7fr_1.3fr] gap-12 lg:gap-24">
+
+              <div>
+
+                <p className="uppercase tracking-[3px] text-[10px] sm:text-xs text-[#99928a]">
+                  Why Choose Zynna Projects
+                </p>
+
+                <h2 className="font-serif text-[38px] sm:text-[48px] lg:text-[58px] leading-[1.05] text-[#292929] mt-5">
+                  A partner
+                  <br />
+                  built around
+                  <br />
+                  reliability.
+                </h2>
+
+              </div>
+
+              <div>
+
+                <p className="text-[14px] sm:text-[15px] lg:text-[16px] leading-8 text-[#706b65] max-w-[620px] mb-10">
+                  A reliable partner for premium large-scale furnishing
+                  execution, combining experience, manufacturing capability,
+                  design coordination and attention to detail.
+                </p>
+
+                <div className="border-t border-black/[0.10]">
+
+                  {whyChoose.map((item, index) => (
+                    <div
+                      key={item}
+                      className="grid grid-cols-[50px_1fr] sm:grid-cols-[65px_1fr] gap-5 sm:gap-8 items-center py-7 sm:py-8 border-b border-black/[0.10]"
+                    >
+
+                      <span className="font-serif text-xl sm:text-2xl text-[#c5beb5]">
+                        0{index + 1}
+                      </span>
+
+                      <p className="text-[14px] sm:text-[15px] lg:text-[16px] leading-7 text-[#4f4b47]">
+                        {item}
+                      </p>
+
+                    </div>
+                  ))}
+
+                </div>
+
+              </div>
+
+            </div>
+
+          </div>
+
+          {/* =================================================
+              APPROACH
+          ================================================= */}
+
+          <div className="py-20 sm:py-24 lg:py-32 border-b border-black/[0.10] bg-[#f8f5ef]">
+
+            <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-20">
 
               <div className="lg:col-span-4">
 
-                <p className="uppercase tracking-[0.24em] text-[10px] sm:text-[11px] text-[#777] mb-5">
+                <p className="uppercase tracking-[3px] text-[10px] sm:text-xs text-[#99928a]">
                   Our Approach
                 </p>
 
-                <div className="w-14 h-px bg-[#777]" />
+                <div className="w-14 h-px bg-[#7f7466] mt-6" />
 
               </div>
 
               <div className="lg:col-span-8">
 
-                <h2 className="font-serif text-[1.8rem] sm:text-[2.2rem] md:text-[2.8rem] lg:text-[3rem] font-normal leading-[1.12] tracking-[-0.02em] mb-7 text-[#454545]">
-                  Balancing functionality, refinement, and long-term performance.
+                <h2 className="font-serif text-[36px] sm:text-[46px] lg:text-[56px] leading-[1.06] text-[#292929]">
+                  Balancing functionality,
+                  <br />
+                  refinement, and
+                  <br />
+                  <span className="italic">long-term performance.</span>
                 </h2>
 
-                <p className="text-[15px] sm:text-[16px] md:text-[17px] leading-[1.95] text-[#555] max-w-4xl">
+                <p className="mt-8 text-[14px] sm:text-[15px] lg:text-[16px] leading-8 text-[#66615c] max-w-[700px]">
                   At Zynna, every project is guided by a balance of Art & Craft,
-                  ensuring that functionality meets refined design. We don’t just
-                  supply products—we create environments that elevate user experience.
+                  ensuring that functionality meets refined design. We don’t
+                  just supply products—we create environments that elevate user
+                  experience.
+                </p>
+
+              </div>
+
+            </div>
+
+          </div>
+                    
+            {/* =================================================
+              SELECTED PROJECTS
+          ================================================= */}
+
+          <div className="py-20 sm:py-24 lg:py-32 border-b border-black/[0.10]">
+
+            <div className="flex flex-col md:flex-row md:items-end md:justify-between gap-8 mb-12 lg:mb-16">
+
+              <div>
+
+                <p className="uppercase tracking-[3px] text-[10px] sm:text-xs text-[#99928a] mb-5">
+                  Selected Projects
+                </p>
+
+                <h2 className="font-serif text-[40px] sm:text-[50px] lg:text-[60px] leading-[1.05] text-[#292929]">
+                  Spaces shaped
+                  <br />
+                  with <span className="italic">quiet luxury.</span>
+                </h2>
+
+              </div>
+
+              <p className="max-w-[350px] text-[13px] sm:text-[15px] leading-7 text-[#77716a]">
+                Selected locations showcasing the application of Zynna's
+                furnishing expertise across premium residential and commercial
+                environments.
+              </p>
+
+            </div>
+
+            <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-8 lg:gap-10">
+
+              {projects.map((project, index) => (
+                <article
+                  key={project.title}
+                  className="group"
+                >
+
+                  <div className="relative overflow-hidden bg-[#e6e2da]">
+
+                    <img
+                      src={project.image}
+                      alt={`Zynna Projects - ${project.title}`}
+                      className="w-full h-[300px] sm:h-[360px] lg:h-[430px] object-cover transition-transform duration-700 ease-out group-hover:scale-[1.04]"
+                    />
+
+                    <div className="absolute top-5 left-5">
+
+                      <span className="inline-flex items-center justify-center w-9 h-9 rounded-full bg-white/90 text-[#555] font-serif text-sm">
+                        0{index + 1}
+                      </span>
+
+                    </div>
+
+                  </div>
+
+                  <div className="flex items-center justify-between gap-5 py-5 border-b border-black/[0.10]">
+
+                    <h3 className="font-serif text-[22px] sm:text-[25px] lg:text-[27px] text-[#353535]">
+                      {project.title}
+                    </h3>
+
+                    <span className="text-sm text-[#77716a]">
+                      ↗
+                    </span>
+
+                  </div>
+
+                </article>
+              ))}
+
+            </div>
+
+          </div>
+
+          {/* =================================================
+              PROJECT CAPABILITY
+          ================================================= */}
+
+          <div className="py-20 sm:py-24 lg:py-32 border-b border-black/[0.10] bg-[#f8f5ef]">
+
+            <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-20 items-center">
+
+              <div className="lg:col-span-5">
+
+                <div className="bg-white p-3 sm:p-4">
+
+                  <img
+                    src={projects[1].image}
+                    alt="Zynna commercial project"
+                    className="w-full h-[350px] sm:h-[450px] lg:h-[560px] object-cover"
+                  />
+
+                </div>
+
+              </div>
+
+              <div className="lg:col-span-7">
+
+                <p className="uppercase tracking-[3px] text-[10px] sm:text-xs text-[#99928a] mb-6">
+                  Project Capability
+                </p>
+
+                <h2 className="font-serif text-[40px] sm:text-[50px] lg:text-[64px] leading-[1.02] text-[#292929]">
+                  From detailed
+                  <br />
+                  consultation to
+                  <br />
+                  <span className="italic">final installation.</span>
+                </h2>
+
+                <div className="w-14 h-px bg-[#7f7466] mt-8 mb-8" />
+
+                <p className="text-[14px] sm:text-[15px] lg:text-[16px] leading-8 text-[#66615c] max-w-[620px]">
+                  Our integrated execution model allows every stage of a
+                  project to be coordinated with precision—from requirement
+                  understanding and site measurement to manufacturing,
+                  quality checks, delivery and installation.
                 </p>
 
               </div>
@@ -375,19 +684,31 @@ const Projects = () => {
 
           </div>
 
-          {/* CTA */}
-          <div className="py-16 md:py-20 border-b border-[#d1d0ca]">
+          {/* =================================================
+              CLIENTS INTRO
+          ================================================= */}
 
-            <div className="max-w-5xl">
+          <div className="py-20 sm:py-24 lg:py-32">
 
-              <p className="uppercase tracking-[0.24em] text-[10px] sm:text-[11px] text-[#777] mb-5">
-                Let’s Work Together
+            <div className="text-center max-w-[750px] mx-auto">
+
+              <p className="uppercase tracking-[3px] text-[10px] sm:text-xs text-[#99928a]">
+                Our Clients
               </p>
 
-              <h2 className="font-serif text-[1.8rem] sm:text-[2.2rem] md:text-[2.8rem] lg:text-[3rem] font-normal leading-[1.12] tracking-[-0.02em] text-[#454545]">
-                Partner with Zynna Projects to bring your spaces to life with precision,
-                performance, and premium design.
+              <h2 className="font-serif text-[40px] sm:text-[50px] lg:text-[60px] leading-[1.05] text-[#292929] mt-5">
+                Trusted across
+                <br />
+                <span className="italic">multiple industries.</span>
               </h2>
+
+              <div className="w-14 h-px bg-[#7f7466] mx-auto mt-8 mb-8" />
+
+              <p className="text-[14px] sm:text-[15px] lg:text-[16px] leading-8 text-[#706b65]">
+                Our project experience spans banks, corporate organisations,
+                educational institutions, embassies, hospitals, hotels,
+                restaurants and other large-format environments.
+              </p>
 
             </div>
 
@@ -395,49 +716,31 @@ const Projects = () => {
 
         </div>
 
-        {/* CLIENT LOGOS */}
-        <section className="w-full py-16 md:py-24 px-5 sm:px-8 md:px-12 lg:px-20 bg-[#f5f3ed]">
+        {/* =====================================================
+            CLIENT LOGOS
+        ===================================================== */}
 
-          <div className="max-w-[1400px] mx-auto">
+        <section className="border-y border-black/[0.10] px-6 sm:px-8 lg:px-16 py-16 sm:py-20 lg:py-28 bg-[#f8f5ef]">
 
-            <div className="text-center mb-12 md:mb-16">
+          <div className="max-w-[1280px] mx-auto">
 
-              <p className="uppercase tracking-[0.24em] text-[10px] sm:text-[11px] text-[#777] mb-5">
-                Our Clients
-              </p>
-
-              <div className="w-12 h-px bg-[#777] mx-auto" />
-
-            </div>
-
-            <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-y-12 md:gap-y-16 gap-x-6 md:gap-x-10 items-center">
+            <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 border-t border-l border-black/[0.08]">
 
               {projectLogos.map((logo, index) => (
+
                 <div
                   key={index}
-                  className="group flex items-center justify-center min-h-[80px]"
+                  className="h-[120px] sm:h-[140px] md:h-[155px] flex items-center justify-center p-5 sm:p-7 border-r border-b border-black/[0.08] bg-[#faf9f5] group"
                 >
 
                   <img
                     src={logo}
-                    alt={`logo-${index}`}
-                    className="
-                      w-full
-                      max-w-[150px]
-                      sm:max-w-[170px]
-                      md:max-w-[190px]
-                      object-contain
-                      opacity-75
-                      grayscale
-                      transition-all
-                      duration-500
-                      group-hover:opacity-100
-                      group-hover:grayscale-0
-                      group-hover:scale-105
-                    "
+                    alt={`Zynna client logo ${index + 1}`}
+                    className="w-full max-w-[145px] sm:max-w-[165px] md:max-w-[180px] max-h-[75px] object-contain grayscale opacity-65 transition-all duration-500 group-hover:grayscale-0 group-hover:opacity-100 group-hover:scale-105"
                   />
 
                 </div>
+
               ))}
 
             </div>
@@ -445,12 +748,41 @@ const Projects = () => {
           </div>
 
         </section>
+                
+          {/* =====================================================
+            FINAL CTA
+        ===================================================== */}
 
-      
+        <section className="bg-[#f8f5ef] px-6 sm:px-8 lg:px-16 py-24 sm:py-28 lg:py-36">
 
+          <div className="max-w-[950px] mx-auto text-center">
+
+            <p className="uppercase tracking-[4px] text-[10px] sm:text-xs text-[#99928a]">
+              Let’s Work Together
+            </p>
+
+            <h2 className="font-serif text-[42px] sm:text-[54px] md:text-[64px] lg:text-[76px] leading-[1.02] text-[#292929] mt-6">
+              Bring your
+              <br />
+              <span className="italic">spaces to life.</span>
+            </h2>
+
+            <div className="w-14 h-px bg-[#7f7466] mx-auto mt-9 mb-8" />
+
+            <p className="max-w-[700px] mx-auto text-[14px] sm:text-[15px] lg:text-[16px] leading-8 text-[#68625c]">
+              Partner with Zynna Projects to bring your spaces to life with
+              precision, performance, and premium design.
+            </p>
+
+
+          </div>
+
+        </section>
+
+        
       </section>
 
-    </>
+    </main>
   );
 };
 
