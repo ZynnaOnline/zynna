@@ -189,10 +189,10 @@ const Footer = () => {
                     </a>
 
                     <a
-                      href="/projects"
+                      href="/portfolio"
                       className="block  transition text-[18px]"
                     >
-                      Projects
+                      Portfolio
                     </a>
 
                     <a href="/home" className="block transition text-[18px]">

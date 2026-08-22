@@ -6,7 +6,7 @@ const Vision = () => {
     "Zynna Textiles",
     "Zynna Projects",
     "Zynna Home",
-    "Zynna Affiliate",
+    
   ];
 
   const values = [
@@ -43,18 +43,18 @@ const Vision = () => {
           HERO
       ========================================================= */}
 
-      <section className="relative min-h-[72vh] sm:min-h-[76vh] flex items-center bg-[#f8f5ef] border-b border-black/[0.08]">
+      <section className="relative min-h-[72vh] sm:min-h-[56vh] flex items-center bg-[#f8f5ef] border-b border-black/[0.08]">
 
         <div className="absolute inset-0 bg-gradient-to-r from-[#f8f5ef] via-[#f8f5ef]/95 to-[#eee9e0]/70" />
 
         <div className="relative z-10 w-full max-w-[1280px] mx-auto px-6 sm:px-8 lg:px-16 py-24 sm:py-28 lg:py-36">
 
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-20 items-end">
-
+            
             <div className="lg:col-span-4">
 
-              <p className="uppercase tracking-[4px] text-[10px] sm:text-xs text-[#7f7466]">
-                Our Vision
+              <p className="uppercase tracking-[4px] text-[10px] sm:text-xl text-[#7f7466]">
+                 Our Vision
               </p>
 
               <div className="w-14 h-px bg-[#7f7466] mt-6" />
@@ -68,8 +68,8 @@ const Vision = () => {
 
             <div className="lg:col-span-8">
 
-              <p className="uppercase tracking-[3px] text-[10px] sm:text-xs text-[#99928a] mb-5">
-                Zynna
+              <p className="uppercase tracking-[3px] text-[10px] sm:text-xl text-[#99928a] mb-5">
+                Why Zynna
               </p>
 
               <h1 className="font-serif font-normal text-[46px] sm:text-[60px] md:text-[68px] lg:text-[82px] leading-[0.98] tracking-[-0.03em] text-[#292929]">
@@ -230,80 +230,81 @@ const Vision = () => {
       </section>
 
             {/* =========================================================
-          FIVE VERTICALS
+          Four VERTICALS
       ========================================================= */}
+       <section className="bg-white px-6 py-20 sm:px-8 sm:py-24 lg:px-16 lg:py-32">
 
-      <section className="bg-white px-6 sm:px-8 lg:px-16 py-20 sm:py-24 lg:py-32">
+  <div className="mx-auto max-w-[1180px]">
 
-        <div className="max-w-[1180px] mx-auto">
+    {/* HEADER */}
+    <div className="mb-12 flex flex-col gap-8 md:mb-16 md:flex-row md:items-end md:justify-between">
 
-          <div className="flex flex-col md:flex-row md:items-end md:justify-between gap-8 mb-12 lg:mb-16">
+      <div>
+        <p className="text-[10px] uppercase tracking-[3px] text-[#99928a] sm:text-xs">
+          The Ecosystem
+        </p>
 
-            <div>
+        <h2 className="mt-4 font-serif text-[40px] leading-[1.05] text-[#292929] sm:text-[50px] lg:text-[60px]">
+          Our Four
+          <br className="hidden sm:block" />
+          Verticals
+        </h2>
+      </div>
 
-              <p className="uppercase tracking-[3px] text-[10px] sm:text-xs text-[#99928a]">
-                The Ecosystem
-              </p>
+      <p className="max-w-[380px] text-[13px] leading-7 text-[#77716a] sm:text-[15px]">
+        Through our four specialised verticals, we aim to deliver
+        excellence across homes, hospitality, commercial spaces, and
+        industry networks while continuously expanding our reach across
+        India and beyond.
+      </p>
 
-              <h2 className="font-serif text-[40px] sm:text-[50px] lg:text-[60px] leading-[1.05] text-[#292929] mt-4">
-                Our Five
-                <br className="hidden sm:block" />
-                Verticals
-              </h2>
+    </div>
 
-            </div>
+    {/* FOUR VERTICALS */}
+    <div className="grid grid-cols-1 border-l border-t border-black/[0.10] sm:grid-cols-2 lg:grid-cols-4">
 
-            <p className="max-w-[380px] text-[13px] sm:text-[15px] leading-7 text-[#77716a]">
-              Through our five specialised verticals, we aim to deliver
-              excellence across homes, hospitality, commercial spaces, and
-              industry networks while continuously expanding our reach across
-              India and beyond.
-            </p>
+      {pillars.map((pillar, index) => (
+
+        <div
+          key={pillar}
+          className="group flex min-h-[190px] flex-col justify-between border-b border-r border-black/[0.10] bg-[#f8f5ef] p-7 transition-all duration-300 hover:bg-white sm:min-h-[210px] sm:p-8 lg:min-h-[240px] lg:p-9"
+        >
+
+          {/* NUMBER + ARROW */}
+          <div className="flex items-start justify-between">
+
+            <span className="font-serif text-[30px] text-[#c8c1b8]">
+              0{index + 1}
+            </span>
+
+            <span className="flex h-7 w-7 items-center justify-center rounded-full border border-black/[0.12] text-xs text-[#77716a] transition-transform duration-300 group-hover:translate-x-1">
+              ↗
+            </span>
 
           </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 border-t border-l border-black/[0.10]">
+          {/* CONTENT */}
+          <div>
 
-            {pillars.map((pillar, index) => (
+            <p className="mb-3 text-[9px] uppercase tracking-[2px] text-[#99928a]">
+              Zynna
+            </p>
 
-              <div
-                key={pillar}
-                className="group min-h-[190px] sm:min-h-[210px] lg:min-h-[240px] bg-[#f8f5ef] border-r border-b border-black/[0.10] p-7 sm:p-8 lg:p-9 flex flex-col justify-between transition-all duration-300 hover:bg-white"
-              >
-
-                <div className="flex items-start justify-between">
-
-                  <span className="font-serif text-[30px] text-[#c8c1b8]">
-                    0{index + 1}
-                  </span>
-
-                  <span className="w-7 h-7 rounded-full border border-black/[0.12] flex items-center justify-center text-xs text-[#77716a] transition-transform duration-300 group-hover:translate-x-1">
-                    ↗
-                  </span>
-
-                </div>
-
-                <div>
-
-                  <p className="uppercase tracking-[2px] text-[9px] text-[#99928a] mb-3">
-                    Zynna
-                  </p>
-
-                  <h3 className="font-serif text-[23px] sm:text-[25px] text-[#333] leading-tight">
-                    {pillar}
-                  </h3>
-
-                </div>
-
-              </div>
-
-            ))}
+            <h3 className="font-serif text-[23px] leading-tight text-[#333] sm:text-[25px]">
+              {pillar}
+            </h3>
 
           </div>
 
         </div>
 
-      </section>
+      ))}
+
+    </div>
+
+  </div>
+
+     </section>
 
       {/* =========================================================
           WHAT DRIVES US

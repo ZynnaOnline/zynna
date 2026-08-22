@@ -91,45 +91,63 @@ const Textiles = () => {
 
   return (
     <>
-    <main className="w-full overflow-hidden bg-white text-[#1a1a1a]">
-
-      {/* =========================================================
+      <main className="w-full overflow-hidden bg-white text-[#1a1a1a]">
+        {/* =========================================================
           HERO
       ========================================================= */}
-      <section className="w-full bg-black">
 
-        <picture className="block w-full">
+        <section className="relative w-full overflow-hidden bg-black">
+          <picture className="block h-full w-full">
+            <source
+              media="(max-width: 768px)"
+              srcSet={banners[0].mobileImage}
+            />
 
-          <source
-            media="(max-width: 768px)"
-            srcSet={banners[0].mobileImage}
-          />
+            <img
+              src={banners[0].desktopImage}
+              alt="Zynna Textiles"
+              className="
+        block
+        h-[62vh]
+        min-h-[68vh]
+        w-full
+        object-cover
+        object-center
+        sm:min-h-[72vh]
+      "
+            />
+          </picture>
 
-          <img
-            src={banners[0].desktopImage}
-            alt="Zynna Textiles"
-            className="
-              block
-              w-full
-              h-[62vh]
-              min-h-[68vh]
-               sm:min-h-[72vh]
-              object-cover
-              object-center
-            "
-          />
+          {/* BLACK OPACITY */}
+          <div className="absolute inset-0 bg-black/55" />
 
-        </picture>
+          {/* TEXT CONTENT */}
+          <div className="absolute inset-0 z-10 flex items-center justify-center px-6 text-center sm:px-10">
+            <div className="max-w-[900px]">
+              <p className="mb-4 text-[10px] font-medium uppercase tracking-[4px] text-white/70 sm:text-xs">
+                Zynna Textiles
+              </p>
 
-      </section>
+              <h1 className="font-serif text-[40px] leading-[1.05] text-white sm:text-[55px] lg:text-[72px]">
+                Fabric That
+                <br />
+                Defines Spaces
+              </h1>
 
+              <p className="mx-auto mt-6 max-w-[680px] text-[14px] leading-7 text-white/75 sm:text-[16px]">
+                Thoughtfully curated textile solutions that bring character,
+                comfort, and refined elegance to every space.
+              </p>
+            </div>
+          </div>
+        </section>
 
-      {/* =========================================================
+        {/* =========================================================
           INTRODUCTION
       ========================================================= */}
-      <section className="w-full bg-white">
-
-        <div className="
+        <section className="w-full bg-white">
+          <div
+            className="
           w-full
           max-w-[1400px]
           mx-auto
@@ -142,34 +160,37 @@ const Textiles = () => {
           sm:py-24
           md:py-28
           lg:py-32
-        ">
-
-          <div className="
+        "
+          >
+            <div
+              className="
             grid
             grid-cols-1
             lg:grid-cols-12
             gap-12
             lg:gap-20
             items-start
-          ">
-
-            {/* LEFT */}
-            <div className="lg:col-span-4">
-
-              <p className="
+          "
+            >
+              {/* LEFT */}
+              <div className="lg:col-span-4">
+                <p
+                  className="
                 uppercase
                 tracking-[0.28em]
                 text-[10px]
                 sm:text-[11px]
                 text-[#6f232a]
                 mb-5
-              ">
-                Zynna Textiles
-              </p>
+              "
+                >
+                  Zynna Textiles
+                </p>
 
-              <div className="w-16 h-[1px] bg-[#6f232a] mb-7" />
+                <div className="w-16 h-[1px] bg-[#6f232a] mb-7" />
 
-              <h1 className="
+                <h1
+                  className="
                 font-serif
                 text-[40px]
                 sm:text-[48px]
@@ -180,37 +201,38 @@ const Textiles = () => {
                 leading-[1.02]
                 tracking-[-0.03em]
                 text-[#6f232a]
-              ">
-                Zynna
-                <br />
-                Textiles
-              </h1>
+              "
+                >
+                  Zynna
+                  <br />
+                  Textiles
+                </h1>
+              </div>
 
-            </div>
-
-
-            {/* RIGHT */}
-            <div className="lg:col-span-8 lg:pt-1">
-
-              <p className="
+              {/* RIGHT */}
+              <div className="lg:col-span-8 lg:pt-1">
+                <p
+                  className="
                 text-[16px]
                 sm:text-[17px]
                 md:text-[18px]
                 leading-[1.9]
                 text-[#444]
                 max-w-[850px]
-              ">
-                Zynna Textile is the wholesale and distribution backbone of the
-                Zynna ecosystem, powering its strong presence across the Indian
-                market. As the brand’s B2B engine, it focuses on delivering
-                exclusive imported fabrics alongside thoughtfully developed
-                in-house collections. With a wide distribution network spanning
-                multi-brand outlets and boutique stores across India, Zynna
-                Textile ensures consistent access to premium materials and
-                design-forward collections.
-              </p>
+              "
+                >
+                  Zynna Textile is the wholesale and distribution backbone of
+                  the Zynna ecosystem, powering its strong presence across the
+                  Indian market. As the brand’s B2B engine, it focuses on
+                  delivering exclusive imported fabrics alongside thoughtfully
+                  developed in-house collections. With a wide distribution
+                  network spanning multi-brand outlets and boutique stores
+                  across India, Zynna Textile ensures consistent access to
+                  premium materials and design-forward collections.
+                </p>
 
-              <p className="
+                <p
+                  className="
                 mt-7
                 text-[16px]
                 sm:text-[17px]
@@ -218,33 +240,31 @@ const Textiles = () => {
                 leading-[1.9]
                 text-[#444]
                 max-w-[850px]
-              ">
-                Backed by direct global sourcing capabilities, it offers
-                international aesthetics at competitive wholesale pricing,
-                enabling retail partners to elevate their offerings and deliver
-                a truly world-class experience to their customers.
-              </p>
-
+              "
+                >
+                  Backed by direct global sourcing capabilities, it offers
+                  international aesthetics at competitive wholesale pricing,
+                  enabling retail partners to elevate their offerings and
+                  deliver a truly world-class experience to their customers.
+                </p>
+              </div>
             </div>
-
           </div>
+        </section>
 
-        </div>
-
-      </section>
-
-
-      {/* =========================================================
+        {/* =========================================================
           INTERNATIONAL BRANDS
       ========================================================= */}
-      <section className="
+        <section
+          className="
         w-full
         bg-[#f8f5ef]
         border-y
         border-[#e8dfd9]
-      ">
-
-        <div className="
+      "
+        >
+          <div
+            className="
           w-full
           max-w-[1400px]
           mx-auto
@@ -257,25 +277,27 @@ const Textiles = () => {
           sm:py-24
           md:py-28
           lg:py-32
-        ">
-
-          {/* HEADER */}
-          <div className="mb-12 sm:mb-14 lg:mb-16">
-
-            <p className="
+        "
+          >
+            {/* HEADER */}
+            <div className="mb-12 sm:mb-14 lg:mb-16">
+              <p
+                className="
               uppercase
               tracking-[0.28em]
               text-[10px]
               sm:text-[11px]
               text-[#6f232a]
               mb-5
-            ">
-              International Brands
-            </p>
+            "
+              >
+                International Brands
+              </p>
 
-            <div className="w-16 h-[1px] bg-[#6f232a] mb-7" />
+              <div className="w-16 h-[1px] bg-[#6f232a] mb-7" />
 
-            <h2 className="
+              <h2
+                className="
               font-serif
               text-[36px]
               sm:text-[44px]
@@ -285,15 +307,15 @@ const Textiles = () => {
               leading-[1.05]
               tracking-[-0.02em]
               text-[#6f232a]
-            ">
-              International Brands
-            </h2>
+            "
+              >
+                International Brands
+              </h2>
+            </div>
 
-          </div>
-
-
-          {/* BRAND GRID */}
-          <div className="
+            {/* BRAND GRID */}
+            <div
+              className="
             w-full
             grid
             grid-cols-2
@@ -302,13 +324,12 @@ const Textiles = () => {
             border-t
             border-l
             border-[#ddd4cd]
-          ">
-
-            {internationalBrands.map((brand, index) => (
-
-              <div
-                key={index}
-                className="
+          "
+            >
+              {internationalBrands.map((brand, index) => (
+                <div
+                  key={index}
+                  className="
                   group
                   w-full
                   min-h-[175px]
@@ -331,9 +352,9 @@ const Textiles = () => {
                   duration-500
                   
                 "
-              >
-
-                <div className="
+                >
+                  <div
+                    className="
                   w-full
                   h-20
                   sm:h-24
@@ -342,12 +363,12 @@ const Textiles = () => {
                   items-center
                   justify-center
                   mb-5
-                ">
-
-                  <img
-                    src={brand.logo}
-                    alt={brand.country}
-                    className="
+                "
+                  >
+                    <img
+                      src={brand.logo}
+                      alt={brand.country}
+                      className="
                       max-w-[85%]
                       max-h-full
                       object-contain
@@ -355,11 +376,11 @@ const Textiles = () => {
                       duration-500
                       group-hover:scale-105
                     "
-                  />
+                    />
+                  </div>
 
-                </div>
-
-                <p className="
+                  <p
+                    className="
                   text-[9px]
                   sm:text-[10px]
                   uppercase
@@ -368,27 +389,22 @@ const Textiles = () => {
                   group-hover:text-white/70
                   transition-colors
                   duration-300
-                ">
-                  {brand.country}
-                </p>
-
-              </div>
-
-            ))}
-
+                "
+                  >
+                    {brand.country}
+                  </p>
+                </div>
+              ))}
+            </div>
           </div>
+        </section>
 
-        </div>
-
-      </section>
-
-
-       {/* =========================================================
+        {/* =========================================================
           HOMEGROWN BRANDS
       ========================================================= */}
-      <section className="w-full bg-white">
-
-        <div className="
+        <section className="w-full bg-white">
+          <div
+            className="
           w-full
           max-w-[1400px]
           mx-auto
@@ -401,25 +417,27 @@ const Textiles = () => {
           sm:py-24
           md:py-28
           lg:py-32
-        ">
-
-          {/* HEADER */}
-          <div className="mb-12 sm:mb-14 lg:mb-16">
-
-            <p className="
+        "
+          >
+            {/* HEADER */}
+            <div className="mb-12 sm:mb-14 lg:mb-16">
+              <p
+                className="
               uppercase
               tracking-[0.28em]
               text-[10px]
               sm:text-[11px]
               text-[#6f232a]
               mb-5
-            ">
-              Homegrown Brands
-            </p>
+            "
+              >
+                Homegrown Brands
+              </p>
 
-            <div className="w-16 h-[1px] bg-[#6f232a] mb-7" />
+              <div className="w-16 h-[1px] bg-[#6f232a] mb-7" />
 
-            <h2 className="
+              <h2
+                className="
               font-serif
               text-[36px]
               sm:text-[44px]
@@ -429,15 +447,15 @@ const Textiles = () => {
               leading-[1.05]
               tracking-[-0.02em]
               text-[#6f232a]
-            ">
-              Homegrown Brands
-            </h2>
+            "
+              >
+                Homegrown Brands
+              </h2>
+            </div>
 
-          </div>
-
-
-          {/* BRAND GRID */}
-          <div className="
+            {/* BRAND GRID */}
+            <div
+              className="
             w-full
             grid
             grid-cols-2
@@ -446,13 +464,12 @@ const Textiles = () => {
             border-t
             border-l
             border-[#ddd4cd]
-          ">
-
-            {homegrownBrands.map((brand, index) => (
-
-              <div
-                key={index}
-                className="
+          "
+            >
+              {homegrownBrands.map((brand, index) => (
+                <div
+                  key={index}
+                  className="
                   group
                   w-full
                   min-h-[175px]
@@ -475,9 +492,9 @@ const Textiles = () => {
                   duration-500
                  
                 "
-              >
-
-                <div className="
+                >
+                  <div
+                    className="
                   w-full
                   h-20
                   sm:h-24
@@ -486,12 +503,12 @@ const Textiles = () => {
                   items-center
                   justify-center
                   mb-5
-                ">
-
-                  <img
-                    src={brand.logo}
-                    alt={brand.name}
-                    className="
+                "
+                  >
+                    <img
+                      src={brand.logo}
+                      alt={brand.name}
+                      className="
                       max-w-[85%]
                       max-h-full
                       object-contain
@@ -499,11 +516,11 @@ const Textiles = () => {
                       duration-500
                       group-hover:scale-105
                     "
-                  />
+                    />
+                  </div>
 
-                </div>
-
-                <p className="
+                  <p
+                    className="
                   text-[9px]
                   sm:text-[10px]
                   uppercase
@@ -512,32 +529,29 @@ const Textiles = () => {
                   group-hover:text-white/70
                   transition-colors
                   duration-300
-                ">
-                  {brand.name}
-                </p>
-
-              </div>
-
-            ))}
-
+                "
+                  >
+                    {brand.name}
+                  </p>
+                </div>
+              ))}
+            </div>
           </div>
+        </section>
 
-        </div>
-
-      </section>
-
-
-      {/* =========================================================
+        {/* =========================================================
           PARTNER NETWORK
       ========================================================= */}
-      <section className="
+        <section
+          className="
         w-full
         bg-[#f8f5ef]
         border-y
         border-[#e8dfd9]
-      ">
-
-        <div className="
+      "
+        >
+          <div
+            className="
           w-full
           max-w-[1400px]
           mx-auto
@@ -550,19 +564,21 @@ const Textiles = () => {
           sm:py-24
           md:py-28
           lg:py-32
-        ">
-
-          <div className="
+        "
+          >
+            <div
+              className="
             grid
             grid-cols-1
             lg:grid-cols-12
             border-t
             border-l
             border-[#ddd4cd]
-          ">
-
-            {/* LEFT */}
-            <div className="
+          "
+            >
+              {/* LEFT */}
+              <div
+                className="
               lg:col-span-5
               border-r
               border-b
@@ -577,22 +593,25 @@ const Textiles = () => {
               flex
               flex-col
               justify-center
-            ">
-
-              <p className="
+            "
+              >
+                <p
+                  className="
                 uppercase
                 tracking-[0.28em]
                 text-[10px]
                 sm:text-[11px]
                 text-[#6f232a]
                 mb-6
-              ">
-                Zynna Textiles
-              </p>
+              "
+                >
+                  Zynna Textiles
+                </p>
 
-              <div className="w-14 h-[1px] bg-[#6f232a] mb-7" />
+                <div className="w-14 h-[1px] bg-[#6f232a] mb-7" />
 
-              <h2 className="
+                <h2
+                  className="
                 font-serif
                 text-[36px]
                 sm:text-[44px]
@@ -602,17 +621,17 @@ const Textiles = () => {
                 leading-[1.05]
                 tracking-[-0.02em]
                 text-[#6f232a]
-              ">
-                A Strong
-                <br />
-                B2B Network
-              </h2>
+              "
+                >
+                  A Strong
+                  <br />
+                  B2B Network
+                </h2>
+              </div>
 
-            </div>
-
-
-            {/* RIGHT */}
-            <div className="
+              {/* RIGHT */}
+              <div
+                className="
               lg:col-span-7
               border-r
               border-b
@@ -626,37 +645,34 @@ const Textiles = () => {
               sm:min-h-[340px]
               flex
               items-center
-            ">
-
-              <p className="
+            "
+              >
+                <p
+                  className="
                 text-[15px]
                 sm:text-[16px]
                 md:text-[17px]
                 leading-[1.9]
                 text-[#555]
                 max-w-[700px]
-              ">
-                With a wide distribution network spanning multi-brand outlets
-                and boutique stores across India, Zynna Textile ensures
-                consistent access to premium materials and design-forward
-                collections.
-              </p>
-
+              "
+                >
+                  With a wide distribution network spanning multi-brand outlets
+                  and boutique stores across India, Zynna Textile ensures
+                  consistent access to premium materials and design-forward
+                  collections.
+                </p>
+              </div>
             </div>
-
           </div>
+        </section>
 
-        </div>
-
-      </section>
-
-
-      {/* =========================================================
+        {/* =========================================================
           TEXTILE COLLECTION
       ========================================================= */}
-      <section className="w-full bg-white">
-
-        <div className="
+        <section className="w-full bg-white">
+          <div
+            className="
           w-full
           max-w-[1400px]
           mx-auto
@@ -669,34 +685,37 @@ const Textiles = () => {
           sm:py-24
           md:py-28
           lg:py-32
-        ">
-
-          <div className="
+        "
+          >
+            <div
+              className="
             grid
             grid-cols-1
             lg:grid-cols-12
             gap-12
             lg:gap-20
             items-start
-          ">
-
-            {/* LEFT */}
-            <div className="lg:col-span-4">
-
-              <p className="
+          "
+            >
+              {/* LEFT */}
+              <div className="lg:col-span-4">
+                <p
+                  className="
                 uppercase
                 tracking-[0.28em]
                 text-[10px]
                 sm:text-[11px]
                 text-[#6f232a]
                 mb-5
-              ">
-                Zynna Textile
-              </p>
+              "
+                >
+                  Zynna Textile
+                </p>
 
-              <div className="w-16 h-[1px] bg-[#6f232a] mb-7" />
+                <div className="w-16 h-[1px] bg-[#6f232a] mb-7" />
 
-              <h2 className="
+                <h2
+                  className="
                 font-serif
                 text-[36px]
                 sm:text-[44px]
@@ -706,32 +725,33 @@ const Textiles = () => {
                 leading-[1.05]
                 tracking-[-0.02em]
                 text-[#6f232a]
-              ">
-                Premium
-                <br />
-                Textile Collections
-              </h2>
+              "
+                >
+                  Premium
+                  <br />
+                  Textile Collections
+                </h2>
+              </div>
 
-            </div>
-
-
-            {/* RIGHT */}
-            <div className="lg:col-span-8 lg:pt-1">
-
-              <p className="
+              {/* RIGHT */}
+              <div className="lg:col-span-8 lg:pt-1">
+                <p
+                  className="
                 text-[16px]
                 sm:text-[17px]
                 md:text-[18px]
                 leading-[1.9]
                 text-[#444]
                 max-w-[850px]
-              ">
-                Zynna Textile brings together exclusive imported fabrics
-                alongside thoughtfully developed in-house collections,
-                creating a refined textile offering for the Indian market.
-              </p>
+              "
+                >
+                  Zynna Textile brings together exclusive imported fabrics
+                  alongside thoughtfully developed in-house collections,
+                  creating a refined textile offering for the Indian market.
+                </p>
 
-              <p className="
+                <p
+                  className="
                 mt-7
                 text-[16px]
                 sm:text-[17px]
@@ -739,32 +759,31 @@ const Textiles = () => {
                 leading-[1.9]
                 text-[#444]
                 max-w-[850px]
-              ">
-                Backed by direct global sourcing capabilities, it offers
-                international aesthetics at competitive wholesale pricing,
-                enabling retail partners to elevate their offerings and
-                deliver a truly world-class experience to their customers.
-              </p>
-
+              "
+                >
+                  Backed by direct global sourcing capabilities, it offers
+                  international aesthetics at competitive wholesale pricing,
+                  enabling retail partners to elevate their offerings and
+                  deliver a truly world-class experience to their customers.
+                </p>
+              </div>
             </div>
-
           </div>
+        </section>
 
-        </div>
-
-      </section>
-
-       {/* =========================================================
+        {/* =========================================================
           DISTRIBUTION
       ========================================================= */}
-      <section className="
+        <section
+          className="
         w-full
         bg-[#f8f5ef]
         border-y
         border-[#e8dfd9]
-      ">
-
-        <div className="
+      "
+        >
+          <div
+            className="
           w-full
           max-w-[1400px]
           mx-auto
@@ -777,19 +796,21 @@ const Textiles = () => {
           sm:py-24
           md:py-28
           lg:py-32
-        ">
-
-          <div className="
+        "
+          >
+            <div
+              className="
             grid
             grid-cols-1
             md:grid-cols-2
             border-t
             border-l
             border-[#ddd4cd]
-          ">
-
-            {/* LEFT */}
-            <div className="
+          "
+            >
+              {/* LEFT */}
+              <div
+                className="
               border-r
               border-b
               border-[#ddd4cd]
@@ -803,22 +824,25 @@ const Textiles = () => {
               flex
               flex-col
               justify-center
-            ">
-
-              <p className="
+            "
+              >
+                <p
+                  className="
                 uppercase
                 tracking-[0.25em]
                 text-[10px]
                 sm:text-[11px]
                 text-[#6f232a]
                 mb-6
-              ">
-                Distribution
-              </p>
+              "
+                >
+                  Distribution
+                </p>
 
-              <div className="w-14 h-[1px] bg-[#6f232a] mb-7" />
+                <div className="w-14 h-[1px] bg-[#6f232a] mb-7" />
 
-              <h3 className="
+                <h3
+                  className="
                 font-serif
                 text-[34px]
                 sm:text-[42px]
@@ -828,15 +852,15 @@ const Textiles = () => {
                 leading-[1.08]
                 tracking-[-0.02em]
                 text-[#6f232a]
-              ">
-                Across India
-              </h3>
+              "
+                >
+                  Across India
+                </h3>
+              </div>
 
-            </div>
-
-
-            {/* RIGHT */}
-            <div className="
+              {/* RIGHT */}
+              <div
+                className="
               border-r
               border-b
               border-[#ddd4cd]
@@ -849,37 +873,34 @@ const Textiles = () => {
               sm:min-h-[320px]
               flex
               items-center
-            ">
-
-              <p className="
+            "
+              >
+                <p
+                  className="
                 text-[15px]
                 sm:text-[16px]
                 md:text-[17px]
                 leading-[1.9]
                 text-[#555]
                 max-w-[650px]
-              ">
-                With a wide distribution network spanning multi-brand outlets
-                and boutique stores across India, Zynna Textile ensures
-                consistent access to premium materials and design-forward
-                collections.
-              </p>
-
+              "
+                >
+                  With a wide distribution network spanning multi-brand outlets
+                  and boutique stores across India, Zynna Textile ensures
+                  consistent access to premium materials and design-forward
+                  collections.
+                </p>
+              </div>
             </div>
-
           </div>
+        </section>
 
-        </div>
-
-      </section>
-
-
-      {/* =========================================================
+        {/* =========================================================
           GLOBAL SOURCING
       ========================================================= */}
-      <section className="w-full bg-white">
-
-        <div className="
+        <section className="w-full bg-white">
+          <div
+            className="
           w-full
           max-w-[1400px]
           mx-auto
@@ -892,34 +913,40 @@ const Textiles = () => {
           sm:py-24
           md:py-28
           lg:py-32
-        ">
-
-          <div className="
+        "
+          >
+            <div
+              className="
             max-w-[900px]
             mx-auto
             text-center
-          ">
-
-            <p className="
+          "
+            >
+              <p
+                className="
               uppercase
               tracking-[0.28em]
               text-[10px]
               sm:text-[11px]
               text-[#6f232a]
               mb-6
-            ">
-              Global Sourcing
-            </p>
+            "
+              >
+                Global Sourcing
+              </p>
 
-            <div className="
+              <div
+                className="
               w-16
               h-[1px]
               bg-[#6f232a]
               mx-auto
               mb-8
-            " />
+            "
+              />
 
-            <h2 className="
+              <h2
+                className="
               font-serif
               text-[36px]
               sm:text-[44px]
@@ -929,11 +956,13 @@ const Textiles = () => {
               leading-[1.05]
               tracking-[-0.02em]
               text-[#6f232a]
-            ">
-              International Aesthetics
-            </h2>
+            "
+              >
+                International Aesthetics
+              </h2>
 
-            <p className="
+              <p
+                className="
               mt-8
               text-[15px]
               sm:text-[16px]
@@ -942,21 +971,17 @@ const Textiles = () => {
               text-[#555]
               max-w-[780px]
               mx-auto
-            ">
-              Backed by direct global sourcing capabilities, it offers
-              international aesthetics at competitive wholesale pricing,
-              enabling retail partners to elevate their offerings and deliver
-              a truly world-class experience to their customers.
-            </p>
-
+            "
+              >
+                Backed by direct global sourcing capabilities, it offers
+                international aesthetics at competitive wholesale pricing,
+                enabling retail partners to elevate their offerings and deliver
+                a truly world-class experience to their customers.
+              </p>
+            </div>
           </div>
-
-        </div>
-
-      </section>
-
-
-    </main>
+        </section>
+      </main>
     </>
   );
 };
