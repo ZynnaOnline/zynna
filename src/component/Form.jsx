@@ -102,7 +102,7 @@ const Form = () => {
               <span className="block w-10 h-[1px] bg-[#832a32]" />
 
               <span className="text-[10px] tracking-[0.18em] uppercase text-[#7f7466]">
-                Conscient Elevate
+               Zynna
               </span>
             </div>
 
