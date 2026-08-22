@@ -25,6 +25,7 @@ import Leadership from "./website/home/aboutus/Leadership"
 import Bespokes from "./website/Bespokes";
 import Commercial from "./website/Commercial";
 import Consultancy from "./website/Consultancy"
+import Whatsapp from "./component/Whatsapp";
 
 
 const ScrollToTop = () => {
@@ -70,7 +71,7 @@ const AppContent = () => {
            
           </Routes>
   
-
+     <Whatsapp />
 
     <Footer />
       

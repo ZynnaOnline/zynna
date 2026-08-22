@@ -316,7 +316,7 @@ const Footer = () => {
               Find us on
             ================================================= */}
             <div>
-              {/* FIND US */}
+     
               <div>
                 <h3 className="text-[20px] uppercase tracking-[0.08em]  mb-4">
                   Find Us On
@@ -341,6 +341,7 @@ const Footer = () => {
                 </div>
               </div>
             </div>
+            
           </div>
 
           {/* =================================================
@@ -365,7 +366,7 @@ const Footer = () => {
           COPYRIGHT
          =================================================*/}
         
-   <div className="w-full bg-[#f8f5ef] border-t border-black/[0.08]">
+      <div className="w-full bg-[#f8f5ef] border-t border-black/[0.08]">
   <div className="max-w-[1400px] mx-auto px-3 sm:px-5 md:px-8 lg:px-11 py-4">
     
     <div className="flex items-center justify-center">
@@ -375,7 +376,7 @@ const Footer = () => {
     </div>
 
   </div>
-    </div>
+       </div>
         
       </footer>
     </>

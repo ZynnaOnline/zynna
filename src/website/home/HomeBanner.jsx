@@ -145,11 +145,7 @@ const HomeBanner = ({ loaderFinished }) => {
           HERO BANNER
       ========================================================= */}
 
-      <section
-        className="w-full bg-[#f8f5ef] overflow-hidden"
-        onTouchStart={handleTouchStart}
-        onTouchEnd={handleTouchEnd}
-      >
+      <section className="w-full bg-[#f8f5ef] overflow-hidden" onTouchStart={handleTouchStart} onTouchEnd={handleTouchEnd} >
         <div className="relative grid grid-cols-1 lg:grid-cols-2 min-h-[75vh] lg:min-h-[calc(100vh-120px)]">
           {/* LEFT SIDE */}
           <div className="relative flex items-center px-6 sm:px-10 md:px-14 lg:px-20 py-16 lg:py-20 order-2 lg:order-1">
@@ -244,7 +240,7 @@ const HomeBanner = ({ loaderFinished }) => {
           ABOUT ZYNNA
       ========================================================= */}
 
-      <section className="w-full bg-[#f8f5ef] text-[#1f1f1f]">
+      <section className="w-full bg-white text-[#1f1f1f]">
         <div className="grid grid-cols-1 lg:grid-cols-2 min-h-[650px]">
           {/* IMAGE */}
           <div className="relative h-[500px] lg:h-auto overflow-hidden">
@@ -285,7 +281,7 @@ const HomeBanner = ({ loaderFinished }) => {
           ZYNNA OFFERINGS
       ========================================================= */}
 
-      <section className="w-full bg-[#f8f7f3] text-[#1f1f1f]">
+      <section className="w-full bg-[#f8f5ef] text-[#1f1f1f]">
         <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 py-16 sm:py-20 lg:py-28">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16">
             {/* HEADING */}
@@ -323,11 +319,7 @@ const HomeBanner = ({ loaderFinished }) => {
                     text: "A lifestyle-driven expansion into the broader home décor segment, bringing refinement into everyday interiors.",
                     link: "/home",
                   },
-                  {
-                    title: "Zynna Affiliate",
-                    text: "The growth and expansion arm, designed to scale the brand efficiently through strategic partnerships and networks.",
-                    link: "/affiliate",
-                  },
+                
                   {
                     title: "RSD",
                     text: "A specialised division dedicated to design strategy, detailing, and execution excellence across premium spaces.",
