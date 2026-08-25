@@ -9,7 +9,7 @@ const Blogs = () => {
       description:
         "A luxury furnishing ecosystem shaped by heritage, craft, and scale. Discover the journey and vision behind Zynna.",
       image:
-        "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=1400&q=85",
+        "https://res.cloudinary.com/pvxnpawn/image/upload/v1787552359/b_generate_a_image_tha.png",
       time: "5 min read",
     },
     {
@@ -18,7 +18,7 @@ const Blogs = () => {
       description:
         "Zynna brings together experience, craftsmanship, design and scale to create a connected furnishing ecosystem.",
       image:
-        "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1000&q=85",
+        "https://res.cloudinary.com/pvxnpawn/image/upload/v1787638907/zynna_home.._kvwaka.png",
       time: "4 min read",
     },
     {
@@ -27,7 +27,7 @@ const Blogs = () => {
       description:
         "Thoughtful design begins with understanding materials, textures and the details that make a space feel truly considered.",
       image:
-        "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1000&q=85",
+        "https://res.cloudinary.com/pvxnpawn/image/upload/v1787552357/ChatGPT_Image_Aug_8_2026_11_24_50_AM.png",
       time: "4 min read",
     },
     {
@@ -36,7 +36,7 @@ const Blogs = () => {
       description:
         "From texture and colour to movement and finish, textiles play an important role in defining the character of an interior.",
       image:
-        "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=1000&q=85",
+        "https://res.cloudinary.com/pvxnpawn/image/upload/v1787638907/WhatsApp_Image_2026-04-29_at_4.08.44_PM_gt4tlh.jpg",
       time: "3 min read",
     },
     {
@@ -45,7 +45,7 @@ const Blogs = () => {
       description:
         "Exploring how thoughtful planning, design and execution come together to create distinctive spaces and experiences.",
       image:
-        "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1000&q=85",
+        "https://res.cloudinary.com/pvxnpawn/image/upload/v1787552358/a_generate_a_ultra_lux_2.png",
       time: "5 min read",
     },
     {
@@ -54,7 +54,7 @@ const Blogs = () => {
       description:
         "Creating meaningful spaces is about more than aesthetics. It is about comfort, character, functionality and the experience of living.",
       image:
-        "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1000&q=85",
+        "https://res.cloudinary.com/pvxnpawn/image/upload/v1787552358/ChatGPT_Image_Aug_8_2026_12_12_19_PM.png",
       time: "4 min read",
     },
   ];

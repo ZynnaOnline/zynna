@@ -4,17 +4,17 @@ const projects = [
   {
     title: "Green Park, New Delhi",
     image:
-      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1600&q=80",
+      "https://res.cloudinary.com/pvxnpawn/image/upload/v1787552359/b_generate_a_image_tha.png",
   },
   {
     title: "Gurugram",
     image:
-      "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=1600&q=80",
+      "https://res.cloudinary.com/pvxnpawn/image/upload/v1787552358/a_generate_a_ultra_lux.png",
   },
   {
     title: "Vasant Vihar, New Delhi",
     image:
-      "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=1600&q=80",
+      "https://res.cloudinary.com/pvxnpawn/image/upload/v1787552357/ChatGPT_Image_Aug_8_2026_11_24_50_AM.png",
   },
 ];
 
@@ -52,9 +52,9 @@ const whyChoose = [
 const banners = [
   {
     desktopImage:
-      "https://res.cloudinary.com/dbkji7rbd/image/upload/v1777273878/zynna_project_oqhozr.png",
+      "https://res.cloudinary.com/pvxnpawn/image/upload/v1787552359/b_generate_a_image_tha.png",
     mobileImage:
-      "https://res.cloudinary.com/dbkji7rbd/image/upload/v1777273873/project_m_size_i7mkqk.png",
+      "https://res.cloudinary.com/pvxnpawn/image/upload/v1787552359/b_generate_a_image_tha.png",
   },
 ];
 

@@ -6,43 +6,43 @@ import Form from "../../component/Form"
 const bannerImages = [
   {
     desktopImage:
-      "https://res.cloudinary.com/dbkji7rbd/image/upload/v1777273879/zynna_curtain_1_tbqasg.png",
+      "https://res.cloudinary.com/pvxnpawn/image/upload/v1787552358/a_generate_a_image_in_.png",
     mobileImage:
-      "https://res.cloudinary.com/dbkji7rbd/image/upload/v1777273873/curtain_m_size_dvwv7i.png",
+      "https://res.cloudinary.com/pvxnpawn/image/upload/v1787552358/a_generate_a_image_in_.png",
     link: "/curtains",
-    logo: "https://res.cloudinary.com/dbkji7rbd/image/upload/v1778668792/Curtains-removebg-preview_i2hol5.png",
+  
   },
   {
     desktopImage:
-      "https://res.cloudinary.com/dbkji7rbd/image/upload/v1777526095/WhatsApp_Image_2026-04-29_at_4.08.44_PM_gt4tlh.jpg",
+      "https://res.cloudinary.com/pvxnpawn/image/upload/v1787638907/WhatsApp_Image_2026-04-29_at_4.08.44_PM_gt4tlh.jpg",
     mobileImage:
-      "https://res.cloudinary.com/dbkji7rbd/image/upload/v1777273873/textile_m_size_ubonin.png",
+      "https://res.cloudinary.com/pvxnpawn/image/upload/v1787638907/WhatsApp_Image_2026-04-29_at_4.08.44_PM_gt4tlh.jpg",
     link: "/textiles",
-    logo: "https://res.cloudinary.com/dbkji7rbd/image/upload/v1778668804/Textiles-removebg-preview_bluxsj.png",
+    
   },
   {
     desktopImage:
-      " https://res.cloudinary.com/dbkji7rbd/image/upload/v1778502579/zynna_home.._kvwaka.png",
+      "https://res.cloudinary.com/pvxnpawn/image/upload/v1787638907/zynna_home.._kvwaka.png",
     mobileImage:
-      "https://res.cloudinary.com/dbkji7rbd/image/upload/v1778502578/zynna_home_mobile_formate_vth8id.jpg",
+      "https://res.cloudinary.com/pvxnpawn/image/upload/v1787638907/zynna_home.._kvwaka.png",
     link: "/home",
-    logo: "https://res.cloudinary.com/dbkji7rbd/image/upload/v1778668792/Home-removebg-preview_kg19tu.png",
+  
   },
   {
     desktopImage:
-      "https://res.cloudinary.com/dbkji7rbd/image/upload/v1777273878/zynna_affililate_2_ddxe5m.png",
+      "https://res.cloudinary.com/pvxnpawn/image/upload/v1787552358/ChatGPT_Image_Aug_8_2026_12_12_19_PM.png",
     mobileImage:
-      "https://res.cloudinary.com/dbkji7rbd/image/upload/v1777273873/Affiliate_m_size_baentq.png",
+      "https://res.cloudinary.com/pvxnpawn/image/upload/v1787552358/ChatGPT_Image_Aug_8_2026_12_12_19_PM.png",
     link: "/affiliate",
-    logo: "https://res.cloudinary.com/dbkji7rbd/image/upload/v1778668792/Affiliate-removebg-preview_eeldia.png",
+    
   },
   {
     desktopImage:
-      "https://res.cloudinary.com/dbkji7rbd/image/upload/v1777273878/zynna_project_oqhozr.png",
+      "https://res.cloudinary.com/pvxnpawn/image/upload/v1787552357/ChatGPT_Image_Aug_7_2026_05_24_37_PM.png",
     mobileImage:
-      "https://res.cloudinary.com/dbkji7rbd/image/upload/v1777273873/project_m_size_i7mkqk.png",
+      "https://res.cloudinary.com/pvxnpawn/image/upload/v1787552357/ChatGPT_Image_Aug_7_2026_05_24_37_PM.png",
     link: "/projects",
-    logo: "https://res.cloudinary.com/dbkji7rbd/image/upload/v1778668799/Projects-removebg-preview_wvgy9l.png",
+    
   },
 ];
 
@@ -569,11 +569,7 @@ const HomeBanner = ({ loaderFinished }) => {
               <div className="absolute inset-0 bg-black/10 group-hover:bg-black/20 transition" />
 
               <div className="absolute bottom-6 left-6 right-6 flex items-end justify-between">
-                <img
-                  src={item.logo}
-                  alt="Zynna Logo"
-                  className="w-28 sm:w-36 max-h-14 object-contain object-left"
-                />
+              
 
                 <span className="w-10 h-10 rounded-full border border-white text-white flex items-center justify-center text-xl">
                   →

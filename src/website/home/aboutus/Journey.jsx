@@ -3,10 +3,10 @@ import { Link } from "react-router-dom";
 
 const Journey = () => {
   const desktopBanner =
-    "https://res.cloudinary.com/dbkji7rbd/image/upload/v1781071851/WhatsApp_Image_2026-06-08_at_18.14.25_cdhbnb.jpg";
+    "https://res.cloudinary.com/pvxnpawn/image/upload/v1787641017/WhatsApp_Image_2026-06-08_at_18.14.25_cdhbnb.jpg";
 
   const mobileBanner =
-    "https://res.cloudinary.com/dbkji7rbd/image/upload/v1781071846/WhatsApp_Image_2026-06-08_at_19.18.04_okawa0.jpg";
+    "https://res.cloudinary.com/pvxnpawn/image/upload/v1787641017/WhatsApp_Image_2026-06-08_at_18.14.25_cdhbnb.jpg";
 
   const verticals = [
     {
@@ -48,7 +48,7 @@ const Journey = () => {
           relative
           w-full
           min-h-[72vh]
-          sm:min-h-[76vh]
+          sm:min-h-[66vh]
           overflow-hidden
           bg-[#f8f5ef]
         "

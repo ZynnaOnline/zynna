@@ -56,7 +56,7 @@ const Commercial = () => {
           className="absolute inset-0 bg-cover bg-center"
           style={{
             backgroundImage:
-              "url('https://images.unsplash.com/photo-1564501049412-61c2a3083791?auto=format&fit=crop&w=2200&q=90')",
+              "url('https://res.cloudinary.com/pvxnpawn/image/upload/v1787552358/a_generate_a_ultra_lux_2.png')",
           }}
         />
 
@@ -142,7 +142,7 @@ const Commercial = () => {
           <div className="relative h-[420px] sm:h-[520px] lg:h-[650px] rounded-[22px] overflow-hidden">
 
             <img
-              src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=1400&q=90"
+              src="https://res.cloudinary.com/pvxnpawn/image/upload/v1787552357/ChatGPT_Image_Aug_8_2026_11_24_50_AM.png"
               alt="Zynna commercial space"
               className="w-full h-full object-cover"
             />
@@ -312,7 +312,7 @@ const Commercial = () => {
 
         <div className="max-w-[1180px] mx-auto">
 
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-16">
+          <div className=" gap-8 lg:gap-16">
 
             {/* HOTEL */}
 
@@ -321,7 +321,7 @@ const Commercial = () => {
               <div className="h-[300px] sm:h-[380px] overflow-hidden">
 
                 <img
-                  src="https://images.unsplash.com/photo-1566665797739-1674de7a421a?auto=format&fit=crop&w=1200&q=90"
+                  src="https://res.cloudinary.com/pvxnpawn/image/upload/v1787552358/a_generate_a_image_in_.png"
                   alt="Hotel furnishing"
                   className="w-full h-full object-cover hover:scale-[1.04] transition-transform duration-700"
                 />
@@ -354,44 +354,6 @@ const Commercial = () => {
             </div>
 
 
-            {/* SCHOOL */}
-
-            <div className="bg-white rounded-[22px] overflow-hidden border border-black/[0.05]">
-
-              <div className="h-[300px] sm:h-[380px] overflow-hidden">
-
-                <img
-                  src="https://images.unsplash.com/photo-1580582932707-520aed937b7b?auto=format&fit=crop&w=1200&q=90"
-                  alt="School interior"
-                  className="w-full h-full object-cover hover:scale-[1.04] transition-transform duration-700"
-                />
-
-              </div>
-
-              <div className="p-7 sm:p-9 lg:p-10">
-
-                <p className="uppercase tracking-[3px] text-[10px] text-gray-400">
-                  Education
-                </p>
-
-                <h3 className="font-serif text-[32px] sm:text-[38px] text-[#242424] mt-3">
-                  Spaces made for learning.
-                </h3>
-
-                <p className="mt-5 text-gray-600 text-[14px] leading-7">
-                  Schools and educational environments need furnishing
-                  solutions that support everyday use while maintaining
-                  a comfortable and welcoming atmosphere.
-                </p>
-
-                <div className="mt-6 inline-flex items-center gap-2 text-sm text-[#292929]">
-                  Education Solutions
-                  <ArrowUpRight size={16} />
-                </div>
-
-              </div>
-
-            </div>
 
           </div>
 

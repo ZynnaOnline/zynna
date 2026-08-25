@@ -84,11 +84,11 @@ const Consultancy = () => {
             className="absolute inset-0 bg-cover bg-center"
             style={{
               backgroundImage:
-                "url('https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=2200&q=90')",
+                "url('https://res.cloudinary.com/pvxnpawn/image/upload/v1787639993/1.jpg')",
             }}
           />
 
-          <div className="absolute inset-0 bg-black/65" />
+          <div className="absolute inset-0 bg-black/15" />
 
           <div className="absolute inset-0 bg-gradient-to-b from-black/20 via-black/30 to-black/70" />
 
@@ -164,7 +164,8 @@ const Consultancy = () => {
 
           </div>
         </section>
-                {/* =========================================================
+
+          {/* =========================================================
             ABOUT RETEISH
         ========================================================= */}
         <section className="py-20 sm:py-24 lg:py-28 px-6 lg:px-20 bg-[#f8f5ef]">
@@ -175,7 +176,7 @@ const Consultancy = () => {
             <div className="relative h-[440px] sm:h-[540px] lg:h-[650px] rounded-[22px] overflow-hidden">
 
               <img
-                src="https://www.reteishsharma.com/Aboutimage.jpg"
+                src="https://res.cloudinary.com/pvxnpawn/image/upload/v1787639968/Aboutimage.png"
                 alt="Reteish Sharma"
                 className="w-full h-full object-cover"
               />
@@ -411,12 +412,12 @@ const Consultancy = () => {
         ========================================================= */}
         <section className="py-20 sm:py-24 lg:py-32 px-6 lg:px-20 bg-white">
 
-          <div className="max-w-[1180px] mx-auto grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-20 items-center">
+          <div className="max-w-[1180px] mx-auto  gap-10 lg:gap-20 items-center">
 
             <div className="relative h-[400px] sm:h-[500px] rounded-[22px] overflow-hidden">
 
               <img
-                src="https://www.reteishsharma.com/Masterclass.jpg"
+                src="https://res.cloudinary.com/pvxnpawn/image/upload/v1787640262/Masterclass.png"
                 alt="Reteish Sharma Masterclass"
                 className="w-full h-full object-cover"
               />
@@ -459,7 +460,8 @@ const Consultancy = () => {
             </div>
           </div>
         </section>
-                {/* =========================================================
+
+        {/* =========================================================
             FREE BOOKS
         ========================================================= */}
         <section className="py-20 sm:py-24 lg:py-32 px-6 lg:px-20 bg-[#f8f5ef]">
@@ -610,7 +612,7 @@ const Consultancy = () => {
             </div>
           </div>
         </section>
-                {/* =========================================================
+        {/* =========================================================
             WHO IT IS FOR
         ========================================================= */}
         <section className="py-20 sm:py-24 lg:py-28 px-6 lg:px-20 bg-[#f8f5ef]">

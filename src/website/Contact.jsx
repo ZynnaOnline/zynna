@@ -24,14 +24,14 @@ const Contact = () => {
       {/* =========================================================
           HERO
       ========================================================= */}
-      <section className="relative min-h-[55vh] flex items-center justify-center px-6 lg:px-20  overflow-hidden">
+      <section className="relative min-h-[65vh] flex items-center justify-center px-6 lg:px-20  overflow-hidden">
 
         {/* Background */}
         <div
           className="absolute inset-0 bg-cover bg-center opacity-30"
           style={{
             backgroundImage:
-              "url('https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=2000&q=85')",
+              "url('https://res.cloudinary.com/pvxnpawn/image/upload/v1787638907/zynna_home.._kvwaka.png')",
           }}
         />
 

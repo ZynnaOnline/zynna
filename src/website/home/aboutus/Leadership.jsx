@@ -4,15 +4,15 @@ const Leadership = () => {
   const [expandedCard, setExpandedCard] = useState(null);
 
   const desktopBanner =
-    "https://res.cloudinary.com/dbkji7rbd/image/upload/v1781083917/WhatsApp_Image_2026-06-10_at_14.56.45_vhnqpz.jpg";
+    "https://res.cloudinary.com/pvxnpawn/image/upload/v1787552358/a_generate_a_image_in_.png";
 
   const mobileBanner =
-    "https://res.cloudinary.com/dbkji7rbd/image/upload/v1781083912/WhatsApp_Image_2026-06-10_at_14.56.44_lukpnt.jpg";
+    "https://res.cloudinary.com/pvxnpawn/image/upload/v1787552358/a_generate_a_image_in_.png";
 
   const leaders = [
     {
       image:
-        "https://res.cloudinary.com/dbkji7rbd/image/upload/v1782130884/New_Zynna_Brochure_2_page-0004_wzagvk.jpg",
+        "https://res.cloudinary.com/pvxnpawn/image/upload/v1787641017/New_Zynna_Brochure_2_page-0004_wzagvk.jpg",
       name: "RETEISH SHARMA",
       role: "PRINCIPAL DESIGNER",
       description:
@@ -20,7 +20,7 @@ const Leadership = () => {
     },
     {
       image:
-        "https://res.cloudinary.com/dbkji7rbd/image/upload/v1782130884/New_Zynna_Brochure_2_page-0005_qigg8f.jpg",
+        "https://res.cloudinary.com/pvxnpawn/image/upload/v1787641017/New_Zynna_Brochure_2_page-0005_qigg8f.jpg",
       name: "RISHABH SHARMA",
       role: "DIRECTOR OF OPERATIONS",
       description:
@@ -38,65 +38,100 @@ const Leadership = () => {
 
   return (
     <main className="w-full overflow-hidden bg-white text-[#292929]">
-
       {/* =========================================================
           HERO
       ========================================================= */}
 
       <section
         className="
-          relative
-          w-full
-          min-h-[68vh]
-          sm:min-h-[72vh]
-          overflow-hidden
-          bg-[#f8f5ef]
-        "
+    relative
+    w-full
+    min-h-[68vh]
+    sm:min-h-[72vh]
+    overflow-hidden
+    bg-[#f8f5ef]
+  "
       >
         <picture className="absolute inset-0 block w-full h-full">
-
-          <source
-            media="(max-width:768px)"
-            srcSet={mobileBanner}
-          />
+          <source media="(max-width:768px)" srcSet={mobileBanner} />
 
           <img
             src={desktopBanner}
             alt="Leadership"
             className="
-              block
-              w-full
-              h-full
-              object-cover
-              object-center
-            "
+        block
+        w-full
+        h-full
+        object-cover
+        object-center
+      "
           />
-
         </picture>
 
-        {/* Soft Overlay */}
-        <div className="absolute inset-0 bg-black/10 pointer-events-none" />
+        {/* Black Overlay */}
+        <div className="absolute inset-0 bg-black/45 pointer-events-none" />
 
-        {/* Hero Label */}
+        {/* Centered Leadership Content */}
         <div
           className="
-            absolute
-            bottom-0
-            left-0
-            right-0
-            w-full
-            px-6
-            sm:px-8
-            md:px-12
-            lg:px-16
-            pb-8
-            sm:pb-10
-            lg:pb-14
-          "
+      absolute
+      inset-0
+      flex
+      items-center
+      justify-center
+      text-center
+      px-6
+      sm:px-8
+      md:px-12
+    "
         >
-          <div className="max-w-[1400px] mx-auto">
+          <div className="max-w-5xl text-white">
+            <p
+              className="
+          text-sm
+          sm:text-base
+          md:text-lg
+          uppercase
+          tracking-[0.35em]
+          mb-5
+          font-medium
+          text-white/90
+        "
+            >
+              Our Leadership
+            </p>
 
+            <h1
+              className="
+          text-6xl
+          sm:text-7xl
+          md:text-8xl
+          lg:text-9xl
+          font-light
+          tracking-tight
+          leading-none
+        "
+            >
+              Leadership
+            </h1>
 
+            <p
+              className="
+          mt-6
+          text-base
+          sm:text-lg
+          md:text-xl
+          lg:text-2xl
+          font-light
+          leading-relaxed
+          max-w-4xl
+          mx-auto
+          text-white/95
+        "
+            >
+              Visionary leadership shaping ideas, inspiring people, and creating
+              meaningful impact through experience and purpose.
+            </p>
           </div>
         </div>
       </section>
@@ -126,7 +161,6 @@ const Leadership = () => {
             lg:py-32
           "
         >
-
           <div
             className="
               max-w-[1000px]
@@ -134,7 +168,6 @@ const Leadership = () => {
               text-center
             "
           >
-
             <p
               className="
                 uppercase
@@ -165,9 +198,7 @@ const Leadership = () => {
             >
               Our Leadership
             </h1>
-
           </div>
-
         </div>
       </section>
 
@@ -196,7 +227,6 @@ const Leadership = () => {
             lg:py-32
           "
         >
-
           <div
             className="
               grid
@@ -208,7 +238,6 @@ const Leadership = () => {
               border-black/[0.10]
             "
           >
-
             {leaders.map((leader, index) => (
               <article
                 key={index}
@@ -224,7 +253,6 @@ const Leadership = () => {
                   hover:bg-[#f8f5ef]
                 "
               >
-
                 {/* =================================================
                     IMAGE
                 ================================================= */}
@@ -236,7 +264,6 @@ const Leadership = () => {
                     bg-[#f8f5ef]
                   "
                 >
-
                   <img
                     src={leader.image}
                     alt={leader.name}
@@ -255,7 +282,6 @@ const Leadership = () => {
                       group-hover:scale-[1.025]
                     "
                   />
-
                 </div>
 
                 {/* =================================================
@@ -270,7 +296,6 @@ const Leadership = () => {
                     lg:p-11
                   "
                 >
-
                   {/* TOP ROW */}
 
                   <div
@@ -281,7 +306,6 @@ const Leadership = () => {
                       mb-9
                     "
                   >
-
                     <span
                       className="
                         uppercase
@@ -312,7 +336,6 @@ const Leadership = () => {
                     >
                       →
                     </span>
-
                   </div>
 
                   {/* NAME */}
@@ -353,7 +376,6 @@ const Leadership = () => {
                   {/* DESCRIPTION */}
 
                   <div className="border-t border-black/[0.10] pt-6">
-
                     <p
                       className="
                         text-[14px]
@@ -365,9 +387,7 @@ const Leadership = () => {
                       {expandedCard === index
                         ? leader.description
                         : `${leader.description.slice(0, 150)}${
-                            leader.description.length > 150
-                              ? "..."
-                              : ""
+                            leader.description.length > 150 ? "..." : ""
                           }`}
                     </p>
 
@@ -375,9 +395,7 @@ const Leadership = () => {
                       <button
                         type="button"
                         onClick={() =>
-                          setExpandedCard(
-                            expandedCard === index ? null : index
-                          )
+                          setExpandedCard(expandedCard === index ? null : index)
                         }
                         className="
                           mt-7
@@ -397,29 +415,20 @@ const Leadership = () => {
                           duration-300
                         "
                       >
-                        {expandedCard === index
-                          ? "Read Less"
-                          : "Read More"}
+                        {expandedCard === index ? "Read Less" : "Read More"}
 
                         <span className="text-sm">
                           {expandedCard === index ? "↑" : "→"}
                         </span>
                       </button>
                     )}
-
                   </div>
-
                 </div>
-
               </article>
             ))}
-
           </div>
-
         </div>
       </section>
-   
-
     </main>
   );
 };
