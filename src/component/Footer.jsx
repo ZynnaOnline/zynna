@@ -237,43 +237,13 @@ const Footer = () => {
                 </a>
 
                 {/* consultancy */}
-                {/* Consultancy */}
-                <div className="block">
-                  <a
-                    href="/consultancy"
-                    className="
-      block
-      transition
-      text-[18px]
-    "
-                  >
-                    Consultancy
-                  </a>
 
-                  <div className="ml-5 mt-2 space-y-2">
-                    <a
-                      href="/consultancy/rsm"
-                      className="
-        block
-        transition
-        text-[16px]
-      "
-                    >
-                      RSM
-                    </a>
-
-                    <a
-                      href="/consultancy/rsd"
-                      className="
-        block
-        transition
-        text-[16px]
-      "
-                    >
-                      RSD
-                    </a>
-                  </div>
-                </div>
+                <a
+                  href="/consultancy"
+                  className="block transition text-[18px]"
+                >
+                  Consultancy
+                </a>
 
                 {/* Blogs */}
                 <a
