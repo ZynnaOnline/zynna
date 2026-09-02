@@ -60,7 +60,7 @@ const RSD = () => {
     className="absolute inset-0 bg-cover bg-center"
     style={{
       backgroundImage:
-        "url('https://res.cloudinary.com/pvxnpawn/image/upload/v1787641017/New_Zynna_Brochure_2_page-0004_wzagvk.jpg')",
+        "url('https://res.cloudinary.com/pvxnpawn/image/upload/v1787639993/1.jpg')",
     }}
   />
 
