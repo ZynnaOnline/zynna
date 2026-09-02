@@ -1,29 +1,45 @@
 import React, { useEffect } from "react";
 
-const journeySteps = [
+const designServices = [
   {
-    title: "Quotation",
+    number: "01",
+    title: "Brand & Design Direction",
     description:
-      "Following the consult, we provide a detailed quotation outlining the costs and specifications of your chosen designs. This transparent pricing ensures there are no surprises, just clarity and fairness in every quote.",
+      "Develop a clear design direction that reflects your vision, strengthens your identity and creates consistency across every touchpoint of your business.",
   },
   {
-    title: "Measurement",
+    number: "02",
+    title: "Space & Visual Identity",
     description:
-      "Precision is key, which is why our specialists meticulously measure your windows to guarantee a perfect fit. We consider every aspect of the window’s architecture to ensure the final product will be exactly as envisioned.",
+      "Bring together spatial thinking, visual language and detailing to create environments that communicate a distinctive and premium identity.",
   },
   {
-    title: "Concepts, Room Visuals and Drawings",
-    description: "",
-  },
-  {
-    title: "Construction",
-    description: "",
-  },
-  {
-    title: "Installation Supervision",
+    number: "03",
+    title: "Concept Development",
     description:
-      "The final step in our process is the installation, handled by our professional team. They ensure your window treatments are installed seamlessly and function perfectly, transforming your space with elegance and style.",
+      "Translate ideas into refined concepts through thoughtful visual direction, material choices, detailing and design development.",
   },
+  {
+    number: "04",
+    title: "Design Detailing",
+    description:
+      "Focus on the finer details that elevate a space or brand, creating a considered experience rather than simply completing a project.",
+  },
+  {
+    number: "05",
+    title: "Execution Guidance",
+    description:
+      "Move from concept to execution with practical guidance that helps maintain the intended quality, design language and overall vision.",
+  },
+];
+
+const designFocus = [
+  "Interior & Spatial Design",
+  "Brand Identity & Direction",
+  "Design Development",
+  "Material & Detailing",
+  "Visual Presentation",
+  "Premium Design Experiences",
 ];
 
 const RSD = () => {
@@ -32,35 +48,46 @@ const RSD = () => {
   }, []);
 
   return (
-    <section className="min-h-screen bg-[#faf9f5] text-[#454545] pt-24 md:pt-28 pb-20 md:pb-24">
+    <main className="min-h-screen bg-[#faf9f5] text-[#454545]">
 
-      <div className="max-w-[1280px] mx-auto px-6 sm:px-8 md:px-10 lg:px-16">
+      {/* =========================================================
+          HERO
+      ========================================================= */}
+      <section className="pt-28 md:pt-36 pb-16 md:pb-24">
 
-        {/* HERO */}
-        <div className="border-b border-[#d1d0ca] pb-14 md:pb-20">
+        <div className="max-w-[1280px] mx-auto px-6 sm:px-8 md:px-10 lg:px-16">
 
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-20 items-end">
 
-            {/* Hero Left */}
+            {/* HERO LEFT */}
             <div className="lg:col-span-7">
 
               <p className="uppercase tracking-[0.28em] text-[10px] md:text-xs text-[#777] mb-5">
-                RSD
+                Reteish Sharma Design
               </p>
 
-              <h1 className="font-serif text-[48px] sm:text-[58px] md:text-[72px] lg:text-[86px] font-normal leading-[0.95] tracking-[-0.025em] text-[#454545]">
+              <h1 className="font-serif text-[52px] sm:text-[64px] md:text-[78px] lg:text-[94px] font-normal leading-[0.94] tracking-[-0.025em] text-[#454545]">
                 RSD
               </h1>
 
-              <div className="w-16 h-px bg-[#777] mt-7" />
+              <div className="w-16 h-px bg-[#777] mt-8" />
 
             </div>
 
-            {/* Hero Right */}
+            {/* HERO RIGHT */}
             <div className="lg:col-span-5">
 
-              <p className="font-serif text-[24px] sm:text-[27px] md:text-[31px] font-normal leading-[1.3] text-[#555] max-w-md">
-                Cosmetic Styling and detailing
+              <p className="font-serif text-[25px] sm:text-[28px] md:text-[32px] leading-[1.3] text-[#555] max-w-lg">
+                Design with
+                <br />
+                intention and identity.
+              </p>
+
+              <p className="mt-6 text-[14px] md:text-[15px] leading-[1.9] text-[#707070] max-w-md">
+                A design-focused practice by Reteish Sharma,
+                creating thoughtful spaces, visual identities and
+                premium experiences through a combination of
+                strategy, creativity and detail.
               </p>
 
             </div>
@@ -69,38 +96,81 @@ const RSD = () => {
 
         </div>
 
-        {/* DETAILS */}
-        <div className="py-14 md:py-20 border-b border-[#d1d0ca]">
+      </section>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 border-t border-l border-[#c9c8c2]">
+      {/* =========================================================
+          HERO IMAGE
+      ========================================================= */}
+      <section className="pb-16 md:pb-24">
 
-            {/* About */}
-            <div className="border-r border-b border-[#c9c8c2] bg-[#f5f3ed] p-8 sm:p-10 md:p-12 min-h-[210px]">
+        <div className="max-w-[1280px] mx-auto px-6 sm:px-8 md:px-10 lg:px-16">
 
-              <p className="uppercase tracking-[0.24em] text-[10px] md:text-xs text-[#777] mb-6">
+          <div className="relative h-[320px] sm:h-[450px] md:h-[560px] lg:h-[680px] rounded-[20px] md:rounded-[24px] overflow-hidden">
+
+            <img
+              src="https://res.cloudinary.com/pvxnpawn/image/upload/v1787641017/New_Zynna_Brochure_2_page-0004_wzagvk.jpg"
+              alt="Reteish Sharma Design"
+              className="w-full h-full object-cover"
+            />
+
+          </div>
+
+        </div>
+
+      </section>
+
+      {/* =========================================================
+          ABOUT RSD
+      ========================================================= */}
+      <section className="border-t border-[#d1d0ca]">
+
+        <div className="max-w-[1280px] mx-auto px-6 sm:px-8 md:px-10 lg:px-16">
+
+          <div className="grid grid-cols-1 lg:grid-cols-2 border-l border-[#c9c8c2]">
+
+            {/* LEFT */}
+            <div className="border-r border-b border-[#c9c8c2] bg-[#f5f3ed] p-8 sm:p-10 md:p-14 lg:p-16 min-h-[360px]">
+
+              <p className="uppercase tracking-[0.24em] text-[10px] md:text-xs text-[#777] mb-7">
                 About
               </p>
 
-              <h2 className="font-serif text-3xl md:text-4xl font-normal leading-[1.15] text-[#454545]">
-                About RSD
+              <h2 className="font-serif text-[38px] sm:text-[46px] md:text-[54px] leading-[1.05] font-normal text-[#454545]">
+                Design that
+                <br />
+                goes beyond
+                <br />
+                appearance.
               </h2>
 
-              <div className="w-12 h-px bg-[#777] mt-7" />
+              <div className="w-12 h-px bg-[#777] mt-8" />
 
             </div>
 
-            {/* Scope */}
-            <div className="border-r border-b border-[#c9c8c2] bg-[#faf9f5] p-8 sm:p-10 md:p-12 min-h-[210px]">
+            {/* RIGHT */}
+            <div className="border-r border-b border-[#c9c8c2] bg-[#faf9f5] p-8 sm:p-10 md:p-14 lg:p-16">
 
-              <p className="uppercase tracking-[0.24em] text-[10px] md:text-xs text-[#777] mb-6">
-                Scope
+              <p className="uppercase tracking-[0.24em] text-[10px] md:text-xs text-[#777] mb-7">
+                Reteish Sharma Design
               </p>
 
-              <h2 className="font-serif text-3xl md:text-4xl font-normal leading-[1.15] text-[#454545]">
-                Inclusions and exclusions
-              </h2>
+              <p className="text-[15px] md:text-[16px] leading-[1.9] text-[#606060]">
+                RSD is a design-led practice focused on creating
+                thoughtful, distinctive and premium design experiences.
+              </p>
 
-              <div className="w-12 h-px bg-[#777] mt-7" />
+              <p className="mt-6 text-[15px] md:text-[16px] leading-[1.9] text-[#606060]">
+                The approach combines experience in interiors,
+                furnishings, business and brand building to create
+                design that is not only visually refined, but also
+                purposeful and commercially relevant.
+              </p>
+
+              <p className="mt-6 text-[15px] md:text-[16px] leading-[1.9] text-[#606060]">
+                Every project is approached with attention to
+                proportion, material, detailing, identity and the
+                experience created for the people who interact with it.
+              </p>
 
             </div>
 
@@ -108,148 +178,243 @@ const RSD = () => {
 
         </div>
 
-        {/* JOURNEY */}
-        <div className="py-14 md:py-20 border-b border-[#d1d0ca]">
+      </section>
 
-          <div className="mb-12 md:mb-16">
+      {/* =========================================================
+          ABOUT RETEISH
+      ========================================================= */}
+      <section className="py-20 md:py-28 lg:py-32 border-b border-[#d1d0ca]">
 
-            <p className="uppercase tracking-[0.28em] text-[10px] md:text-xs text-[#777] mb-5">
-              The Journey
-            </p>
+        <div className="max-w-[1280px] mx-auto px-6 sm:px-8 md:px-10 lg:px-16">
 
-            <h2 className="font-serif text-4xl sm:text-5xl md:text-6xl font-normal leading-tight text-[#454545]">
-              The Journey
-            </h2>
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-20 items-center">
 
-            <div className="w-16 h-px bg-[#777] mt-7" />
+            {/* IMAGE */}
+            <div className="lg:col-span-5">
 
-          </div>
+              <div className="relative h-[500px] sm:h-[600px] lg:h-[680px] rounded-[20px] overflow-hidden">
 
-          <div className="relative">
-
-            {/* Desktop Timeline */}
-            <div className="absolute left-[10px] top-0 bottom-0 w-px bg-[#d1cec6] hidden md:block" />
-
-            <div className="space-y-0">
-
-              {journeySteps.map((step, index) => (
-                <div
-                  key={index}
-                  className="relative grid grid-cols-1 md:grid-cols-[80px_280px_1fr] gap-5 md:gap-8 border-t border-[#d1d0ca] py-10 md:py-12"
-                >
-
-                  {/* Timeline Point */}
-                  <div className="relative z-10 hidden md:flex items-start justify-start pt-1">
-                    <span className="w-[21px] h-[21px] rounded-full border border-[#bcb8ae] bg-[#faf9f5] flex-shrink-0" />
-                  </div>
-
-                  {/* Step Heading */}
-                  <div>
-
-                    <p className="text-[10px] uppercase tracking-[0.22em] text-[#888] mb-4">
-                      {String(index + 1).padStart(2, "0")}
-                    </p>
-
-                    <h3 className="font-serif text-2xl md:text-3xl font-normal leading-[1.2] text-[#454545]">
-                      {step.title}
-                    </h3>
-
-                  </div>
-                                    {/* Description */}
-                  <div className="md:pt-[29px]">
-
-                    {step.description ? (
-                      <p className="text-[15px] md:text-[16px] leading-[1.9] text-[#606060] max-w-[640px]">
-                        {step.description}
-                      </p>
-                    ) : null}
-
-                  </div>
-
-                </div>
-              ))}
-
-            </div>
-          </div>
-        </div>
-
-        {/* MOBILE JOURNEY DETAIL */}
-        <div className="md:hidden py-12">
-
-          <div className="border-t border-[#d1d0ca]">
-
-            {journeySteps.map((step, index) => (
-              <div
-                key={index}
-                className="border-b border-[#d1d0ca] py-8"
-              >
-
-                <div className="flex items-start gap-5">
-
-                  <div className="flex-shrink-0">
-
-                    <span className="text-[10px] tracking-[0.22em] text-[#888]">
-                      {String(index + 1).padStart(2, "0")}
-                    </span>
-
-                  </div>
-
-                  <div className="flex-1">
-
-                    <h3 className="font-serif text-2xl font-normal leading-[1.2] text-[#454545] mb-5">
-                      {step.title}
-                    </h3>
-
-                    {step.description ? (
-                      <p className="text-[15px] leading-[1.9] text-[#606060]">
-                        {step.description}
-                      </p>
-                    ) : null}
-
-                  </div>
-
-                </div>
+                <img
+                  src="https://res.cloudinary.com/pvxnpawn/image/upload/v1787641017/New_Zynna_Brochure_2_page-0004_wzagvk.jpg"
+                  alt="Reteish Sharma"
+                  className="w-full h-full object-cover"
+                />
 
               </div>
+
+            </div>
+
+            {/* CONTENT */}
+            <div className="lg:col-span-7">
+
+              <p className="uppercase tracking-[0.28em] text-[10px] md:text-xs text-[#777] mb-6">
+                About Reteish Sharma
+              </p>
+
+              <h2 className="font-serif text-[42px] sm:text-[52px] md:text-[64px] lg:text-[72px] leading-[0.98] font-normal text-[#454545]">
+                Experience
+                <br />
+                turned into
+                <br />
+                design.
+              </h2>
+
+              <div className="w-16 h-px bg-[#777] mt-8" />
+
+              <p className="mt-8 text-[15px] md:text-[16px] leading-[1.9] text-[#606060] max-w-[650px]">
+                Reteish Sharma is an entrepreneur and private business
+                coach who works with founders who want to build with
+                clarity, intention and control.
+              </p>
+
+              <p className="mt-6 text-[15px] md:text-[16px] leading-[1.9] text-[#606060] max-w-[650px]">
+                He is the founder of Zynna, Wedcovers, Drapeskart and
+                Decor Guild — leading brands in home furnishings,
+                hotel FF&E and custom window dressings with a strong
+                global presence.
+              </p>
+
+              <p className="mt-6 text-[15px] md:text-[16px] leading-[1.9] text-[#606060] max-w-[650px]">
+                His experience across furnishings, hospitality,
+                interiors and business gives RSD a perspective that
+                connects design thinking with real-world execution.
+              </p>
+
+              <div className="mt-9 pt-7 border-t border-[#d1d0ca]">
+
+                <p className="text-[11px] md:text-xs leading-6 text-[#777] uppercase tracking-[0.08em]">
+                  Entrepreneur · Designer · Private Business Coach
+                </p>
+
+              </div>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </section>
+
+      {/* =========================================================
+          DESIGN FOCUS
+      ========================================================= */}
+      <section className="py-20 md:py-28 lg:py-32">
+
+        <div className="max-w-[1280px] mx-auto px-6 sm:px-8 md:px-10 lg:px-16">
+
+          <div className="max-w-[760px] mb-14 md:mb-20">
+
+            <p className="uppercase tracking-[0.28em] text-[10px] md:text-xs text-[#777] mb-6">
+              Design Focus
+            </p>
+
+            <h2 className="font-serif text-[42px] sm:text-[52px] md:text-[64px] leading-[1] font-normal text-[#454545]">
+              A considered
+              <br />
+              approach to design.
+            </h2>
+
+            <div className="w-16 h-px bg-[#777] mt-8" />
+
+            <p className="mt-7 text-[14px] md:text-[15px] leading-[1.9] text-[#606060] max-w-[650px]">
+              RSD brings together creative direction, design thinking
+              and practical experience to develop distinctive
+              environments and identities.
+            </p>
+
+          </div>
+
+          <div className="grid grid-cols-2 md:grid-cols-3 gap-3 md:gap-4">
+
+            {designFocus.map((item, index) => (
+
+              <div
+                key={item}
+                className="bg-[#f5f3ed] border border-[#d1d0ca] p-6 sm:p-8 md:p-10 min-h-[150px] sm:min-h-[180px] flex flex-col justify-between"
+              >
+
+                <span className="font-serif text-[25px] md:text-[30px] text-[#b7b5ae]">
+                  0{index + 1}
+                </span>
+
+                <p className="font-serif text-[20px] sm:text-[24px] md:text-[27px] leading-[1.15] text-[#454545] mt-8">
+                  {item}
+                </p>
+
+              </div>
+
             ))}
 
           </div>
 
         </div>
 
-      </div>
+      </section>
 
-      {/* BROCHURE */}
-      <div className="w-full flex justify-center px-6 mt-10 md:mt-14">
+      {/* =========================================================
+          PROCESS
+      ========================================================= */}
+      <section className="py-20 md:py-28 lg:py-32 bg-[#f5f3ed] border-y border-[#d1d0ca]">
 
-        <a
-          href="/pdf/New Zynna Brochure 2.pdf"
-          download
-          className="group inline-flex items-center justify-center gap-4 border border-[#555] bg-transparent hover:bg-[#454545] text-[#454545] hover:text-white px-7 md:px-9 py-4 text-[10px] md:text-xs uppercase tracking-[0.17em] transition-all duration-300"
-        >
+        <div className="max-w-[1280px] mx-auto px-6 sm:px-8 md:px-10 lg:px-16">
 
-          <span>Download Brochure</span>
+          <div className="mb-14 md:mb-20">
 
-          <svg
-            xmlns="http://www.w3.org/2000/svg"
-            fill="none"
-            viewBox="0 0 24 24"
-            strokeWidth={1.5}
-            stroke="currentColor"
-            className="w-4 h-4 transition-transform duration-300 group-hover:translate-y-1"
+            <p className="uppercase tracking-[0.28em] text-[10px] md:text-xs text-[#777] mb-6">
+              The Approach
+            </p>
+
+            <h2 className="font-serif text-[42px] sm:text-[52px] md:text-[64px] leading-[1] font-normal text-[#454545]">
+              From idea
+              <br />
+              to execution.
+            </h2>
+
+            <div className="w-16 h-px bg-[#777] mt-8" />
+
+          </div>
+
+          <div className="border-t border-[#d1d0ca]">
+
+            {designServices.map((item) => (
+
+              <div
+                key={item.number}
+                className="grid grid-cols-1 md:grid-cols-[100px_300px_1fr] gap-5 md:gap-8 py-9 md:py-12 border-b border-[#d1d0ca]"
+              >
+
+                {/* NUMBER */}
+                <div>
+
+                  <span className="font-serif text-[28px] md:text-[32px] text-[#b7b5ae]">
+                    {item.number}
+                  </span>
+
+                </div>
+
+                {/* TITLE */}
+                <div>
+
+                  <h3 className="font-serif text-[27px] md:text-[32px] leading-[1.15] text-[#454545]">
+                    {item.title}
+                  </h3>
+
+                </div>
+
+                {/* DESCRIPTION */}
+                <div>
+
+                  <p className="text-[14px] md:text-[15px] leading-[1.9] text-[#606060] max-w-[620px]">
+                    {item.description}
+                  </p>
+
+                </div>
+
+              </div>
+
+            ))}
+
+          </div>
+
+        </div>
+
+      </section>
+
+      {/* =========================================================
+          FINAL CTA
+      ========================================================= */}
+      <section className="bg-[#454545] text-white py-20 md:py-28 lg:py-32">
+
+        <div className="max-w-[900px] mx-auto px-6 sm:px-8 text-center">
+
+          <p className="uppercase tracking-[0.28em] text-[10px] md:text-xs text-white/45 mb-6">
+            Reteish Sharma Design
+          </p>
+
+          <h2 className="font-serif text-[42px] sm:text-[54px] md:text-[68px] leading-[1] font-normal">
+            Design with
+            <br />
+            purpose.
+          </h2>
+
+          <p className="max-w-[620px] mx-auto mt-7 text-[14px] md:text-[15px] leading-[1.9] text-white/60">
+            Thoughtful design is not only about how something looks.
+            It is about how it feels, functions and is remembered.
+          </p>
+
+          <a
+            href="/contact"
+            className="mt-9 inline-flex items-center justify-center border border-white/30 px-8 py-4 text-[10px] md:text-xs uppercase tracking-[0.18em] hover:bg-white hover:text-[#454545] transition-all duration-300"
           >
-            <path
-              strokeLinecap="round"
-              strokeLinejoin="round"
-              d="M12 3v12m0 0 4-4m-4 4-4-4m9 8H7"
-            />
-          </svg>
+            Enquire About RSD
+          </a>
 
-        </a>
+        </div>
 
-      </div>
+      </section>
 
-    </section>
+    </main>
   );
 };
 

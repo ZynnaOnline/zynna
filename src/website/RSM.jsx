@@ -1,28 +1,62 @@
 import React, { useEffect } from "react";
 
-const journeySteps = [
+const masterclassBooks = [
   {
-    title: "Quotation",
+    image: "Book1.jpg",
+    title: "Legacy Brand Foundations",
     description:
-      "Following the consult, we provide a detailed quotation outlining the costs and specifications of your chosen designs. This transparent pricing ensures there are no surprises, just clarity and fairness in every quote.",
+      "Learn the foundations of building a premium brand that is recognised, trusted and remembered.",
   },
   {
-    title: "Measurement",
+    image: "Book2.jpg",
+    title: "Pricing for Premium Brands",
     description:
-      "Precision is key, which is why our specialists meticulously measure your windows to guarantee a perfect fit. We consider every aspect of the window’s architecture to ensure the final product will be exactly as envisioned.",
+      "Understand how stronger positioning can help you communicate value and build a premium business.",
   },
   {
-    title: "Concepts, Room Visuals and Drawings",
-    description: "",
-  },
-  {
-    title: "Construction",
-    description: "",
-  },
-  {
-    title: "Installation Supervision",
+    image: "Book3.jpg",
+    title: "Client Acquisition Mastery",
     description:
-      "The final step in our process is the installation, handled by our professional team. They ensure your window treatments are installed seamlessly and function perfectly, transforming your space with elegance and style.",
+      "Explore practical approaches to attracting better clients and creating stronger business opportunities.",
+  },
+  {
+    image: "Book4.jpg",
+    title: "Scaling Without Sacrifice",
+    description:
+      "Build systems and processes that support growth while protecting quality, margins and control.",
+  },
+];
+
+const learningPoints = [
+  {
+    number: "01",
+    title: "Premium Positioning",
+    description:
+      "Understand how to position your business as a premium brand instead of competing only on projects, price or execution.",
+  },
+  {
+    number: "02",
+    title: "Brand Building",
+    description:
+      "Learn how to turn your experience, expertise and work into a brand that creates recognition and long-term value.",
+  },
+  {
+    number: "03",
+    title: "Client Acquisition",
+    description:
+      "Discover practical ways to attract better-fit clients and create stronger opportunities for your business.",
+  },
+  {
+    number: "04",
+    title: "Business Systems",
+    description:
+      "Build systems and processes that allow your business to grow with greater clarity, consistency and control.",
+  },
+  {
+    number: "05",
+    title: "Sustainable Growth",
+    description:
+      "Learn how to grow without compromising quality, reputation, margins or the long-term direction of your business.",
   },
 ];
 
@@ -32,35 +66,45 @@ const RSM = () => {
   }, []);
 
   return (
-    <section className="min-h-screen bg-[#faf9f5] text-[#454545] pt-24 md:pt-28 pb-20 md:pb-24">
+    <main className="min-h-screen bg-[#faf9f5] text-[#454545]">
 
-      <div className="max-w-[1280px] mx-auto px-6 sm:px-8 md:px-10 lg:px-16">
+      {/* =========================================================
+          HERO
+      ========================================================= */}
+      <section className="pt-28 md:pt-36 pb-16 md:pb-24">
 
-        {/* HERO */}
-        <div className="border-b border-[#d1d0ca] pb-14 md:pb-20">
+        <div className="max-w-[1280px] mx-auto px-6 sm:px-8 md:px-10 lg:px-16">
 
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-20 items-end">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-20 items-end">
 
-            {/* Hero Left */}
+            {/* LEFT */}
             <div className="lg:col-span-7">
 
-              <p className="uppercase tracking-[0.28em] text-[10px] md:text-xs text-[#777] mb-5">
-                RSD
+              <p className="uppercase tracking-[0.28em] text-[10px] md:text-xs text-[#777] mb-6">
+                Reteish Sharma Masterclass
               </p>
 
-              <h1 className="font-serif text-[48px] sm:text-[58px] md:text-[72px] lg:text-[86px] font-normal leading-[0.95] tracking-[-0.025em] text-[#454545]">
-                RSD
+              <h1 className="font-serif text-[52px] sm:text-[65px] md:text-[82px] lg:text-[100px] font-normal leading-[0.94] tracking-[-0.03em] text-[#454545]">
+                RSM
               </h1>
 
-              <div className="w-16 h-px bg-[#777] mt-7" />
+              <div className="w-16 h-px bg-[#777] mt-8" />
 
             </div>
 
-            {/* Hero Right */}
+            {/* RIGHT */}
             <div className="lg:col-span-5">
 
-              <p className="font-serif text-[24px] sm:text-[27px] md:text-[31px] font-normal leading-[1.3] text-[#555] max-w-md">
-                Cosmetic Styling and detailing
+              <p className="font-serif text-[26px] sm:text-[30px] md:text-[34px] leading-[1.25] text-[#555] max-w-lg">
+                Build a premium brand.
+                <br />
+                Build a business that lasts.
+              </p>
+
+              <p className="mt-6 text-[14px] md:text-[15px] leading-[1.9] text-[#707070] max-w-md">
+                A practical masterclass by Reteish Sharma for
+                entrepreneurs who want to build stronger brands,
+                attract better clients and scale with clarity.
               </p>
 
             </div>
@@ -69,38 +113,83 @@ const RSM = () => {
 
         </div>
 
-        {/* DETAILS */}
-        <div className="py-14 md:py-20 border-b border-[#d1d0ca]">
+      </section>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 border-t border-l border-[#c9c8c2]">
+      {/* =========================================================
+          MASTERCLASS IMAGE
+      ========================================================= */}
+      <section className="pb-16 md:pb-24">
 
-            {/* About */}
-            <div className="border-r border-b border-[#c9c8c2] bg-[#f5f3ed] p-8 sm:p-10 md:p-12 min-h-[210px]">
+        <div className="max-w-[1280px] mx-auto px-6 sm:px-8 md:px-10 lg:px-16">
 
-              <p className="uppercase tracking-[0.24em] text-[10px] md:text-xs text-[#777] mb-6">
-                About
+          <div className="relative w-full h-[300px] sm:h-[430px] md:h-[550px] lg:h-[680px] rounded-[20px] md:rounded-[24px] overflow-hidden">
+
+            <img
+              src="https://res.cloudinary.com/pvxnpawn/image/upload/v1787640262/Masterclass.png"
+              alt="Reteish Sharma Masterclass"
+              className="w-full h-full object-cover"
+            />
+
+          </div>
+
+        </div>
+
+      </section>
+
+      {/* =========================================================
+          ABOUT THE MASTERCLASS
+      ========================================================= */}
+      <section className="border-t border-[#d1d0ca]">
+
+        <div className="max-w-[1280px] mx-auto px-6 sm:px-8 md:px-10 lg:px-16">
+
+          <div className="grid grid-cols-1 lg:grid-cols-2 border-l border-[#c9c8c2]">
+
+            {/* ABOUT */}
+            <div className="border-r border-b border-[#c9c8c2] bg-[#f5f3ed] p-8 sm:p-10 md:p-14 lg:p-16 min-h-[360px]">
+
+              <p className="uppercase tracking-[0.24em] text-[10px] md:text-xs text-[#777] mb-7">
+                The Masterclass
               </p>
 
-              <h2 className="font-serif text-3xl md:text-4xl font-normal leading-[1.15] text-[#454545]">
-                About RSD
+              <h2 className="font-serif text-[36px] sm:text-[44px] md:text-[52px] leading-[1.05] font-normal text-[#454545]">
+                Stop building
+                <br />
+                projects.
+                <br />
+                Start building
+                <br />
+                a brand.
               </h2>
 
-              <div className="w-12 h-px bg-[#777] mt-7" />
+              <div className="w-12 h-px bg-[#777] mt-8" />
 
             </div>
 
-            {/* Scope */}
-            <div className="border-r border-b border-[#c9c8c2] bg-[#faf9f5] p-8 sm:p-10 md:p-12 min-h-[210px]">
+            {/* DESCRIPTION */}
+            <div className="border-r border-b border-[#c9c8c2] bg-[#faf9f5] p-8 sm:p-10 md:p-14 lg:p-16">
 
-              <p className="uppercase tracking-[0.24em] text-[10px] md:text-xs text-[#777] mb-6">
-                Scope
+              <p className="uppercase tracking-[0.24em] text-[10px] md:text-xs text-[#777] mb-7">
+                What RSM Is About
               </p>
 
-              <h2 className="font-serif text-3xl md:text-4xl font-normal leading-[1.15] text-[#454545]">
-                Inclusions and exclusions
-              </h2>
+              <p className="text-[15px] md:text-[16px] leading-[1.9] text-[#606060]">
+                Great projects can build a reputation. A great brand
+                builds a legacy.
+              </p>
 
-              <div className="w-12 h-px bg-[#777] mt-7" />
+              <p className="mt-6 text-[15px] md:text-[16px] leading-[1.9] text-[#606060]">
+                RSM is designed for entrepreneurs and business owners
+                in the interior, construction, design and architecture
+                space who want stronger positioning, premium clients,
+                better systems and sustainable growth.
+              </p>
+
+              <p className="mt-6 text-[15px] md:text-[16px] leading-[1.9] text-[#606060]">
+                The masterclass brings together practical,
+                experience-led strategies that can be applied directly
+                inside your business.
+              </p>
 
             </div>
 
@@ -108,148 +197,313 @@ const RSM = () => {
 
         </div>
 
-        {/* JOURNEY */}
-        <div className="py-14 md:py-20 border-b border-[#d1d0ca]">
+      </section>
 
-          <div className="mb-12 md:mb-16">
+      {/* =========================================================
+          ABOUT RETEISH
+      ========================================================= */}
+      <section className="py-20 md:py-28 lg:py-32 border-b border-[#d1d0ca]">
 
-            <p className="uppercase tracking-[0.28em] text-[10px] md:text-xs text-[#777] mb-5">
-              The Journey
+        <div className="max-w-[1280px] mx-auto px-6 sm:px-8 md:px-10 lg:px-16">
+
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-20 items-center">
+
+            {/* IMAGE */}
+            <div className="lg:col-span-5">
+
+              <div className="relative h-[500px] sm:h-[600px] lg:h-[680px] rounded-[20px] overflow-hidden">
+
+                <img
+                  src="https://res.cloudinary.com/pvxnpawn/image/upload/v1787641017/New_Zynna_Brochure_2_page-0004_wzagvk.jpg"
+                  alt="Reteish Sharma"
+                  className="w-full h-full object-cover"
+                />
+
+              </div>
+
+            </div>
+
+            {/* CONTENT */}
+            <div className="lg:col-span-7">
+
+              <p className="uppercase tracking-[0.28em] text-[10px] md:text-xs text-[#777] mb-6">
+                Meet Your Mentor
+              </p>
+
+              <h2 className="font-serif text-[42px] sm:text-[52px] md:text-[64px] lg:text-[72px] leading-[0.98] font-normal text-[#454545]">
+                Reteish
+                <br />
+                Sharma.
+              </h2>
+
+              <div className="w-16 h-px bg-[#777] mt-8" />
+
+              <p className="mt-8 text-[15px] md:text-[16px] leading-[1.9] text-[#606060] max-w-[650px]">
+                Reteish Sharma is an entrepreneur and private business
+                coach who works with founders that want to scale with
+                clarity and control.
+              </p>
+
+              <p className="mt-6 text-[15px] md:text-[16px] leading-[1.9] text-[#606060] max-w-[650px]">
+                He is the founder of Zynna, Wedcovers, Drapeskart and
+                Decor Guild — leading brands in home furnishings,
+                hotel FF&E and custom window dressings with a strong
+                global presence.
+              </p>
+
+              <p className="mt-6 text-[15px] md:text-[16px] leading-[1.9] text-[#606060] max-w-[650px]">
+                Through Zynna, he has partnered with leading hotel
+                chains, delivering value-engineered bespoke window
+                solutions across India and international markets.
+              </p>
+
+              <p className="mt-6 text-[15px] md:text-[16px] leading-[1.9] text-[#606060] max-w-[650px]">
+                Today, Reteish provides practical, experience-led
+                mentorship focused on execution, systems and
+                sustainable growth.
+              </p>
+
+              <div className="mt-9 pt-7 border-t border-[#d1d0ca]">
+
+                <p className="text-[11px] md:text-xs leading-6 text-[#777] uppercase tracking-[0.08em]">
+                  Entrepreneur · Private Business Coach · Founder
+                </p>
+
+              </div>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </section>
+
+      {/* =========================================================
+          WHAT YOU WILL LEARN
+      ========================================================= */}
+      <section className="py-20 md:py-28 lg:py-32">
+
+        <div className="max-w-[1280px] mx-auto px-6 sm:px-8 md:px-10 lg:px-16">
+
+          <div className="max-w-[760px] mb-14 md:mb-20">
+
+            <p className="uppercase tracking-[0.28em] text-[10px] md:text-xs text-[#777] mb-6">
+              Inside RSM
             </p>
 
-            <h2 className="font-serif text-4xl sm:text-5xl md:text-6xl font-normal leading-tight text-[#454545]">
-              The Journey
+            <h2 className="font-serif text-[42px] sm:text-[52px] md:text-[64px] leading-[1] font-normal text-[#454545]">
+              What you will
+              <br />
+              learn.
             </h2>
 
-            <div className="w-16 h-px bg-[#777] mt-7" />
+            <div className="w-16 h-px bg-[#777] mt-8" />
 
           </div>
-
-          <div className="relative">
-
-            {/* Desktop Timeline */}
-            <div className="absolute left-[10px] top-0 bottom-0 w-px bg-[#d1cec6] hidden md:block" />
-
-            <div className="space-y-0">
-
-              {journeySteps.map((step, index) => (
-                <div
-                  key={index}
-                  className="relative grid grid-cols-1 md:grid-cols-[80px_280px_1fr] gap-5 md:gap-8 border-t border-[#d1d0ca] py-10 md:py-12"
-                >
-
-                  {/* Timeline Point */}
-                  <div className="relative z-10 hidden md:flex items-start justify-start pt-1">
-                    <span className="w-[21px] h-[21px] rounded-full border border-[#bcb8ae] bg-[#faf9f5] flex-shrink-0" />
-                  </div>
-
-                  {/* Step Heading */}
-                  <div>
-
-                    <p className="text-[10px] uppercase tracking-[0.22em] text-[#888] mb-4">
-                      {String(index + 1).padStart(2, "0")}
-                    </p>
-
-                    <h3 className="font-serif text-2xl md:text-3xl font-normal leading-[1.2] text-[#454545]">
-                      {step.title}
-                    </h3>
-
-                  </div>
-                                    {/* Description */}
-                  <div className="md:pt-[29px]">
-
-                    {step.description ? (
-                      <p className="text-[15px] md:text-[16px] leading-[1.9] text-[#606060] max-w-[640px]">
-                        {step.description}
-                      </p>
-                    ) : null}
-
-                  </div>
-
-                </div>
-              ))}
-
-            </div>
-          </div>
-        </div>
-
-        {/* MOBILE JOURNEY DETAIL */}
-        <div className="md:hidden py-12">
 
           <div className="border-t border-[#d1d0ca]">
 
-            {journeySteps.map((step, index) => (
+            {learningPoints.map((item) => (
+
               <div
-                key={index}
-                className="border-b border-[#d1d0ca] py-8"
+                key={item.number}
+                className="grid grid-cols-1 md:grid-cols-[100px_300px_1fr] gap-5 md:gap-8 py-9 md:py-12 border-b border-[#d1d0ca]"
               >
 
-                <div className="flex items-start gap-5">
+                <div>
+                  <span className="font-serif text-[28px] md:text-[32px] text-[#b7b5ae]">
+                    {item.number}
+                  </span>
+                </div>
 
-                  <div className="flex-shrink-0">
+                <div>
 
-                    <span className="text-[10px] tracking-[0.22em] text-[#888]">
-                      {String(index + 1).padStart(2, "0")}
-                    </span>
+                  <h3 className="font-serif text-[27px] md:text-[32px] leading-[1.15] text-[#454545]">
+                    {item.title}
+                  </h3>
 
-                  </div>
+                </div>
 
-                  <div className="flex-1">
+                <div>
 
-                    <h3 className="font-serif text-2xl font-normal leading-[1.2] text-[#454545] mb-5">
-                      {step.title}
-                    </h3>
-
-                    {step.description ? (
-                      <p className="text-[15px] leading-[1.9] text-[#606060]">
-                        {step.description}
-                      </p>
-                    ) : null}
-
-                  </div>
+                  <p className="text-[14px] md:text-[15px] leading-[1.9] text-[#606060] max-w-[620px]">
+                    {item.description}
+                  </p>
 
                 </div>
 
               </div>
+
             ))}
 
           </div>
 
         </div>
 
-      </div>
+      </section>
 
-      {/* BROCHURE */}
-      <div className="w-full flex justify-center px-6 mt-10 md:mt-14">
+      {/* =========================================================
+          BOOKS
+      ========================================================= */}
+      <section className="py-20 md:py-28 lg:py-32 bg-[#f5f3ed] border-y border-[#d1d0ca]">
 
-        <a
-          href="/pdf/New Zynna Brochure 2.pdf"
-          download
-          className="group inline-flex items-center justify-center gap-4 border border-[#555] bg-transparent hover:bg-[#454545] text-[#454545] hover:text-white px-7 md:px-9 py-4 text-[10px] md:text-xs uppercase tracking-[0.17em] transition-all duration-300"
-        >
+        <div className="max-w-[1280px] mx-auto px-6 sm:px-8 md:px-10 lg:px-16">
 
-          <span>Download Brochure</span>
+          <div className="max-w-[760px] mb-14 md:mb-16">
 
-          <svg
-            xmlns="http://www.w3.org/2000/svg"
-            fill="none"
-            viewBox="0 0 24 24"
-            strokeWidth={1.5}
-            stroke="currentColor"
-            className="w-4 h-4 transition-transform duration-300 group-hover:translate-y-1"
+            <p className="uppercase tracking-[0.28em] text-[10px] md:text-xs text-[#777] mb-6">
+              Included With The Masterclass
+            </p>
+
+            <h2 className="font-serif text-[42px] sm:text-[52px] md:text-[64px] leading-[1] font-normal text-[#454545]">
+              Knowledge that
+              <br />
+              continues beyond
+              <br />
+              the session.
+            </h2>
+
+            <p className="mt-7 text-[14px] md:text-[15px] leading-[1.9] text-[#606060] max-w-[650px]">
+              Continue your learning with four focused resources
+              covering brand building, premium pricing, client
+              acquisition and sustainable growth.
+            </p>
+
+          </div>
+
+          <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
+
+            {masterclassBooks.map((book) => (
+
+              <article
+                key={book.title}
+                className="bg-[#faf9f5] border border-[#d1d0ca] overflow-hidden"
+              >
+
+                <div className="h-[230px] sm:h-[320px] lg:h-[390px]">
+
+                  <img
+                    src={`https://www.reteishsharma.com/${book.image}`}
+                    alt={book.title}
+                    className="w-full h-full object-cover"
+                  />
+
+                </div>
+
+                <div className="p-5 sm:p-7">
+
+                  <h3 className="font-serif text-[21px] sm:text-[26px] leading-[1.15] text-[#454545]">
+                    {book.title}
+                  </h3>
+
+                  <p className="mt-4 text-[12px] sm:text-[14px] leading-[1.7] text-[#707070]">
+                    {book.description}
+                  </p>
+
+                  <p className="mt-5 text-[9px] sm:text-[10px] uppercase tracking-[0.18em] text-[#999]">
+                    RSM Resource
+                  </p>
+
+                </div>
+
+              </article>
+
+            ))}
+
+          </div>
+
+        </div>
+
+      </section>
+
+      {/* =========================================================
+          WHO IS RSM FOR
+      ========================================================= */}
+      <section className="py-20 md:py-28 lg:py-32">
+
+        <div className="max-w-[1100px] mx-auto px-6 sm:px-8 md:px-10 text-center">
+
+          <p className="uppercase tracking-[0.28em] text-[10px] md:text-xs text-[#777] mb-6">
+            Who Is It For?
+          </p>
+
+          <h2 className="font-serif text-[42px] sm:text-[52px] md:text-[64px] leading-[1.05] text-[#454545]">
+            For founders ready
+            <br />
+            to build something lasting.
+          </h2>
+
+          <div className="w-16 h-px bg-[#777] mx-auto mt-8" />
+
+          <p className="max-w-[680px] mx-auto mt-8 text-[14px] md:text-[15px] leading-[1.9] text-[#606060]">
+            RSM is created for entrepreneurs and business owners
+            who are ready to move beyond simply delivering work and
+            start building a business with stronger positioning,
+            recognition and long-term value.
+          </p>
+
+          <div className="grid grid-cols-2 sm:grid-cols-3 gap-3 md:gap-4 mt-12">
+
+            {[
+              "Interior Entrepreneurs",
+              "Construction Businesses",
+              "Design Studios",
+              "Contractors",
+              "Architecture Firms",
+              "Growing Founders",
+            ].map((item) => (
+
+              <div
+                key={item}
+                className="border border-[#d1d0ca] bg-[#f5f3ed] px-4 py-6 sm:py-8 text-[11px] sm:text-[13px] uppercase tracking-[0.08em] text-[#555]"
+              >
+                {item}
+              </div>
+
+            ))}
+
+          </div>
+
+        </div>
+
+      </section>
+
+      {/* =========================================================
+          FINAL CTA
+      ========================================================= */}
+      <section className="bg-[#454545] text-white py-20 md:py-28 lg:py-32">
+
+        <div className="max-w-[900px] mx-auto px-6 sm:px-8 text-center">
+
+          <p className="uppercase tracking-[0.28em] text-[10px] md:text-xs text-white/45 mb-6">
+            Reteish Sharma Masterclass
+          </p>
+
+          <h2 className="font-serif text-[42px] sm:text-[54px] md:text-[68px] leading-[1] font-normal">
+            Build the brand
+            <br />
+            your work deserves.
+          </h2>
+
+          <p className="max-w-[620px] mx-auto mt-7 text-[14px] md:text-[15px] leading-[1.9] text-white/60">
+            Learn from Reteish Sharma's experience and discover
+            practical frameworks for building a premium brand,
+            attracting better clients and creating sustainable growth.
+          </p>
+
+          <a
+            href="#contact"
+            className="mt-9 inline-flex items-center justify-center border border-white/30 px-8 py-4 text-[10px] md:text-xs uppercase tracking-[0.18em] hover:bg-white hover:text-[#454545] transition-all duration-300"
           >
-            <path
-              strokeLinecap="round"
-              strokeLinejoin="round"
-              d="M12 3v12m0 0 4-4m-4 4-4-4m9 8H7"
-            />
-          </svg>
+            Explore RSM
+          </a>
 
-        </a>
+        </div>
 
-      </div>
+      </section>
 
-    </section>
+    </main>
   );
 };
 
