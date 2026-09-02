@@ -69,13 +69,49 @@ const RSM = () => {
     <main className="min-h-screen bg-[#faf9f5] text-[#454545]">
 
       {/* =========================================================
-          HERO
-      ========================================================= */}
-      <section className="pt-28 md:pt-36 pb-16 md:pb-24">
+    RSM HERO BANNER
+     ========================================================= */}
+      <section className="relative w-full min-h-[65vh] sm:min-h-[70vh] flex items-center justify-center overflow-hidden bg-[#f8f5ef]">
+
+        {/* Background Image */}
+        <div
+          className="absolute inset-0 bg-cover bg-center"
+          style={{
+            backgroundImage:
+              "url('https://res.cloudinary.com/pvxnpawn/image/upload/v1787640262/Masterclass.png')",
+          }}
+        />
+
+        {/* Dark Overlay */}
+        <div className="absolute inset-0 bg-black/55" />
+
+        {/* Gradient */}
+        <div className="absolute inset-0 bg-gradient-to-b from-black/10 via-black/20 to-black/65" />
+
+        {/* Banner Content */}
+        <div className="relative z-10 max-w-[900px] mx-auto px-6 text-center text-white">
+
+          <p className="uppercase tracking-[4px] text-[10px] sm:text-xs text-white/65">
+            Reteish Sharma Masterclass
+          </p>
+
+          <h1 className="font-serif font-normal text-[58px] sm:text-[75px] md:text-[90px] lg:text-[110px] leading-[0.95] mt-5">
+            RSM
+          </h1>
+
+        </div>
+
+      </section>
+
+
+      {/* =========================================================
+    RSM INTRODUCTION
+     ========================================================= */}
+      <section className="pt-16 md:pt-24 pb-16 md:pb-24">
 
         <div className="max-w-[1280px] mx-auto px-6 sm:px-8 md:px-10 lg:px-16">
 
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-20 items-end">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-20 items-start">
 
             {/* LEFT */}
             <div className="lg:col-span-7">
@@ -84,27 +120,29 @@ const RSM = () => {
                 Reteish Sharma Masterclass
               </p>
 
-              <h1 className="font-serif text-[52px] sm:text-[65px] md:text-[82px] lg:text-[100px] font-normal leading-[0.94] tracking-[-0.03em] text-[#454545]">
-                RSM
-              </h1>
+              <h2 className="font-serif text-[42px] sm:text-[52px] md:text-[68px] lg:text-[78px] font-normal leading-[0.98] tracking-[-0.03em] text-[#454545]">
+                Build a premium brand.
+                <br />
+                Build a business that lasts.
+              </h2>
 
               <div className="w-16 h-px bg-[#777] mt-8" />
 
             </div>
 
             {/* RIGHT */}
-            <div className="lg:col-span-5">
+            <div className="lg:col-span-5 lg:pt-8">
 
-              <p className="font-serif text-[26px] sm:text-[30px] md:text-[34px] leading-[1.25] text-[#555] max-w-lg">
-                Build a premium brand.
-                <br />
-                Build a business that lasts.
+              <p className="text-[14px] md:text-[15px] leading-[1.9] text-[#707070] max-w-md">
+                A practical masterclass by Reteish Sharma for entrepreneurs
+                who want to build stronger brands, attract better clients
+                and scale with clarity.
               </p>
 
               <p className="mt-6 text-[14px] md:text-[15px] leading-[1.9] text-[#707070] max-w-md">
-                A practical masterclass by Reteish Sharma for
-                entrepreneurs who want to build stronger brands,
-                attract better clients and scale with clarity.
+                Learn from Reteish Sharma&apos;s experience in building
+                premium businesses, developing strong positioning and
+                creating systems for sustainable growth.
               </p>
 
             </div>
@@ -469,39 +507,7 @@ const RSM = () => {
 
       </section>
 
-      {/* =========================================================
-          FINAL CTA
-      ========================================================= */}
-      <section className="bg-[#454545] text-white py-20 md:py-28 lg:py-32">
 
-        <div className="max-w-[900px] mx-auto px-6 sm:px-8 text-center">
-
-          <p className="uppercase tracking-[0.28em] text-[10px] md:text-xs text-white/45 mb-6">
-            Reteish Sharma Masterclass
-          </p>
-
-          <h2 className="font-serif text-[42px] sm:text-[54px] md:text-[68px] leading-[1] font-normal">
-            Build the brand
-            <br />
-            your work deserves.
-          </h2>
-
-          <p className="max-w-[620px] mx-auto mt-7 text-[14px] md:text-[15px] leading-[1.9] text-white/60">
-            Learn from Reteish Sharma's experience and discover
-            practical frameworks for building a premium brand,
-            attracting better clients and creating sustainable growth.
-          </p>
-
-          <a
-            href="#contact"
-            className="mt-9 inline-flex items-center justify-center border border-white/30 px-8 py-4 text-[10px] md:text-xs uppercase tracking-[0.18em] hover:bg-white hover:text-[#454545] transition-all duration-300"
-          >
-            Explore RSM
-          </a>
-
-        </div>
-
-      </section>
 
     </main>
   );

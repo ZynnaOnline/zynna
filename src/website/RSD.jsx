@@ -50,74 +50,92 @@ const RSD = () => {
   return (
     <main className="min-h-screen bg-[#faf9f5] text-[#454545]">
 
-      {/* =========================================================
-          HERO
-      ========================================================= */}
-      <section className="pt-28 md:pt-36 pb-16 md:pb-24">
+  {/* =========================================================
+    RSD HERO BANNER
+   ========================================================= */}
+<section className="relative w-full min-h-[65vh] sm:min-h-[70vh] flex items-center justify-center overflow-hidden bg-[#f8f5ef]">
 
-        <div className="max-w-[1280px] mx-auto px-6 sm:px-8 md:px-10 lg:px-16">
+  {/* Background Image */}
+  <div
+    className="absolute inset-0 bg-cover bg-center"
+    style={{
+      backgroundImage:
+        "url('https://res.cloudinary.com/pvxnpawn/image/upload/v1787641017/New_Zynna_Brochure_2_page-0004_wzagvk.jpg')",
+    }}
+  />
 
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-20 items-end">
+  {/* Dark Overlay */}
+  <div className="absolute inset-0 bg-black/50" />
 
-            {/* HERO LEFT */}
-            <div className="lg:col-span-7">
+  {/* Gradient */}
+  <div className="absolute inset-0 bg-gradient-to-b from-black/10 via-black/20 to-black/65" />
 
-              <p className="uppercase tracking-[0.28em] text-[10px] md:text-xs text-[#777] mb-5">
-                Reteish Sharma Design
-              </p>
+  {/* Banner Content */}
+  <div className="relative z-10 max-w-[900px] mx-auto px-6 text-center text-white">
 
-              <h1 className="font-serif text-[52px] sm:text-[64px] md:text-[78px] lg:text-[94px] font-normal leading-[0.94] tracking-[-0.025em] text-[#454545]">
-                RSD
-              </h1>
+    <p className="uppercase tracking-[4px] text-[10px] sm:text-xs text-white/65">
+      Reteish Sharma Design
+    </p>
 
-              <div className="w-16 h-px bg-[#777] mt-8" />
+    <h1 className="font-serif font-normal text-[58px] sm:text-[75px] md:text-[90px] lg:text-[110px] leading-[0.95] mt-5">
+      RSD
+    </h1>
 
-            </div>
+  </div>
 
-            {/* HERO RIGHT */}
-            <div className="lg:col-span-5">
+</section>
 
-              <p className="font-serif text-[25px] sm:text-[28px] md:text-[32px] leading-[1.3] text-[#555] max-w-lg">
-                Design with
-                <br />
-                intention and identity.
-              </p>
 
-              <p className="mt-6 text-[14px] md:text-[15px] leading-[1.9] text-[#707070] max-w-md">
-                A design-focused practice by Reteish Sharma,
-                creating thoughtful spaces, visual identities and
-                premium experiences through a combination of
-                strategy, creativity and detail.
-              </p>
+{/* =========================================================
+    RSD INTRODUCTION
+========================================================= */}
+<section className="pt-16 md:pt-24 pb-16 md:pb-24">
 
-            </div>
+  <div className="max-w-[1280px] mx-auto px-6 sm:px-8 md:px-10 lg:px-16">
 
-          </div>
+    <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-20 items-start">
 
-        </div>
+      {/* LEFT */}
+      <div className="lg:col-span-7">
 
-      </section>
+        <p className="uppercase tracking-[0.28em] text-[10px] md:text-xs text-[#777] mb-6">
+          Reteish Sharma Design
+        </p>
 
-      {/* =========================================================
-          HERO IMAGE
-      ========================================================= */}
-      <section className="pb-16 md:pb-24">
+        <h2 className="font-serif text-[42px] sm:text-[52px] md:text-[68px] lg:text-[78px] font-normal leading-[0.98] tracking-[-0.03em] text-[#454545]">
+          Design with
+          <br />
+          intention and identity.
+        </h2>
 
-        <div className="max-w-[1280px] mx-auto px-6 sm:px-8 md:px-10 lg:px-16">
+        <div className="w-16 h-px bg-[#777] mt-8" />
 
-          <div className="relative h-[320px] sm:h-[450px] md:h-[560px] lg:h-[680px] rounded-[20px] md:rounded-[24px] overflow-hidden">
+      </div>
 
-            <img
-              src="https://res.cloudinary.com/pvxnpawn/image/upload/v1787641017/New_Zynna_Brochure_2_page-0004_wzagvk.jpg"
-              alt="Reteish Sharma Design"
-              className="w-full h-full object-cover"
-            />
+      {/* RIGHT */}
+      <div className="lg:col-span-5 lg:pt-8">
 
-          </div>
+        <p className="text-[14px] md:text-[15px] leading-[1.9] text-[#707070] max-w-md">
+          A design-focused practice by Reteish Sharma, creating
+          thoughtful spaces, visual identities and premium
+          experiences through a combination of strategy,
+          creativity and detail.
+        </p>
 
-        </div>
+        <p className="mt-6 text-[14px] md:text-[15px] leading-[1.9] text-[#707070] max-w-md">
+          Reteish Sharma brings together design thinking,
+          premium positioning and practical experience to create
+          work that is distinctive, considered and built with
+          purpose.
+        </p>
 
-      </section>
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
 
       {/* =========================================================
           ABOUT RSD
@@ -381,38 +399,6 @@ const RSD = () => {
 
       </section>
 
-      {/* =========================================================
-          FINAL CTA
-      ========================================================= */}
-      <section className="bg-[#454545] text-white py-20 md:py-28 lg:py-32">
-
-        <div className="max-w-[900px] mx-auto px-6 sm:px-8 text-center">
-
-          <p className="uppercase tracking-[0.28em] text-[10px] md:text-xs text-white/45 mb-6">
-            Reteish Sharma Design
-          </p>
-
-          <h2 className="font-serif text-[42px] sm:text-[54px] md:text-[68px] leading-[1] font-normal">
-            Design with
-            <br />
-            purpose.
-          </h2>
-
-          <p className="max-w-[620px] mx-auto mt-7 text-[14px] md:text-[15px] leading-[1.9] text-white/60">
-            Thoughtful design is not only about how something looks.
-            It is about how it feels, functions and is remembered.
-          </p>
-
-          <a
-            href="/contact"
-            className="mt-9 inline-flex items-center justify-center border border-white/30 px-8 py-4 text-[10px] md:text-xs uppercase tracking-[0.18em] hover:bg-white hover:text-[#454545] transition-all duration-300"
-          >
-            Enquire About RSD
-          </a>
-
-        </div>
-
-      </section>
 
     </main>
   );
