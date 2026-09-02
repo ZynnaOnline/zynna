@@ -310,9 +310,9 @@ const HomeBanner = ({ loaderFinished }) => {
                     link: "/textiles",
                   },
                   {
-                    title: "Zynna Projects",
+                    title: "Zynna Portfolio",
                     text: "The contract and institutional division, built for large-scale hospitality and commercial.",
-                    link: "/projects",
+                    link: "/portfolio",
                   },
                   {
                     title: "Zynna Home",

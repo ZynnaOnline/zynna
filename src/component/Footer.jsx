@@ -125,10 +125,9 @@ const Footer = () => {
                       duration-500
                       lg:max-h-none
                       lg:mt-4
-                      ${
-                        footerAboutOpen
-                          ? "max-h-60 mt-4"
-                          : "max-h-0 lg:max-h-none"
+                      ${footerAboutOpen
+                        ? "max-h-60 mt-4"
+                        : "max-h-0 lg:max-h-none"
                       }
                     `}
                   >
@@ -166,10 +165,9 @@ const Footer = () => {
                     transition-all
                     duration-500
                     lg:max-h-none
-                    ${
-                      footerOfferingOpen
-                        ? "max-h-96 mt-4"
-                        : "max-h-0 lg:max-h-none lg:mt-0"
+                    ${footerOfferingOpen
+                      ? "max-h-96 mt-4"
+                      : "max-h-0 lg:max-h-none lg:mt-0"
                     }
                   `}
                 >
@@ -239,17 +237,43 @@ const Footer = () => {
                 </a>
 
                 {/* consultancy */}
-                <a
-                  href="/consultancy"
-                  className="
-                    block
-                  
-                    transition
-                    text-[18px]
-                  "
-                >
-                  Consultancy
-                </a>
+                {/* Consultancy */}
+                <div className="block">
+                  <a
+                    href="/consultancy"
+                    className="
+      block
+      transition
+      text-[18px]
+    "
+                  >
+                    Consultancy
+                  </a>
+
+                  <div className="ml-5 mt-2 space-y-2">
+                    <a
+                      href="/consultancy/rsm"
+                      className="
+        block
+        transition
+        text-[16px]
+      "
+                    >
+                      RSM
+                    </a>
+
+                    <a
+                      href="/consultancy/rsd"
+                      className="
+        block
+        transition
+        text-[16px]
+      "
+                    >
+                      RSD
+                    </a>
+                  </div>
+                </div>
 
                 {/* Blogs */}
                 <a
@@ -316,7 +340,7 @@ const Footer = () => {
               Find us on
             ================================================= */}
             <div>
-     
+
               <div>
                 <h3 className="text-[20px] uppercase tracking-[0.08em]  mb-4">
                   Find Us On
@@ -341,7 +365,7 @@ const Footer = () => {
                 </div>
               </div>
             </div>
-            
+
           </div>
 
           {/* =================================================
@@ -365,19 +389,19 @@ const Footer = () => {
         {/* =================================================
           COPYRIGHT
          =================================================*/}
-        
-      <div className="w-full bg-[#f8f5ef] border-t border-black/[0.08]">
-  <div className="max-w-[1400px] mx-auto px-3 sm:px-5 md:px-8 lg:px-11 py-4">
-    
-    <div className="flex items-center justify-center">
-      <p className="text-[9px] sm:text-[10px] uppercase tracking-[0.28em] text-[#6f232a] text-center">
-        © {new Date().getFullYear()} Zynna. All Rights Reserved.
-      </p>
-    </div>
 
-  </div>
-       </div>
-        
+        <div className="w-full bg-[#f8f5ef] border-t border-black/[0.08]">
+          <div className="max-w-[1400px] mx-auto px-3 sm:px-5 md:px-8 lg:px-11 py-4">
+
+            <div className="flex items-center justify-center">
+              <p className="text-[9px] sm:text-[10px] uppercase tracking-[0.28em] text-[#6f232a] text-center">
+                © {new Date().getFullYear()} Zynna. All Rights Reserved.
+              </p>
+            </div>
+
+          </div>
+        </div>
+
       </footer>
     </>
   );

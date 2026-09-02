@@ -176,7 +176,7 @@ const Consultancy = () => {
             <div className="relative h-[440px] sm:h-[540px] lg:h-[650px] rounded-[22px] overflow-hidden">
 
               <img
-                src="https://res.cloudinary.com/pvxnpawn/image/upload/v1787639968/Aboutimage.png"
+                src="https://res.cloudinary.com/pvxnpawn/image/upload/v1787641017/New_Zynna_Brochure_2_page-0004_wzagvk.jpg"
                 alt="Reteish Sharma"
                 className="w-full h-full object-cover"
               />

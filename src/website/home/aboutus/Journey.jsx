@@ -29,11 +29,7 @@ const Journey = () => {
       link: "/home",
       desc: "Brings premium home décor and soft furnishing solutions into everyday living.",
     },
-    {
-      title: "Zynna Affiliate",
-      link: "/affiliate",
-      desc: "Drives strategic partnerships, expansion, and stronger market reach.",
-    },
+   
   ];
 
   return (

@@ -25,18 +25,28 @@ const Header = () => {
   const currentLogo = logos[location.pathname] || logos["/"];
 
   // MENU ITEMS
-  const menuItems = [
-    { name: "Why Zynna", path: "/about/vision" },
-    { name: "Portfolio", path: "/portfolio" },
-    { name: "Bespokes", path: "/bespokes" },
-    { name: "Curtains", path: "/curtains" },
-    { name: "Textiles", path: "/textiles" },
-    { name: "Homes", path: "/home" },
-    { name: "Commercial", path: "/commercial" },
-    { name: "Consultancy", path: "/consultancy" },
-    { name: "Blogs", path: "/blogs" },
-    { name: "Contact", path: "/contact" },
-  ];
+  // MENU ITEMS
+const menuItems = [
+  { name: "Why Zynna", path: "/about/vision" },
+  { name: "Portfolio", path: "/portfolio" },
+  { name: "Bespokes", path: "/bespokes" },
+  { name: "Curtains", path: "/curtains" },
+  { name: "Textiles", path: "/textiles" },
+  { name: "Homes", path: "/home" },
+  { name: "Commercial", path: "/commercial" },
+
+  {
+    name: "Consultancy",
+    path: "/consultancy",
+    children: [
+      { name: "RSM", path: "/consultancy/rsm" },
+      { name: "RSD", path: "/consultancy/rsd" },
+    ],
+  },
+
+  { name: "Blogs", path: "/blogs" },
+  { name: "Contact", path: "/contact" },
+];
 
   return (
     <>

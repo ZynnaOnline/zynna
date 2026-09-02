@@ -26,6 +26,8 @@ import Bespokes from "./website/Bespokes";
 import Commercial from "./website/Commercial";
 import Consultancy from "./website/Consultancy"
 import Whatsapp from "./component/Whatsapp";
+import  RSD from "./website/RSD"
+import RSM from "./website/RSM"
 
 
 const ScrollToTop = () => {
@@ -68,6 +70,8 @@ const AppContent = () => {
             <Route path="/bespokes" element={<Bespokes  />} />
             <Route path="/commercial" element={<Commercial  />} />
             <Route path="/consultancy" element={<Consultancy  />} />
+              <Route path="/consultancy/rsm" element={<RSM  />} />
+                <Route path="/consultancy/rsd" element={<RSD  />} />
            
           </Routes>
   

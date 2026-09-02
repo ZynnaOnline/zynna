@@ -3,9 +3,9 @@ import React, { useEffect, useState } from "react";
 const banners = [
   {
     desktopImage:
-      "https://res.cloudinary.com/dbkji7rbd/image/upload/v1778502579/zynna_home.._kvwaka.png",
+      "https://res.cloudinary.com/pvxnpawn/image/upload/v1787552358/a_generate_a_ultra_lux_2.png",
     mobileImage:
-      "https://res.cloudinary.com/dbkji7rbd/image/upload/v1778502578/zynna_home_mobile_formate_vth8id.jpg",
+      "https://res.cloudinary.com/pvxnpawn/image/upload/v1787552358/a_generate_a_ultra_lux_2.png",
   },
 ];
 
