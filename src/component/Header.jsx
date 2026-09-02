@@ -26,27 +26,27 @@ const Header = () => {
 
   // MENU ITEMS
   // MENU ITEMS
-const menuItems = [
-  { name: "Why Zynna", path: "/about/vision" },
-  { name: "Portfolio", path: "/portfolio" },
-  { name: "Bespokes", path: "/bespokes" },
-  { name: "Curtains", path: "/curtains" },
-  { name: "Textiles", path: "/textiles" },
-  { name: "Homes", path: "/home" },
-  { name: "Commercial", path: "/commercial" },
+  const menuItems = [
+    { name: "Why Zynna", path: "/about/vision" },
+    { name: "Portfolio", path: "/portfolio" },
+    { name: "Bespokes", path: "/bespokes" },
+    { name: "Curtains", path: "/curtains" },
+    { name: "Textiles", path: "/textiles" },
+    { name: "Homes", path: "/home" },
+    { name: "Commercial", path: "/commercial" },
 
-  {
-    name: "Consultancy",
-    path: "/consultancy",
-    children: [
-      { name: "RSM", path: "/consultancy/rsm" },
-      { name: "RSD", path: "/consultancy/rsd" },
-    ],
-  },
+    {
+      name: "Consultancy",
+      path: "/consultancy",
+      children: [
+        { name: "RSM", path: "/consultancy/rsm" },
+        { name: "RSD", path: "/consultancy/rsd" },
+      ],
+    },
 
-  { name: "Blogs", path: "/blogs" },
-  { name: "Contact", path: "/contact" },
-];
+    { name: "Blogs", path: "/blogs" },
+    { name: "Contact", path: "/contact" },
+  ];
 
   return (
     <>
@@ -142,22 +142,78 @@ const menuItems = [
               <nav className="flex items-center gap-5 lg:gap-7 xl:gap-8">
 
                 {menuItems.map((item) => (
-                  <Link
+                  <div
                     key={item.name}
-                    to={item.path}
-                    className="
-                      text-[18px]
-                      lg:text-[14px]
-                      uppercase
-                      tracking-wide
-                      text-gray-700
-                      hover:text-[#832a32]
-                      transition
-                      whitespace-nowrap
-                    "
+                    className="relative group"
                   >
-                    {item.name}
-                  </Link>
+                    {/* Main Menu */}
+                    <Link
+                      to={item.path}
+                      className="
+        flex
+        items-center
+        gap-1
+        text-[18px]
+        lg:text-[14px]
+        uppercase
+        tracking-wide
+        text-gray-700
+        hover:text-[#832a32]
+        transition
+        whitespace-nowrap
+        py-4
+      "
+                    >
+                      {item.name}
+
+                      {item.children && (
+                        <span className="text-xs">
+                          ▾
+                        </span>
+                      )}
+                    </Link>
+
+                    {/* Sub Menu */}
+                    {item.children && (
+                      <div
+                        className="
+          absolute
+          left-0
+          top-full
+          hidden
+          group-hover:block
+          z-50
+          min-w-[170px]
+          bg-white
+          shadow-lg
+          border
+          border-gray-100
+          py-2
+        "
+                      >
+                        {item.children.map((child) => (
+                          <Link
+                            key={child.name}
+                            to={child.path}
+                            className="
+              block
+              px-5
+              py-3
+              text-[14px]
+              uppercase
+              tracking-wide
+              text-gray-700
+              hover:bg-gray-50
+              hover:text-[#832a32]
+              transition
+            "
+                          >
+                            {child.name}
+                          </Link>
+                        ))}
+                      </div>
+                    )}
+                  </div>
                 ))}
 
               </nav>
@@ -279,16 +335,16 @@ const menuItems = [
         {/* MOBILE MENU LINKS */}
         <ul className="mt-10 px-7 space-y-0">
 
-         {menuItems.map((item) => (
-  <li
-    key={item.name}
-    className="border-b border-[#832a32]/10"
-  >
-    {/* Main Menu Item */}
-    <Link
-      to={item.path}
-      onClick={() => setOpen(false)}
-      className="
+          {menuItems.map((item) => (
+            <li
+              key={item.name}
+              className="border-b border-[#832a32]/10"
+            >
+              {/* Main Menu Item */}
+              <Link
+                to={item.path}
+                onClick={() => setOpen(false)}
+                className="
         flex
         items-center
         justify-between
@@ -298,39 +354,39 @@ const menuItems = [
         hover:opacity-70
         transition
       "
-    >
-      <span>{item.name}</span>
+              >
+                <span>{item.name}</span>
 
-      {item.children && (
-        <span className="text-sm">
-          +
-        </span>
-      )}
-    </Link>
+                {item.children && (
+                  <span className="text-sm">
+                    +
+                  </span>
+                )}
+              </Link>
 
-    {/* Consultancy Sub Menu */}
-    {item.children && (
-      <div className="pb-4 pl-5 space-y-3">
-        {item.children.map((child) => (
-          <Link
-            key={child.name}
-            to={child.path}
-            onClick={() => setOpen(false)}
-            className="
+              {/* Consultancy Sub Menu */}
+              {item.children && (
+                <div className="pb-4 pl-5 space-y-3">
+                  {item.children.map((child) => (
+                    <Link
+                      key={child.name}
+                      to={child.path}
+                      onClick={() => setOpen(false)}
+                      className="
               block
               text-base
               text-gray-600
               hover:text-[#832a32]
               transition
             "
-          >
-            {child.name}
-          </Link>
-        ))}
-      </div>
-    )}
-  </li>
-))}
+                    >
+                      {child.name}
+                    </Link>
+                  ))}
+                </div>
+              )}
+            </li>
+          ))}
 
         </ul>
 
