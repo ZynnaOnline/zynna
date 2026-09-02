@@ -253,186 +253,187 @@ const Footer = () => {
                 justify-between
                 text-left
                  transition
-                 text-[18px]
-    "
+                 text-[10px]
+    8
                   >
                     <span>Consultancy</span>
+                      <span
+  className={`text-[8px] transition-transform duration-300 ${
+    consultancyOpen ? "rotate-180" : ""
+  }`}
+>
+                  ▼
+                </span>
 
-                    <span
-                      className={`text-sm transition-transform duration-300 ${consultancyOpen ? "rotate-180" : ""
-                        }`}
-                    >
-                      ▼
-                    </span>
-                  </button>
+              </button>
 
-                  {/* Sub Menu */}
-                  {consultancyOpen && (
-                    <div className="ml-5 mt-4 space-y-3">
+              {/* Sub Menu */}
+              {consultancyOpen && (
+                <div className="ml-5 mt-4 space-y-3">
 
-                      <a
-                        href="/consultancy/rsm"
-                        onClick={() => setOpen(false)}
-                        className="
+                  <a
+                    href="/consultancy/rsm"
+                    onClick={() => setOpen(false)}
+                    className="
           block
           text-[16px]
-          text-gray-600
+          text-white
           hover:text-[#832a32]
           transition
         "
-                      >
-                        RSM
-                      </a>
+                  >
+                    RSM
+                  </a>
 
-                      <a
-                        href="/consultancy/rsd"
-                        onClick={() => setOpen(false)}
-                        className="
+                  <a
+                    href="/consultancy/rsd"
+                    onClick={() => setOpen(false)}
+                    className="
           block
           text-[16px]
-          text-gray-600
+          text-white
           hover:text-[#832a32]
           transition
         "
-                      >
-                        RSD
-                      </a>
-
-                    </div>
-                  )}
+                  >
+                    RSD
+                  </a>
 
                 </div>
+              )}
+
+            </div>
 
 
 
-                {/* Blogs */}
-                <a
-                  href="/blogs"
-                  className="
+            {/* Blogs */}
+            <a
+              href="/blogs"
+              className="
                     block
                   
                     transition
                     text-[18px]
                   "
-                >
-                  Blogs
-                </a>
-              </div>
-            </div>
+            >
+              Blogs
+            </a>
+          </div>
+        </div>
 
-            {/* =================================================
+        {/* =================================================
                 ADDRESS / CONTACT
             ================================================= */}
-            <div>
-              <h3 className="text-[20px] uppercase tracking-[0.08em]  mb-7">
-                Contact Us
-              </h3>
+        <div>
+          <h3 className="text-[20px] uppercase tracking-[0.08em]  mb-7">
+            Contact Us
+          </h3>
 
-              <address className="not-italic text-[18px] sm:text-xs leading-6">
-                <p className="mb-5  text-[18px]">
-                  S-56/20, DLF Phase-III
-                  <br />
-                  Gurgaon, India-122002
-                </p>
+          <address className="not-italic text-[18px] sm:text-xs leading-6">
+            <p className="mb-5  text-[18px]">
+              S-56/20, DLF Phase-III
+              <br />
+              Gurgaon, India-122002
+            </p>
 
-                <p className="mb-4  text-[18px]">
-                  Email:
-                  <a
-                    href="mailto:info@zynna.in"
-                    className="
+            <p className="mb-4  text-[18px]">
+              Email:
+              <a
+                href="mailto:info@zynna.in"
+                className="
                       ml-2
                     
                       transition
                     "
-                  >
-                    info@zynna.in
-                  </a>
-                </p>
+              >
+                info@zynna.in
+              </a>
+            </p>
 
-                <a
-                  href="tel:+918800361361"
-                  className="
+            <a
+              href="tel:+918800361361"
+              className="
                     flex
                     items-center
                     gap-2
                      text-[18px]
                     transition
                   "
-                >
-                  <FaPhoneAlt className="text-[10px]" />
+            >
+              <FaPhoneAlt className="text-[10px]" />
 
-                  <span>8800361361</span>
-                </a>
-              </address>
-            </div>
+              <span>8800361361</span>
+            </a>
+          </address>
+        </div>
 
-            {/* =================================================
+        {/* =================================================
               Find us on
             ================================================= */}
-            <div>
+        <div>
 
-              <div>
-                <h3 className="text-[20px] uppercase tracking-[0.08em]  mb-4">
-                  Find Us On
-                </h3>
+          <div>
+            <h3 className="text-[20px] uppercase tracking-[0.08em]  mb-4">
+              Find Us On
+            </h3>
 
-                <div className="flex items-center gap-4">
-                  {socials.map(({ Icon, link }, i) => (
-                    <a
-                      key={i}
-                      href={link}
-                      target="_self"
-                      rel="noopener noreferrer"
-                      className="
+            <div className="flex items-center gap-4">
+              {socials.map(({ Icon, link }, i) => (
+                <a
+                  key={i}
+                  href={link}
+                  target="_self"
+                  rel="noopener noreferrer"
+                  className="
                         
                         hover:scale-110
                         transition
                       "
-                    >
-                      <Icon className="text-base" />
-                    </a>
-                  ))}
-                </div>
-              </div>
-            </div>
-
-          </div>
-
-          {/* =================================================
-              GOOGLE MAP
-          ================================================= */}
-          <div className="mt-14 pt-8 border-t border-[#dedcd7]">
-            {/* Map */}
-            <div className="h-[320px] sm:h-[400px] rounded-[22px] overflow-hidden border border-black/[0.06] shadow-sm">
-              <iframe
-                title="Zynna Gurgaon Location"
-                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3506.751809215445!2d77.10073927554767!3d28.487020175744558!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390d1ecd4521ec9f%3A0x6c87dc1abbb530c6!2sZynna!5e0!3m2!1sen!2sin!4v1787226021780!5m2!1sen!2sin"
-                className="w-full h-full border-0"
-                allowFullScreen
-                loading="lazy"
-                referrerPolicy="strict-origin-when-cross-origin"
-              ></iframe>
+                >
+                  <Icon className="text-base" />
+                </a>
+              ))}
             </div>
           </div>
         </div>
 
-        {/* =================================================
+      </div>
+
+      {/* =================================================
+              GOOGLE MAP
+          ================================================= */}
+      <div className="mt-14 pt-8 border-t border-[#dedcd7]">
+        {/* Map */}
+        <div className="h-[320px] sm:h-[400px] rounded-[22px] overflow-hidden border border-black/[0.06] shadow-sm">
+          <iframe
+            title="Zynna Gurgaon Location"
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3506.751809215445!2d77.10073927554767!3d28.487020175744558!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390d1ecd4521ec9f%3A0x6c87dc1abbb530c6!2sZynna!5e0!3m2!1sen!2sin!4v1787226021780!5m2!1sen!2sin"
+            className="w-full h-full border-0"
+            allowFullScreen
+            loading="lazy"
+            referrerPolicy="strict-origin-when-cross-origin"
+          ></iframe>
+        </div>
+      </div>
+    </div >
+
+    {/* =================================================
           COPYRIGHT
          =================================================*/}
 
-        <div className="w-full bg-[#f8f5ef] border-t border-black/[0.08]">
-          <div className="max-w-[1400px] mx-auto px-3 sm:px-5 md:px-8 lg:px-11 py-4">
+      < div className = "w-full bg-[#f8f5ef] border-t border-black/[0.08]" >
+        <div className="max-w-[1400px] mx-auto px-3 sm:px-5 md:px-8 lg:px-11 py-4">
 
-            <div className="flex items-center justify-center">
-              <p className="text-[9px] sm:text-[10px] uppercase tracking-[0.28em] text-[#6f232a] text-center">
-                © {new Date().getFullYear()} Zynna. All Rights Reserved.
-              </p>
-            </div>
-
+          <div className="flex items-center justify-center">
+            <p className="text-[9px] sm:text-[10px] uppercase tracking-[0.28em] text-[#6f232a] text-center">
+              © {new Date().getFullYear()} Zynna. All Rights Reserved.
+            </p>
           </div>
-        </div>
 
-      </footer>
+        </div>
+        </div >
+
+      </footer >
     </>
   );
 };
