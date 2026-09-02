@@ -28,12 +28,12 @@ const Leadership = () => {
     },
     {
       image:
-        "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=1200&auto=format&fit=crop",
-      name: "Mr. Karan Singh",
-      role: "Managing Director",
-      description:
-        "Focused on innovation, growth and creating future-ready communities that blend modern infrastructure with natural surroundings.",
-    },
+        "https://res.cloudinary.com/pvxnpawn/image/upload/v1788336723/WhatsApp_Image_2026-09-02_at_13.06.34.jpg",
+      name: "MEHUL SHARMA",
+       role: "CHIEF OPERATING OFFICER",
+     description:
+  "Driving operational excellence, strategic execution and sustainable growth through strong systems, efficient processes and effective leadership.",
+ },
   ];
 
   return (
