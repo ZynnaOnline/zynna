@@ -245,12 +245,12 @@ const Footer = () => {
                   <button
                     type="button"
                     onClick={() => setConsultancyOpen(!consultancyOpen)}
-                    className="w-full flex items-center justify-between text-left transition text-[10px]"
+                    className="w-full flex items-center justify-between text-left transition text-[18px]"
                   >
                     <span>Consultancy</span>
 
                     <span
-                      className={`text-[8px] transition-transform duration-300 ${consultancyOpen ? "rotate-180" : ""
+                      className={`text-[4px] transition-transform duration-300 ${consultancyOpen ? "rotate-180" : ""
                         }`}
                     >
                       ▼
