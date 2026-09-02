@@ -16,7 +16,6 @@ import Portfolio from "./website/home/zynnaofferings/Protfolio"
 import Curtains from "./website/home/zynnaofferings/Curtains";
 import Textiles from "./website/home/zynnaofferings/Textiles";
 import Home from "./website/home/zynnaofferings/Home";
-import RSD from "./website/RSD";
 import Career from "./website/Career";
 import Apply from "./component/Apply";
 import Journey from "./website/home/aboutus/Journey";
