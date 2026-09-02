@@ -279,29 +279,58 @@ const menuItems = [
         {/* MOBILE MENU LINKS */}
         <ul className="mt-10 px-7 space-y-0">
 
-          {menuItems.map((item) => (
-            <li
-              key={item.name}
-              className="border-b border-[#832a32]/10"
-            >
-              <Link
-                to={item.path}
-                onClick={() => setOpen(false)}
-                className="
-                  flex
-                  items-center
-                  justify-between
-                  py-5
-                  text-lg
-                  font-medium
-                  hover:opacity-70
-                  transition
-                "
-              >
-                <span>{item.name}</span>
-              </Link>
-            </li>
-          ))}
+         {menuItems.map((item) => (
+  <li
+    key={item.name}
+    className="border-b border-[#832a32]/10"
+  >
+    {/* Main Menu Item */}
+    <Link
+      to={item.path}
+      onClick={() => setOpen(false)}
+      className="
+        flex
+        items-center
+        justify-between
+        py-5
+        text-lg
+        font-medium
+        hover:opacity-70
+        transition
+      "
+    >
+      <span>{item.name}</span>
+
+      {item.children && (
+        <span className="text-sm">
+          +
+        </span>
+      )}
+    </Link>
+
+    {/* Consultancy Sub Menu */}
+    {item.children && (
+      <div className="pb-4 pl-5 space-y-3">
+        {item.children.map((child) => (
+          <Link
+            key={child.name}
+            to={child.path}
+            onClick={() => setOpen(false)}
+            className="
+              block
+              text-base
+              text-gray-600
+              hover:text-[#832a32]
+              transition
+            "
+          >
+            {child.name}
+          </Link>
+        ))}
+      </div>
+    )}
+  </li>
+))}
 
         </ul>
 

@@ -20,8 +20,8 @@ const Journey = () => {
       desc: "Powers our B2B network through premium fabrics, trims, and furnishing materials.",
     },
     {
-      title: "Zynna Projects",
-      link: "/projects",
+      title: "Zynna Portfolio",
+      link: "/portfolio",
       desc: "Delivers large-scale furnishing solutions for hospitality, institutional, and commercial spaces.",
     },
     {

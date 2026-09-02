@@ -238,12 +238,32 @@ const Footer = () => {
 
                 {/* consultancy */}
 
-                <a
-                  href="/consultancy"
-                  className="block transition text-[18px]"
-                >
-                  Consultancy
-                </a>
+
+                <div>
+                  <a
+                    href="/consultancy"
+                    className="block transition text-[18px]"
+                  >
+                    Consultancy
+                  </a>
+
+                  {/* Sub Menu */}
+                  <div className="ml-5 mt-2 space-y-2">
+                    <a
+                      href="/consultancy/rsm"
+                      className="block transition text-[16px]"
+                    >
+                      RSM
+                    </a>
+
+                    <a
+                      href="/consultancy/rsd"
+                      className="block transition text-[16px]"
+                    >
+                      RSD
+                    </a>
+                  </div>
+                </div>
 
                 {/* Blogs */}
                 <a

@@ -4,7 +4,7 @@ const Vision = () => {
   const pillars = [
     "Zynna Curtains",
     "Zynna Textiles",
-    "Zynna Projects",
+    "Zynna Portfolio",
     "Zynna Home",
     
   ];
