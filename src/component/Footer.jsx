@@ -78,9 +78,11 @@ const Footer = () => {
       });
     }
   };
-
+  const [open, setOpen] = useState(false);
+  const [showForm, setShowForm] = useState(false);
   const [footerAboutOpen, setFooterAboutOpen] = useState(false);
   const [footerOfferingOpen, setFooterOfferingOpen] = useState(false);
+  const [consultancyOpen, setConsultancyOpen] = useState(false);
 
   return (
     <>
@@ -238,32 +240,70 @@ const Footer = () => {
 
                 {/* consultancy */}
 
+                <div className="border-b border-[#832a32]/10 py-4">
 
-                <div>
-                  <a
-                    href="/consultancy"
-                    className="block transition text-[18px]"
+                  {/* Consultancy + Arrow */}
+                  <button
+                    type="button"
+                    onClick={() => setConsultancyOpen(!consultancyOpen)}
+                    className="
+                  w-full
+                    flex
+                items-center
+                justify-between
+                text-left
+                 transition
+                 text-[18px]
+    "
                   >
-                    Consultancy
-                  </a>
+                    <span>Consultancy</span>
+
+                    <span
+                      className={`text-sm transition-transform duration-300 ${consultancyOpen ? "rotate-180" : ""
+                        }`}
+                    >
+                      ▼
+                    </span>
+                  </button>
 
                   {/* Sub Menu */}
-                  <div className="ml-5 mt-2 space-y-2">
-                    <a
-                      href="/consultancy/rsm"
-                      className="block transition text-[16px]"
-                    >
-                      RSM
-                    </a>
+                  {consultancyOpen && (
+                    <div className="ml-5 mt-4 space-y-3">
 
-                    <a
-                      href="/consultancy/rsd"
-                      className="block transition text-[16px]"
-                    >
-                      RSD
-                    </a>
-                  </div>
+                      <a
+                        href="/consultancy/rsm"
+                        onClick={() => setOpen(false)}
+                        className="
+          block
+          text-[16px]
+          text-gray-600
+          hover:text-[#832a32]
+          transition
+        "
+                      >
+                        RSM
+                      </a>
+
+                      <a
+                        href="/consultancy/rsd"
+                        onClick={() => setOpen(false)}
+                        className="
+          block
+          text-[16px]
+          text-gray-600
+          hover:text-[#832a32]
+          transition
+        "
+                      >
+                        RSD
+                      </a>
+
+                    </div>
+                  )}
+
                 </div>
+
+
 
                 {/* Blogs */}
                 <a
