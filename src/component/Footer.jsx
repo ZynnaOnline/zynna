@@ -411,17 +411,15 @@ const Footer = () => {
           COPYRIGHT
          =================================================*/}
 
-        < div className="w-full bg-[#f8f5ef] border-t border-black/[0.08]" >
-          <div className="max-w-[1400px] mx-auto px-3 sm:px-5 md:px-8 lg:px-11 py-4">
-
+        <div className="w-full bg-[#f8f5ef] border-t border-black/[0.08]">
+          <div className="max-w-[1400px] mx-auto px-3 sm:px-5 md:px-8 lg:px-11 py-5">
             <div className="flex items-center justify-center">
-              <p className="text-[9px] sm:text-[10px] uppercase tracking-[0.28em] text-[#6f232a] text-center">
+              <p className="font-serif text-[11px] sm:text-[12px] tracking-[0.12em] text-[#6f232a] text-center">
                 © {new Date().getFullYear()} Zynna. All Rights Reserved.
               </p>
             </div>
-
           </div>
-        </div >
+        </div>
 
       </footer >
     </>

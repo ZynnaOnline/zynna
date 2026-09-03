@@ -57,13 +57,13 @@ const Header = () => {
           <div className="relative max-w-[1800px] mx-auto h-[40px] px-5 md:px-10 flex items-center justify-center">
 
             <p className="text-[11px] sm:text-xs md:text-sm text-gray-500 tracking-wide text-center">
-              Think curtains think zynna
+              Think Curtains Think Zynna
               <span className="hidden sm:inline">
-                &nbsp;&nbsp; India
+                &nbsp;&nbsp; India &nbsp;
               </span>
 
               <span className="font-medium text-gray-700">
-                8800361361
+                +91 8800361361
               </span>
             </p>
 
@@ -80,7 +80,7 @@ const Header = () => {
               aria-label="Zynna Home"
               className="block"
             >
-              <div className="h-[80px] md:h-[135px] w-[180px] md:w-[300px]">
+              <div className="h-[70px] md:h-[115px] w-[150px] md:w-[200px]">
                 <img
                   src={currentLogo}
                   alt="Zynna"
@@ -100,17 +100,17 @@ const Header = () => {
                   hidden sm:block
                   bg-[#4d4d4d]
                   text-white
-                  text-[8px] md:text-[18px]
+                  text-[8px] md:text-[15px]
                   font-medium
-                  px-6 md:px-8
-                  py-3 md:py-3.5
+                  px-4 md:px-4
+                  py-2 md:py-2.5
                   rounded-xl
                   hover:bg-[#333]
                   transition
                   whitespace-nowrap
                 "
               >
-                Request for Appointment
+                Book Your Consultation
               </button>
 
               {/* MOBILE MENU BUTTON */}
@@ -218,40 +218,6 @@ const Header = () => {
 
               </nav>
 
-              {/* SEARCH */}
-              <div className="flex items-center gap-4">
-
-                <div
-                  className="
-                    hidden
-                    lg:flex
-                    items-center
-                    w-[165px]
-                    xl:w-[175px]
-                    h-[36px]
-                    border
-                    border-gray-500
-                    rounded-full
-                    px-3
-                  "
-                >
-                  <FaSearch className="text-gray-600 text-sm mr-2" />
-
-                  <input
-                    type="text"
-                    placeholder="Search ..."
-                    className="
-                      w-full
-                      outline-none
-                      bg-transparent
-                      text-xs
-                      text-gray-700
-                      placeholder:text-gray-400
-                    "
-                  />
-                </div>
-
-              </div>
             </div>
           </div>
         </div>

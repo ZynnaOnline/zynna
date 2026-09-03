@@ -10,7 +10,7 @@ const bannerImages = [
     mobileImage:
       "https://res.cloudinary.com/pvxnpawn/image/upload/v1787552358/a_generate_a_image_in_.png",
     link: "/curtains",
-  
+
   },
   {
     desktopImage:
@@ -18,7 +18,7 @@ const bannerImages = [
     mobileImage:
       "https://res.cloudinary.com/pvxnpawn/image/upload/v1787638907/WhatsApp_Image_2026-04-29_at_4.08.44_PM_gt4tlh.jpg",
     link: "/textiles",
-    
+
   },
   {
     desktopImage:
@@ -26,7 +26,7 @@ const bannerImages = [
     mobileImage:
       "https://res.cloudinary.com/pvxnpawn/image/upload/v1787638907/zynna_home.._kvwaka.png",
     link: "/home",
-  
+
   },
   {
     desktopImage:
@@ -34,7 +34,7 @@ const bannerImages = [
     mobileImage:
       "https://res.cloudinary.com/pvxnpawn/image/upload/v1787552358/ChatGPT_Image_Aug_8_2026_12_12_19_PM.png",
     link: "/affiliate",
-    
+
   },
   {
     desktopImage:
@@ -42,7 +42,7 @@ const bannerImages = [
     mobileImage:
       "https://res.cloudinary.com/pvxnpawn/image/upload/v1787552357/ChatGPT_Image_Aug_7_2026_05_24_37_PM.png",
     link: "/projects",
-    
+
   },
 ];
 
@@ -140,7 +140,7 @@ const HomeBanner = ({ loaderFinished }) => {
 
   return (
     <>
-     
+
       {/* =========================================================
           HERO BANNER
       ========================================================= */}
@@ -152,11 +152,10 @@ const HomeBanner = ({ loaderFinished }) => {
             {bannerImages.map((item, index) => (
               <div
                 key={index}
-                className={`absolute inset-0 flex items-center px-6 sm:px-10 md:px-14 lg:px-20 transition-opacity duration-700 ${
-                  currentSlide === index
+                className={`absolute inset-0 flex items-center px-6 sm:px-10 md:px-14 lg:px-20 transition-opacity duration-700 ${currentSlide === index
                     ? "opacity-100 z-10"
                     : "opacity-0 z-0 pointer-events-none"
-                }`}
+                  }`}
               >
                 <Link to={item.link} className="block w-full">
                   <div className="max-w-xl">
@@ -175,7 +174,7 @@ const HomeBanner = ({ loaderFinished }) => {
                 </Link>
               </div>
             ))}
-            
+
             {/* DESKTOP ARROWS */}
             <button
               onClick={goToPrevSlide}
@@ -198,11 +197,10 @@ const HomeBanner = ({ loaderFinished }) => {
               <Link
                 to={item.link}
                 key={index}
-                className={`absolute inset-0 block transition-opacity duration-700 ${
-                  currentSlide === index
+                className={`absolute inset-0 block transition-opacity duration-700 ${currentSlide === index
                     ? "opacity-100 z-10"
                     : "opacity-0 z-0 pointer-events-none"
-                }`}
+                  }`}
               >
                 <picture>
                   <source
@@ -225,9 +223,8 @@ const HomeBanner = ({ loaderFinished }) => {
                 <button
                   key={index}
                   onClick={() => setCurrentSlide(index)}
-                  className={`h-[2px] transition-all duration-300 ${
-                    currentSlide === index ? "w-10 bg-white" : "w-5 bg-white/50"
-                  }`}
+                  className={`h-[2px] transition-all duration-300 ${currentSlide === index ? "w-10 bg-white" : "w-5 bg-white/50"
+                    }`}
                 />
               ))}
             </div>
@@ -235,8 +232,8 @@ const HomeBanner = ({ loaderFinished }) => {
         </div>
       </section>
 
-     
- {/* =========================================================
+
+      {/* =========================================================
           ABOUT ZYNNA
       ========================================================= */}
 
@@ -319,11 +316,16 @@ const HomeBanner = ({ loaderFinished }) => {
                     text: "A lifestyle-driven expansion into the broader home décor segment, bringing refinement into everyday interiors.",
                     link: "/home",
                   },
-                
+
                   {
                     title: "RSD",
                     text: "A specialised division dedicated to design strategy, detailing, and execution excellence across premium spaces.",
-                    link: "/rsd",
+                    link: "/consultancy/rsd",
+                  },
+                  {
+                    title: "RSM",
+                    text: "A specialised masterclass designed to sharpen brand positioning, attract premium clients, and build businesses with clarity and sustainable growth.",
+                    link: "/consultancy/rsm",
                   },
                 ].map((item, index) => (
                   <Link
@@ -569,7 +571,7 @@ const HomeBanner = ({ loaderFinished }) => {
               <div className="absolute inset-0 bg-black/10 group-hover:bg-black/20 transition" />
 
               <div className="absolute bottom-6 left-6 right-6 flex items-end justify-between">
-              
+
 
                 <span className="w-10 h-10 rounded-full border border-white text-white flex items-center justify-center text-xl">
                   →
@@ -608,10 +610,10 @@ const HomeBanner = ({ loaderFinished }) => {
         </a>
       </div>
 
-         <Form />
+      <Form />
 
 
- 
+
     </>
   );
 };
