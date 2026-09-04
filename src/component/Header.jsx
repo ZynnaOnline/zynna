@@ -247,116 +247,170 @@ const Header = () => {
 
       </header>
 
+     
       {/* ================= MOBILE SLIDE MENU ================= */}
-      <nav
-        className={`
-          fixed
-          top-0
-          right-0
-          h-full
-          w-[300px]
-          max-w-[85vw]
-          bg-white
-          text-[#832a32]
-          z-50
-          shadow-2xl
-          transform
-          transition-transform
-          duration-300
-          ease-in-out
-          ${open ? "translate-x-0" : "translate-x-full"}
-        `}
-        aria-label="Main Navigation"
-      >
+     <nav
+  className={`
+    fixed
+    inset-y-0
+    right-0
+    h-[100dvh]
+    w-[300px]
+    max-w-[85vw]
+    bg-white
+    text-[#832a32]
+    z-50
+    shadow-2xl
+    transform
+    transition-transform
+    duration-300
+    ease-in-out
+    overflow-hidden
+    flex
+    flex-col
+    ${open ? "translate-x-0" : "translate-x-full"}
+  `}
+  aria-label="Main Navigation"
+>
 
-        {/* CLOSE MENU */}
-        <button
-          type="button"
-          onClick={() => setOpen(false)}
-          aria-label="Close Menu"
+  {/* ================= CLOSE MENU ================= */}
+  <button
+    type="button"
+    onClick={() => setOpen(false)}
+    aria-label="Close Menu"
+    className="
+      absolute
+      top-6
+      right-5
+      z-20
+      text-xl
+      text-gray-600
+      hover:text-black
+      transition
+    "
+  >
+    <FaTimes />
+  </button>
+
+  {/* ================= MOBILE LOGO ================= */}
+  <div className="shrink-0 px-5 ">
+    <div className="h-[110px] w-[150px]">
+      <img
+        src={currentLogo}
+        alt="Zynna"
+        className="
+          h-full
+          w-full
+          object-contain
+          object-left
+        "
+      />
+    </div>
+  </div>
+
+  {/* ================= MENU SCROLL AREA ================= */}
+  <div
+    className="
+      flex-1
+      min-h-0
+      overflow-y-auto
+      overflow-x-hidden
+      overscroll-contain
+      px-5
+      pb-8
+      pt-3
+    "
+  >
+    <ul className="space-y-0">
+
+      {menuItems.map((item) => (
+        <li
+          key={item.name}
           className="
-            absolute
-            top-6
-            right-6
-            text-xl
-            text-gray-600
-            hover:text-black
-            transition
+            border-b
+            border-[#832a32]/10
           "
         >
-          <FaTimes />
-        </button>
 
-        {/* MOBILE LOGO */}
-        <div className="px-7 pt-7">
-          <div className="h-[30px] w-[100px]">
-            <img
-              src={currentLogo}
-              alt="Zynna"
-              className="h-full w-full object-contain object-left"
-            />
-          </div>
-        </div>
-
-        {/* MOBILE MENU LINKS */}
-        <ul className="mt-10 px-7 space-y-0">
-
-          {menuItems.map((item) => (
-            <li
-              key={item.name}
-              className="border-b border-[#832a32]/10"
-            >
-              {/* Main Menu Item */}
-              <Link
-                to={item.path}
-                onClick={() => setOpen(false)}
-                className="
-        flex
-        items-center
-        justify-between
-        py-5
-        text-lg
-        font-medium
-        hover:opacity-70
-        transition
-      "
-              >
-                <span>{item.name}</span>
-
-                {item.children && (
-                  <span className="text-sm">
-                    +
-                  </span>
-                )}
-              </Link>
-
-              {/* Consultancy Sub Menu */}
-              {item.children && (
-                <div className="pb-4 pl-5 space-y-3">
-                  {item.children.map((child) => (
-                    <Link
-                      key={child.name}
-                      to={child.path}
-                      onClick={() => setOpen(false)}
-                      className="
-              block
-              text-base
-              text-gray-600
-              hover:text-[#832a32]
+          {/* ================= MAIN MENU ITEM ================= */}
+          <Link
+            to={item.path}
+            onClick={() => {
+              if (!item.children) {
+                setOpen(false);
+              }
+            }}
+            className="
+              flex
+              w-full
+              items-center
+              justify-between
+              py-5
+              text-lg
+              font-medium
+              leading-none
+              hover:opacity-70
               transition
             "
-                    >
-                      {child.name}
-                    </Link>
-                  ))}
-                </div>
-              )}
-            </li>
-          ))}
+          >
+            <span>
+              {item.name}
+            </span>
 
-        </ul>
+            {/* Arrow / Plus */}
+            {item.children && (
+              <span
+                className="
+                  ml-4
+                  shrink-0
+                  text-sm
+                  font-normal
+                "
+              >
+                +
+              </span>
+            )}
+          </Link>
 
-      </nav>
+          {/* ================= SUB MENU ================= */}
+          {item.children && (
+            <div
+              className="
+                pb-5
+                pl-3
+                pr-2
+                space-y-3
+              "
+            >
+              {item.children.map((child) => (
+                <Link
+                  key={child.name}
+                  to={child.path}
+                  onClick={() => setOpen(false)}
+                  className="
+                    block
+                    py-1
+                    text-base
+                    font-normal
+                    leading-relaxed
+                    text-[#832a32]
+                    hover:opacity-70
+                    transition
+                  "
+                >
+                  {child.name}
+                </Link>
+              ))}
+            </div>
+          )}
+
+        </li>
+      ))}
+
+    </ul>
+  </div>
+
+    </nav>
 
       {/* ================= MOBILE MENU OVERLAY ================= */}
       {open && (
