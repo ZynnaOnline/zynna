@@ -82,24 +82,7 @@ const RSM = () => {
           }}
         />
 
-        {/* Dark Overlay */}
-        <div className="absolute inset-0 bg-black/55" />
-
-        {/* Gradient */}
-        <div className="absolute inset-0 bg-gradient-to-b from-black/10 via-black/20 to-black/65" />
-
-        {/* Banner Content */}
-        <div className="relative z-10 max-w-[900px] mx-auto px-6 text-center text-white">
-
-          <p className="uppercase tracking-[4px] text-[10px] sm:text-xs text-white/65">
-            Reteish Sharma Masterclass
-          </p>
-
-          <h1 className="font-serif font-normal text-[58px] sm:text-[75px] md:text-[90px] lg:text-[110px] leading-[0.95] mt-5">
-            RSM
-          </h1>
-
-        </div>
+       
 
       </section>
 

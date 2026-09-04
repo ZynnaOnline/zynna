@@ -617,30 +617,940 @@ const Portfolio = () => {
           </div>
         </section>
 
-        {/* =====================================================
-            FINAL CTA
-        ===================================================== */}
 
-        <section className="bg-white px-6 sm:px-8 lg:px-16 py-24 sm:py-28 lg:py-36">
-          <div className="max-w-[950px] mx-auto text-center">
-            <p className="uppercase tracking-[4px] text-[10px] sm:text-xs text-[#99928a]">
-              Let’s Work Together
-            </p>
+        {/* =========================================================
+        CLIENTS / RESIDENTIAL / CONTRACT / DEALERSHIP NETWORK
+        ADD THIS AS ONE SINGLE SECTION 
+        ========================================================= */}
 
-            <h2 className="font-serif text-[42px] sm:text-[54px] md:text-[64px] lg:text-[76px] leading-[1.02] text-[#292929] mt-6">
-              Bring your
-              <br />
-              <span className="italic">spaces to life.</span>
-            </h2>
+        
+        <section
+          className="
+    w-full
+    bg-[#f8f5ef]
+    border-y
+    border-black/[0.10]
+    px-6
+    sm:px-8
+    lg:px-16
+    py-20
+    sm:py-24
+    lg:py-32
+  "
+        >
+          <div className="max-w-[1350px] mx-auto">
 
-            <div className="w-14 h-px bg-[#7f7466] mx-auto mt-9 mb-8" />
+            {/* =====================================================
+        INTRO
+    ===================================================== */}
 
-            <p className="max-w-[700px] mx-auto text-[14px] sm:text-[15px] lg:text-[16px] leading-8 text-[#68625c]">
-              Partner with Zynna Projects to bring your spaces to life with
-              precision, performance, and premium design.
-            </p>
+            <div className="text-center max-w-[1000px] mx-auto mb-20 sm:mb-24 lg:mb-28">
+
+              <p
+                className="
+          uppercase
+          tracking-[4px]
+          text-[10px]
+          sm:text-xs
+          text-[#99928a]
+          mb-6
+        "
+              >
+                Our Portfolio & Network
+              </p>
+
+              <h2
+                className="
+          font-serif
+          text-[42px]
+          sm:text-[54px]
+          lg:text-[68px]
+          leading-[1.02]
+          text-[#292929]
+        "
+              >
+                A legacy of
+                <br />
+                <span className="italic">
+                  trust & excellence.
+                </span>
+              </h2>
+
+              <div className="w-14 h-px bg-[#7f7466] mx-auto mt-8 mb-8" />
+
+              <p
+                className="
+          text-[14px]
+          sm:text-[15px]
+          lg:text-[17px]
+          leading-8
+          text-[#55514d]
+          max-w-[900px]
+          mx-auto
+        "
+              >
+                From thoughtfully furnished residences to large-scale contract
+                projects, Zynna has built a diverse portfolio supported by a strong
+                pan-India dealership network. Our work brings together design,
+                craftsmanship, quality and dependable execution across every scale.
+              </p>
+
+            </div>
+
+
+            {/* =====================================================
+        RESIDENTIAL / CONTRACT / DEALERSHIP
+    ===================================================== */}
+
+            <div
+              className="
+        grid
+        grid-cols-1
+        md:grid-cols-3
+        border-t
+        border-l
+        border-black/[0.10]
+        mb-24
+        sm:mb-28
+        lg:mb-32
+      "
+            >
+
+              {/* RESIDENTIAL */}
+
+              <div
+                className="
+          bg-white
+          border-r
+          border-b
+          border-black/[0.10]
+          px-7
+          sm:px-9
+          lg:px-10
+          py-12
+          sm:py-14
+          lg:py-16
+          text-center
+        "
+              >
+
+                <p
+                  className="
+            uppercase
+            tracking-[3px]
+            text-[10px]
+            sm:text-xs
+            text-[#99928a]
+            mb-6
+          "
+                >
+                  Residential
+                </p>
+
+                <h3
+                  className="
+            font-serif
+            text-[34px]
+            sm:text-[40px]
+            lg:text-[46px]
+            leading-[1.05]
+            text-[#292929]
+            mb-7
+          "
+                >
+                  Refined
+                  <br />
+                  <span className="italic">
+                    living spaces.
+                  </span>
+                </h3>
+
+                <div className="w-10 h-px bg-[#7f7466] mx-auto mb-7" />
+
+                <p
+                  className="
+            text-[14px]
+            sm:text-[15px]
+            leading-7
+            text-[#66615c]
+          "
+                >
+                  Thoughtfully designed furnishing solutions for residences,
+                  combining refined materials, functionality and timeless
+                  craftsmanship for every home.
+                </p>
+
+              </div>
+
+
+              {/* CONTRACT */}
+
+              <div
+                className="
+          bg-[#f8f5ef]
+          border-r
+          border-b
+          border-black/[0.10]
+          px-7
+          sm:px-9
+          lg:px-10
+          py-12
+          sm:py-14
+          lg:py-16
+          text-center
+        "
+              >
+
+                <p
+                  className="
+            uppercase
+            tracking-[3px]
+            text-[10px]
+            sm:text-xs
+            text-[#99928a]
+            mb-6
+          "
+                >
+                  Contract
+                </p>
+
+                <h3
+                  className="
+            font-serif
+            text-[34px]
+            sm:text-[40px]
+            lg:text-[46px]
+            leading-[1.05]
+            text-[#292929]
+            mb-7
+          "
+                >
+                  Solutions
+                  <br />
+                  <span className="italic">
+                    built at scale.
+                  </span>
+                </h3>
+
+                <div className="w-10 h-px bg-[#7f7466] mx-auto mb-7" />
+
+                <p
+                  className="
+            text-[14px]
+            sm:text-[15px]
+            leading-7
+            text-[#66615c]
+          "
+                >
+                  End-to-end furnishing solutions for hospitality, healthcare,
+                  corporate, institutional and other large-format environments,
+                  delivered with precision and reliability.
+                </p>
+
+              </div>
+
+
+              {/* DEALERSHIP */}
+
+              <div
+                className="
+          bg-white
+          border-r
+          border-b
+          border-black/[0.10]
+          px-7
+          sm:px-9
+          lg:px-10
+          py-12
+          sm:py-14
+          lg:py-16
+          text-center
+        "
+              >
+
+                <p
+                  className="
+            uppercase
+            tracking-[3px]
+            text-[10px]
+            sm:text-xs
+            text-[#99928a]
+            mb-6
+          "
+                >
+                  Dealership Network
+                </p>
+
+                <h3
+                  className="
+            font-serif
+            text-[34px]
+            sm:text-[40px]
+            lg:text-[46px]
+            leading-[1.05]
+            text-[#292929]
+            mb-7
+          "
+                >
+                  170+
+                  <br />
+                  <span className="italic">
+                    dealerships.
+                  </span>
+                </h3>
+
+                <div className="w-10 h-px bg-[#7f7466] mx-auto mb-7" />
+
+                <p
+                  className="
+            text-[14px]
+            sm:text-[15px]
+            leading-7
+            text-[#66615c]
+          "
+                >
+                  A growing network of{" "}
+                  <strong>170+ dealerships across India and counting</strong>,
+                  bringing Zynna's products and furnishing expertise closer to
+                  customers and partners nationwide.
+                </p>
+
+              </div>
+
+            </div>
+
+
+            {/* =====================================================
+        CLIENTS INTRO
+    ===================================================== */}
+
+            <div
+              className="
+        text-center
+        max-w-[950px]
+        mx-auto
+        mb-16
+        sm:mb-20
+        lg:mb-24
+      "
+            >
+
+              <p
+                className="
+          uppercase
+          tracking-[4px]
+          text-[10px]
+          sm:text-xs
+          text-[#99928a]
+          mb-6
+        "
+              >
+                Our Clients
+              </p>
+
+              <h2
+                className="
+          font-serif
+          text-[42px]
+          sm:text-[52px]
+          lg:text-[64px]
+          leading-[1.03]
+          text-[#292929]
+        "
+              >
+                Trusted by
+                <br />
+                <span className="italic">
+                  leading names.
+                </span>
+              </h2>
+
+              <div className="w-14 h-px bg-[#7f7466] mx-auto mt-8 mb-8" />
+
+              <p
+                className="
+          text-[14px]
+          sm:text-[15px]
+          lg:text-[17px]
+          leading-8
+          text-[#55514d]
+          max-w-[850px]
+          mx-auto
+        "
+              >
+                Our diverse and prestigious clientele spans luxury hospitality,
+                diplomatic missions, financial institutions, educational
+                organisations, corporate groups, defence and other leading
+                institutions across India and overseas.
+              </p>
+
+            </div>
+
+
+            {/* =====================================================
+        CLIENT CATEGORIES
+        SCREENSHOT STYLE — CENTERED
+    ===================================================== */}
+
+            <div
+              className="
+        w-full
+        border-t
+        border-black/[0.10]
+      "
+            >
+
+              {/* =================================================
+          HOTELS - DELHI NCR
+      ================================================= */}
+
+              <div
+                className="
+          text-center
+          py-10
+          sm:py-12
+          lg:py-14
+          border-b
+          border-black/[0.10]
+        "
+              >
+
+                <h4
+                  className="
+            font-serif
+            text-[25px]
+            sm:text-[30px]
+            lg:text-[34px]
+            text-[#7f252d]
+            mb-4
+          "
+                >
+                  Hotels - Delhi NCR
+                </h4>
+
+                <p
+                  className="
+            max-w-[1200px]
+            mx-auto
+            text-[14px]
+            sm:text-[15px]
+            lg:text-[17px]
+            leading-8
+            text-[#222]
+          "
+                >
+                  Our patrons in this region include The Maurya Sheraton, Westin
+                  Hotels & Resorts, The Grand Hyatt, Hotel Seven Seas, The Ramada,
+                  The Surya, Hotel Shangri-la, The Leela, Le Meridien, The Taj,
+                  The Radisson Blu, The Oberoi, The Aman, and Crowne Plaza.
+                </p>
+
+              </div>
+
+
+              {/* =================================================
+          HOTELS - PAN INDIA
+      ================================================= */}
+
+              <div
+                className="
+          text-center
+          py-10
+          sm:py-12
+          lg:py-14
+          border-b
+          border-black/[0.10]
+        "
+              >
+
+                <h4
+                  className="
+            font-serif
+            text-[25px]
+            sm:text-[30px]
+            lg:text-[34px]
+            text-[#7f252d]
+            mb-4
+          "
+                >
+                  Hotels - Pan India
+                </h4>
+
+                <p
+                  className="
+            max-w-[1200px]
+            mx-auto
+            text-[14px]
+            sm:text-[15px]
+            lg:text-[17px]
+            leading-8
+            text-[#222]
+          "
+                >
+                  Across the country, we serve Soho House (Mumbai), The Hyatt
+                  (Mumbai), The Ramayana (Varanasi), The Astor (Goa), Hotel KC
+                  Grand (Jammu), Hotel Hans (Bokaro), The Park (Jammu), and
+                  James Rosina (Chandigarh).
+                </p>
+
+              </div>
+
+
+              {/* =================================================
+          HOTELS - OVERSEAS
+      ================================================= */}
+
+              <div
+                className="
+          text-center
+          py-10
+          sm:py-12
+          lg:py-14
+          border-b
+          border-black/[0.10]
+        "
+              >
+
+                <h4
+                  className="
+            font-serif
+            text-[25px]
+            sm:text-[30px]
+            lg:text-[34px]
+            text-[#7f252d]
+            mb-4
+          "
+                >
+                  Hotels - Overseas
+                </h4>
+
+                <p
+                  className="
+            max-w-[1200px]
+            mx-auto
+            text-[14px]
+            sm:text-[15px]
+            lg:text-[17px]
+            leading-8
+            text-[#222]
+          "
+                >
+                  Our international footprint features The Kingsbury (Colombo),
+                  Sun Tan Resorts (Bentota), The Soaltee Crown Plaza (Kathmandu),
+                  Centara Ceysands Resort (Bentota), Casino Bellagio (Colombo),
+                  Cinnamon Grand (Colombo), The Quality Inn (USA), The Park
+                  (Kathmandu), and The Radisson (Kathmandu).
+                </p>
+
+              </div>
+
+
+              {/* =================================================
+          CLUBS & CULTURAL CENTERS
+      ================================================= */}
+
+              <div
+                className="
+          text-center
+          py-10
+          sm:py-12
+          lg:py-14
+          border-b
+          border-black/[0.10]
+        "
+              >
+
+                <h4
+                  className="
+            font-serif
+            text-[25px]
+            sm:text-[30px]
+            lg:text-[34px]
+            text-[#7f252d]
+            mb-4
+          "
+                >
+                  Clubs & Cultural Centers
+                </h4>
+
+                <p
+                  className="
+            max-w-[1200px]
+            mx-auto
+            text-[14px]
+            sm:text-[15px]
+            lg:text-[17px]
+            leading-8
+            text-[#222]
+          "
+                >
+                  Our premier social and cultural patrons include the India Habitat
+                  Center, Delhi Gymkhana, Chelmsford Club of India, The DLF City
+                  Club Gurgaon, Qutab Golf Course Club, and the National Sports
+                  Club of India (NSCI).
+                </p>
+
+              </div>
+
+
+              {/* =================================================
+          BANKS
+      ================================================= */}
+
+              <div
+                className="
+          text-center
+          py-10
+          sm:py-12
+          lg:py-14
+          border-b
+          border-black/[0.10]
+        "
+              >
+
+                <h4
+                  className="
+            font-serif
+            text-[25px]
+            sm:text-[30px]
+            lg:text-[34px]
+            text-[#7f252d]
+            mb-4
+          "
+                >
+                  Banks and Financial Institutions
+                </h4>
+
+                <p
+                  className="
+            max-w-[1200px]
+            mx-auto
+            text-[14px]
+            sm:text-[15px]
+            lg:text-[17px]
+            leading-8
+            text-[#222]
+          "
+                >
+                  In the financial sector, we serve leading organizations such as
+                  American Express Bank and Jammu & Kashmir Bank.
+                </p>
+
+              </div>
+
+
+              {/* =================================================
+          EMBASSIES & CONSULATES
+      ================================================= */}
+
+              <div
+                className="
+          text-center
+          py-10
+          sm:py-12
+          lg:py-14
+          border-b
+          border-black/[0.10]
+        "
+              >
+
+                <h4
+                  className="
+            font-serif
+            text-[25px]
+            sm:text-[30px]
+            lg:text-[34px]
+            text-[#7f252d]
+            mb-4
+          "
+                >
+                  Embassies & Consulates
+                </h4>
+
+                <p
+                  className="
+            max-w-[1200px]
+            mx-auto
+            text-[14px]
+            sm:text-[15px]
+            lg:text-[17px]
+            leading-8
+            text-[#222]
+          "
+                >
+                  Our diplomatic clientele features key international bodies
+                  including The Egypt Embassy, The Embassy of Saudi Arabia,
+                  The Iraq Embassy, The Canadian High Commission, The American
+                  Embassy, The Botswana High Commission, The Namibia High
+                  Commission, and The Embassy of South Africa.
+                </p>
+
+              </div>
+
+
+              {/* =================================================
+          DEFENSE
+      ================================================= */}
+
+              <div
+                className="
+          text-center
+          py-10
+          sm:py-12
+          lg:py-14
+          border-b
+          border-black/[0.10]
+        "
+              >
+
+                <h4
+                  className="
+            font-serif
+            text-[25px]
+            sm:text-[30px]
+            lg:text-[34px]
+            text-[#7f252d]
+            mb-4
+          "
+                >
+                  Defense
+                </h4>
+
+                <p
+                  className="
+            max-w-[1200px]
+            mx-auto
+            text-[14px]
+            sm:text-[15px]
+            lg:text-[17px]
+            leading-8
+            text-[#222]
+          "
+                >
+                  We are honored to serve The <strong>Indian Army</strong> as part
+                  of our esteemed patrons.
+                </p>
+
+              </div>
+
+
+              {/* =================================================
+          SCHOOLS
+      ================================================= */}
+
+              <div
+                className="
+          text-center
+          py-10
+          sm:py-12
+          lg:py-14
+          border-b
+          border-black/[0.10]
+        "
+              >
+
+                <h4
+                  className="
+            font-serif
+            text-[25px]
+            sm:text-[30px]
+            lg:text-[34px]
+            text-[#7f252d]
+            mb-4
+          "
+                >
+                  Schools & Educational Institutions
+                </h4>
+
+                <p
+                  className="
+            max-w-[1200px]
+            mx-auto
+            text-[14px]
+            sm:text-[15px]
+            lg:text-[17px]
+            leading-8
+            text-[#222]
+          "
+                >
+                  In education, we partner with prestigious institutions such as
+                  Convent of Jesus & Mary, Delhi Public School, and The Springdales
+                  School.
+                </p>
+
+              </div>
+
+
+              {/* =================================================
+          CORPORATE GROUPS
+      ================================================= */}
+
+              <div
+                className="
+          text-center
+          py-10
+          sm:py-12
+          lg:py-14
+          border-b
+          border-black/[0.10]
+        "
+              >
+
+                <h4
+                  className="
+            font-serif
+            text-[25px]
+            sm:text-[30px]
+            lg:text-[34px]
+            text-[#7f252d]
+            mb-4
+          "
+                >
+                  Corporate Groups
+                </h4>
+
+                <p
+                  className="
+            max-w-[1200px]
+            mx-auto
+            text-[14px]
+            sm:text-[15px]
+            lg:text-[17px]
+            leading-8
+            text-[#222]
+          "
+                >
+                  Our corporate portfolio includes industry leaders like The PVR -
+                  INOX, Modi Rubber, Aditya Birla Group, Sonalika Tractors, The
+                  Vatika Group, and Elan Builders.
+                </p>
+
+              </div>
+
+            </div>
+
+
+            {/* =====================================================
+        CLIENT LOGOS
+        USES YOUR EXISTING projectLogos ARRAY
+    ===================================================== */}
+
+            <div className="mt-20 sm:mt-24 lg:mt-28">
+
+              <div className="text-center mb-10 sm:mb-12">
+
+                <p
+                  className="
+            uppercase
+            tracking-[3px]
+            text-[10px]
+            sm:text-xs
+            text-[#99928a]
+          "
+                >
+                  Selected Client Logos
+                </p>
+
+              </div>
+
+              <div
+                className="
+          grid
+          grid-cols-2
+          sm:grid-cols-3
+          md:grid-cols-4
+          lg:grid-cols-5
+          border-t
+          border-l
+          border-black/[0.08]
+        "
+              >
+
+                {projectLogos.map((logo, index) => (
+                  <div
+                    key={index}
+                    className="
+              h-[120px]
+              sm:h-[140px]
+              md:h-[155px]
+              flex
+              items-center
+              justify-center
+              p-5
+              sm:p-7
+              bg-white
+              border-r
+              border-b
+              border-black/[0.08]
+            "
+                  >
+
+                    <img
+                      src={logo}
+                      alt={`Zynna client ${index + 1}`}
+                      className="
+                w-full
+                max-w-[145px]
+                sm:max-w-[165px]
+                md:max-w-[180px]
+                max-h-[75px]
+                object-contain
+                grayscale
+                opacity-65
+              "
+                    />
+
+                  </div>
+                ))}
+
+              </div>
+
+            </div>
+
+
+            {/* =====================================================
+        CLOSING STATEMENT
+    ===================================================== */}
+
+            <div
+              className="
+        text-center
+        max-w-[1050px]
+        mx-auto
+        mt-20
+        sm:mt-24
+        lg:mt-28
+        pt-12
+        sm:pt-16
+        border-t
+        border-black/[0.10]
+      "
+            >
+
+              <p
+                className="
+          text-[14px]
+          sm:text-[16px]
+          lg:text-[18px]
+          leading-8
+          text-[#55514d]
+        "
+              >
+                With a diverse and prestigious client base spanning luxury
+                hospitality, diplomatic missions, top-tier corporate houses, and
+                key public institutions, we take immense pride in consistently
+                delivering exceptional quality and service. Our long-standing
+                relationships across these sectors stand as a testament to our
+                commitment to excellence, reliability, and industry-leading
+                standards.
+              </p>
+
+            </div>
+
           </div>
         </section>
+
+
       </section>
     </main>
   );
