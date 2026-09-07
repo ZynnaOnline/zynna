@@ -16,15 +16,14 @@ import Portfolio from "./website/home/zynnaofferings/Protfolio"
 import Curtains from "./website/home/zynnaofferings/Curtains";
 import Textiles from "./website/home/zynnaofferings/Textiles";
 import Home from "./website/home/zynnaofferings/Home";
-import Career from "./website/Career";
-import Apply from "./component/Apply";
+
 import Journey from "./website/Journey";
 import Vision from "./website/Vision/";
 import Leadership from "./website/Leadership"
 import Bespokes from "./website/Bespokes";
 import Commercial from "./website/Commercial";
-import Consultancy from "./website/Consultancy"
 import Whatsapp from "./component/Whatsapp";
+
 import  RSD from "./website/RSD"
 import RSM from "./website/RSM"
 
@@ -58,9 +57,6 @@ const AppContent = () => {
             <Route path="/textiles" element={<Textiles />} />
             <Route path="/home" element={<Home />} />
             <Route path="/portfolio" element={<Portfolio />} />
-            <Route path="/rsd" element={<RSD />} />
-            <Route path="/career" element={<Career />} />
-            <Route path="/apply" element={<Apply />} />
             <Route path="/journey" element={<Journey />} />
             <Route path="/leadership" element={<Leadership  />} />
             <Route path="/vision" element={<Vision  />} />
@@ -68,7 +64,6 @@ const AppContent = () => {
             <Route path="/blogs" element={<Blogs  />} />
             <Route path="/bespokes" element={<Bespokes  />} />
             <Route path="/commercial" element={<Commercial  />} />
-            <Route path="/consultancy" element={<Consultancy  />} />
               <Route path="/consultancy/rsm" element={<RSM  />} />
                 <Route path="/consultancy/rsd" element={<RSD  />} />
            

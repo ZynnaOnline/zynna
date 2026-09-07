@@ -37,7 +37,6 @@ const Header = () => {
 
     {
       name: "Consultancy",
-      path: "/consultancy",
       children: [
         { name: "RSM", path: "/consultancy/rsm" },
         { name: "RSD", path: "/consultancy/rsd" },

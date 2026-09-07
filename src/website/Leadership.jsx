@@ -1,4 +1,11 @@
 import React, { useState } from "react";
+import {
+  ArrowDownRight,
+  ArrowUpRight,
+  Plus,
+  Minus,
+  MoveUpRight,
+} from "lucide-react";
 
 const Leadership = () => {
   const [expandedCard, setExpandedCard] = useState(null);
@@ -11,40 +18,75 @@ const Leadership = () => {
 
   const leaders = [
     {
-      image:
-        "https://res.cloudinary.com/pvxnpawn/image/upload/v1787641017/New_Zynna_Brochure_2_page-0004_wzagvk.jpg",
       number: "01",
       name: "RETEISH SHARMA",
       firstName: "Reteish",
-      role: "Principal Designer",
-      discipline: "DESIGN • VISION • CULTURE",
+      lastName: "Sharma",
+      role: "Founder | Principal Designer | Mentor",
+      shortRole: "Founder / Principal Designer / Mentor",
+      discipline: "DESIGN • BUSINESS • LEGACY",
       keyword: "VISION",
-      description:
-        "During my brief design studies at NID, I visualized a platform where I could bring to my clients, the best that the world offers, integrated with Indian aesthetics, purity and culture. It is the perfect time to give the Indian customer the best in terms of taste and sensibilities. And what could be better than choosing window treatment as a platform to do so. After all, it is our home, where the heart sows the seeds of a perfect life.",
-    },
-    {
       image:
-        "https://res.cloudinary.com/pvxnpawn/image/upload/v1787641017/New_Zynna_Brochure_2_page-0005_qigg8f.jpg",
+        "https://res.cloudinary.com/pvxnpawn/image/upload/v1787641017/New_Zynna_Brochure_2_page-0004_wzagvk.jpg",
+
+      intro:
+        "Designing a legacy where creativity, entrepreneurship and mentorship come together.",
+
+      description:
+        "As an NID Alumnus, designer, entrepreneur, and mentor, my journey is rooted in a legacy that began with Deepak Furnishings in 1970. Carrying this heritage forward, I established Zynna with a vision to create a modern, design-led brand specialising in customised luxury window treatments and furnishings. Over the years, my experience in building and growing businesses has also led me towards mentoring and consultancy. Through my specialised programs, including RSM and RSD, I work with individuals, entrepreneurs, and businesses to help them gain clarity, build stronger systems, develop their brands, and transform ideas into sustainable growth. My approach combines design thinking, business experience, practical execution, and mentorship—helping people not only build successful businesses but also create meaningful and lasting legacies. From carrying forward a legacy to creating new opportunities, my journey continues to be about design, business, growth, and empowering others to build their own success stories.",
+
+      quote:
+        "From carrying forward a legacy to creating new opportunities, the journey continues to be about design, business, growth and empowering others.",
+
+      expertise: ["Design Thinking", "Entrepreneurship", "Mentorship"],
+    },
+
+    {
       number: "02",
       name: "RISHABH SHARMA",
       firstName: "Rishabh",
+      lastName: "Sharma",
       role: "Director of Operations",
+      shortRole: "Director / Operations",
       discipline: "STRATEGY • OPERATIONS • EXPERIENCE",
       keyword: "EXECUTION",
-      description:
-        "As the CEO of Zynna, I'm honored to lead our team in providing top-notch designer window dressing solutions and home furnishing fabrics through our extensive dealership network. At Zynna we are passionate about transforming spaces into stunning showcases of style and elegance. Our commitment to quality, innovation, and exceptional customer service drives everything we do. We take pride in exceeding our clients' expectations and setting new benchmarks in the industry. With Zynna, you are not just getting products; you're getting a partner dedicated to enhancing your living spaces.",
-    },
-    {
       image:
-        "https://res.cloudinary.com/pvxnpawn/image/upload/v1788336723/WhatsApp_Image_2026-09-02_at_13.06.34.jpg",
+        "https://res.cloudinary.com/pvxnpawn/image/upload/v1787641017/New_Zynna_Brochure_2_page-0005_qigg8f.jpg",
+
+      intro:
+        "Transforming operational complexity into seamless experiences across the Zynna ecosystem.",
+
+      description:
+        "As the Director of Operations at Zynna, I am responsible for driving operational excellence and ensuring the seamless delivery of our luxury window treatments, designer curtains, window dressing solutions, and premium home furnishing fabrics across our extensive dealership network. At Zynna, our vision is to transform interiors into sophisticated spaces through exceptional design, quality craftsmanship, and innovative furnishing solutions. My focus is on strengthening our operations, supporting our dealership network, and ensuring that every part of the customer journey reflects the quality and standards associated with Zynna. From coordination and execution to consistency and service, I work towards creating efficient systems that enable our teams and partners to deliver exceptional experiences.",
+
+      quote:
+        "Operational excellence is about creating consistency, clarity and confidence at every stage of the journey.",
+
+      expertise: ["Operations", "Network", "Execution"],
+    },
+
+    {
       number: "03",
       name: "MEHUL SHARMA",
       firstName: "Mehul",
-      role: "Chief Operating Officer",
+      lastName: "Sharma",
+      role: "Chief Operating Officer | Zynna",
+      shortRole: "Chief Operating Officer",
       discipline: "SYSTEMS • PROCESS • GROWTH",
       keyword: "MOMENTUM",
+      image:
+        "https://res.cloudinary.com/pvxnpawn/image/upload/v1788336723/WhatsApp_Image_2026-09-02_at_13.06.34.jpg",
+
+      intro:
+        "Building the systems, processes and operational momentum that move Zynna forward.",
+
       description:
-        "Driving operational excellence, strategic execution and sustainable growth through strong systems, efficient processes and effective leadership.",
+        "At Zynna, we believe that every space has its own personality, and every window presents an opportunity to create something exceptional. As the Chief Operating Officer, my focus is to ensure that this philosophy is carried through every stage of our journey—from understanding a client's requirement to design, customization, fabrication and final installation. As we continue to grow across residential, hospitality, corporate and international markets, my vision is to build strong and efficient systems while preserving the craftsmanship and personalised approach that have always been at the heart of Zynna. For me, operational excellence is about more than managing processes. It is about ensuring that every idea is executed with precision, every detail is considered, and every client experiences the passion, quality and craftsmanship that define Zynna. At Zynna, we don't simply dress windows—we help create beautiful spaces, one customised solution at a time.",
+
+      quote:
+        "We don't simply dress windows—we help create beautiful spaces, one customised solution at a time.",
+
+      expertise: ["Systems", "Process", "Growth"],
     },
   ];
 
@@ -59,78 +101,64 @@ const Leadership = () => {
           HERO
       ========================================================= */}
 
-      <section className="relative min-h-[72vh] md:min-h-[82vh] overflow-hidden bg-[#211718]">
+      <section className="relative min-h-[680px] h-[88vh] max-h-[980px] overflow-hidden bg-[#211718]">
 
-        <picture className="absolute inset-0 block h-full w-full">
+        <picture className="absolute inset-0 h-full w-full">
           <source media="(max-width: 768px)" srcSet={mobileBanner} />
 
           <img
             src={desktopBanner}
             alt="Zynna Leadership"
-            className="
-              block
-              h-full
-              w-full
-              object-cover
-              object-center
-            "
+            className="h-full w-full object-cover object-center"
           />
         </picture>
 
-        {/* Overlay */}
-        <div className="absolute inset-0 bg-black/50" />
+        {/* Cinematic overlays */}
+        <div className="absolute inset-0 bg-black/45" />
 
-        <div className="absolute inset-0 bg-gradient-to-b from-black/10 via-black/20 to-black/70" />
+        <div className="absolute inset-0 bg-gradient-to-b from-black/10 via-transparent to-black/75" />
 
-        {/* Hero content */}
-        <div className="relative z-10 flex min-h-[72vh] md:min-h-[82vh] items-center">
+        <div className="absolute inset-0 bg-gradient-to-r from-black/35 via-transparent to-transparent" />
 
-          <div className="mx-auto w-full max-w-[1500px] px-6 sm:px-10 md:px-16 lg:px-20">
+        {/* Hero Content */}
+        <div className="relative z-10 flex h-full items-end">
+
+          <div className="mx-auto w-full max-w-[1600px] px-6 pb-20 sm:px-10 sm:pb-24 md:px-16 md:pb-28 lg:px-20 xl:px-24">
 
             <div className="max-w-[1100px]">
 
               {/* Eyebrow */}
-              <div className="mb-7 flex items-center gap-4 md:mb-9">
+              <div className="mb-7 flex items-center gap-4 md:mb-10">
 
-                <span className="h-px w-10 bg-[#d6b7a5] md:w-14" />
+                <span className="h-px w-10 bg-[#d6b7a5] md:w-16" />
 
-                <p className="text-[9px] uppercase tracking-[0.35em] text-white/80 sm:text-[10px] md:text-xs">
+                <span className="text-[9px] uppercase tracking-[0.38em] text-white/75 sm:text-[10px] md:text-xs">
                   The people behind the vision
-                </p>
+                </span>
 
               </div>
 
-              {/* Main heading */}
+              {/* Heading */}
               <h1
                 className="
                   font-serif
-                  text-[58px]
+                  text-[62px]
                   font-normal
-                  leading-[0.9]
-                  tracking-[-0.045em]
+                  leading-[0.82]
+                  tracking-[-0.055em]
                   text-white
-                  sm:text-[78px]
-                  md:text-[105px]
-                  lg:text-[135px]
-                  xl:text-[155px]
+                  sm:text-[82px]
+                  md:text-[110px]
+                  lg:text-[140px]
+                  xl:text-[165px]
                 "
               >
                 Leadership
               </h1>
 
-              {/* Hero bottom content */}
-              <div className="mt-9 max-w-[700px] md:mt-12">
+              <div className="mt-8 flex flex-col gap-8 sm:mt-10 md:flex-row md:items-end md:justify-between">
 
-                <p
-                  className="
-                    text-base
-                    font-light
-                    leading-[1.7]
-                    text-white/85
-                    sm:text-lg
-                    md:text-xl
-                  "
-                >
+                <p className="max-w-[650px] text-[15px] font-light leading-[1.8] text-white/80 sm:text-lg md:text-xl">
                   Where design meets direction.
                   <br />
                   Where ideas become systems,
@@ -146,16 +174,16 @@ const Leadership = () => {
 
         </div>
 
-        {/* Bottom metadata */}
-        <div className="absolute bottom-6 left-6 right-6 md:bottom-8 md:left-10 md:right-10 lg:left-20 lg:right-20">
+        {/* Hero Footer */}
+        <div className="absolute bottom-6 left-6 right-6 z-20 sm:left-10 sm:right-10 md:bottom-8 md:left-16 md:right-16 lg:left-20 lg:right-20">
 
           <div className="flex items-end justify-between border-t border-white/20 pt-4">
 
-            <span className="text-[8px] uppercase tracking-[0.3em] text-white/50 sm:text-[9px]">
+            <span className="text-[8px] uppercase tracking-[0.32em] text-white/50 sm:text-[9px]">
               ZYNNA / LEADERSHIP
             </span>
 
-            <span className="text-[8px] uppercase tracking-[0.3em] text-white/50 sm:text-[9px]">
+            <span className="text-right text-[8px] uppercase tracking-[0.32em] text-white/50 sm:text-[9px]">
               EST. DESIGN • INDIA
             </span>
 
@@ -167,19 +195,18 @@ const Leadership = () => {
 
 
       {/* =========================================================
-          INTRODUCTION
+          INTRO
       ========================================================= */}
 
       <section className="border-b border-black/10 bg-[#f8f5ef]">
 
-        <div className="mx-auto max-w-[1500px] px-6 py-20 sm:px-10 sm:py-24 md:px-16 md:py-32 lg:px-20 lg:py-36">
+        <div className="mx-auto max-w-[1600px] px-6 py-20 sm:px-10 sm:py-24 md:px-16 md:py-32 lg:px-20 lg:py-36 xl:px-24">
 
           <div className="grid gap-12 lg:grid-cols-[220px_minmax(0,1fr)] lg:gap-20">
 
-            {/* Section label */}
             <div>
 
-              <span className="text-[9px] uppercase tracking-[0.32em] text-[#6f232a] sm:text-[10px]">
+              <span className="text-[9px] uppercase tracking-[0.34em] text-[#6f232a] sm:text-[10px]">
                 01 / Philosophy
               </span>
 
@@ -187,32 +214,30 @@ const Leadership = () => {
 
             </div>
 
-            {/* Main statement */}
-            <div className="max-w-[1000px]">
+            <div className="max-w-[1100px]">
 
               <h2
                 className="
                   font-serif
-                  text-[37px]
+                  text-[38px]
                   font-normal
-                  leading-[1.08]
-                  tracking-[-0.025em]
+                  leading-[1.06]
+                  tracking-[-0.035em]
                   text-[#6f232a]
-                  sm:text-[45px]
-                  md:text-[57px]
-                  lg:text-[68px]
+                  sm:text-[28px]
+                  md:text-[30px]
+                  lg:text-[36px]
+                  xl:text-[42px]
                 "
               >
-                Great spaces are not created by products alone. They are
-                shaped by{" "}
-                <span className="italic">
-                  people, perspective and purpose.
-                </span>
+                Great spaces are not created by products alone.
+                They are shaped by{" "}
+                <span className="italic">people, perspective and purpose.</span>
               </h2>
 
-              <div className="mt-10 max-w-[700px] md:mt-12">
+              <div className="mt-10 flex flex-col gap-10 md:mt-14 md:flex-row md:items-start md:justify-between">
 
-                <p className="text-[14px] leading-[1.85] text-[#5c5c5c] sm:text-[15px] md:text-[16px]">
+                <p className="max-w-[720px] text-[14px] leading-[1.9] text-[#5c5c5c] sm:text-[15px] md:text-[16px]">
                   At Zynna, leadership is more than a title. It is the
                   discipline of turning a point of view into a shared
                   direction — combining design intelligence, operational
@@ -232,18 +257,18 @@ const Leadership = () => {
 
 
       {/* =========================================================
-          LEADERSHIP HEADER
+          LEADERSHIP INTRO
       ========================================================= */}
 
       <section className="bg-white">
 
-        <div className="mx-auto max-w-[1500px] px-6 py-20 sm:px-10 sm:py-24 md:px-16 md:py-32 lg:px-20">
+        <div className="mx-auto max-w-[1600px] px-6 py-20 sm:px-10 sm:py-24 md:px-16 md:py-28 lg:px-20 lg:py-32 xl:px-24">
 
-          <div className="grid gap-10 lg:grid-cols-[1fr_400px] lg:items-end lg:gap-20">
+          <div className="grid gap-10 lg:grid-cols-[1fr_430px] lg:items-end lg:gap-20">
 
             <div>
 
-              <span className="text-[9px] uppercase tracking-[0.32em] text-[#6f232a] sm:text-[10px]">
+              <span className="text-[9px] uppercase tracking-[0.34em] text-[#6f232a] sm:text-[10px]">
                 02 / The Leadership
               </span>
 
@@ -251,14 +276,15 @@ const Leadership = () => {
                 className="
                   mt-6
                   font-serif
-                  text-[50px]
+                  text-[52px]
                   font-normal
-                  leading-[0.92]
-                  tracking-[-0.04em]
+                  leading-[0.86]
+                  tracking-[-0.05em]
                   text-[#6f232a]
-                  sm:text-[62px]
-                  md:text-[78px]
-                  lg:text-[94px]
+                  sm:text-[55px]
+                  md:text-[62px]
+                  lg:text-[80px]
+                  xl:text-95px]
                 "
               >
                 Minds behind
@@ -268,10 +294,17 @@ const Leadership = () => {
 
             </div>
 
-            <p className="max-w-[390px] text-[14px] leading-[1.85] text-[#666] md:text-[15px]">
-              A multidisciplinary leadership team connecting creative
-              direction, business intelligence and operational excellence.
-            </p>
+            <div>
+
+              <div className="mb-5 h-px w-12 bg-[#6f232a]" />
+
+              <p className="max-w-[410px] text-[14px] leading-[1.9] text-[#666] md:text-[15px]">
+                A multidisciplinary leadership team connecting creative
+                direction, business intelligence, operational excellence,
+                craftsmanship and the ambition to build something lasting.
+              </p>
+
+            </div>
 
           </div>
 
@@ -281,12 +314,12 @@ const Leadership = () => {
 
 
       {/* =========================================================
-          LEADERSHIP PROFILES
+          LEADERS
       ========================================================= */}
 
       <section className="border-t border-black/10 bg-white">
 
-        <div className="mx-auto max-w-[1500px]">
+        <div className="mx-auto max-w-[1600px]">
 
           {leaders.map((leader, index) => {
 
@@ -295,238 +328,294 @@ const Leadership = () => {
             return (
               <article
                 key={leader.name}
-                className="
-                  grid
-                  border-b
-                  border-black/10
-                  lg:min-h-[720px]
-                  lg:grid-cols-2
-                "
+                className="group border-b border-black/10"
               >
 
-                {/* =================================================
-                    IMAGE
-                ================================================= */}
-
                 <div
                   className={`
-                    relative
-                    min-h-[500px]
-                    overflow-hidden
-                    bg-[#eee8df]
-                    sm:min-h-[600px]
-                    lg:min-h-[720px]
-                    ${index % 2 !== 0 ? "lg:order-2" : ""}
+                    grid
+                    lg:grid-cols-2
+                    ${index % 2 !== 0 ? "lg:[&>*:first-child]:order-2" : ""}
                   `}
                 >
 
-                  <img
-                    src={leader.image}
-                    alt={leader.name}
-                    className="
-                      absolute
-                      inset-0
-                      h-full
-                      w-full
-                      object-cover
-                      object-center
-                      transition-transform
-                      duration-1000
-                      ease-out
-                      hover:scale-[1.035]
-                    "
-                  />
+                  {/* =================================================
+                      IMAGE PANEL
+                  ================================================= */}
 
-                  {/* Subtle overlay */}
-                  <div className="absolute inset-0 bg-gradient-to-t from-black/45 via-transparent to-black/5" />
+                  <div className="relative min-h-[520px] overflow-hidden bg-[#e9e2d9] sm:min-h-[620px] lg:min-h-[760px]">
 
-                  {/* Number */}
-                  <div className="absolute left-6 top-6 sm:left-9 sm:top-9 md:left-12 md:top-12">
+                    <img
+                      src={leader.image}
+                      alt={leader.name}
+                      loading={index === 0 ? "eager" : "lazy"}
+                      className="
+                        absolute
+                        inset-0
+                        h-full
+                        w-full
+                        object-cover
+                        object-center
+                        transition-transform
+                        duration-[1400ms]
+                        ease-out
+                        group-hover:scale-[1.035]
+                      "
+                    />
 
-                    <span className="font-serif text-5xl font-normal text-white/90 sm:text-6xl md:text-7xl">
-                      {leader.number}
-                    </span>
+                    {/* Image overlays */}
+                    <div className="absolute inset-0 bg-gradient-to-t from-black/65 via-black/5 to-black/10" />
 
-                  </div>
+                    <div className="absolute inset-0 bg-gradient-to-r from-black/15 to-transparent" />
 
-                  {/* Bottom metadata */}
-                  <div className="absolute bottom-6 left-6 right-6 sm:bottom-9 sm:left-9 sm:right-9 md:bottom-12 md:left-12 md:right-12">
+                    {/* Number */}
+                    <div className="absolute left-6 top-6 sm:left-9 sm:top-9 md:left-12 md:top-12">
 
-                    <div className="flex items-end justify-between gap-6 border-t border-white/25 pt-4">
-
-                      <span className="max-w-[250px] text-[8px] uppercase tracking-[0.25em] text-white/85 sm:text-[9px]">
-                        {leader.discipline}
+                      <span className="font-serif text-[70px] font-normal leading-none tracking-[-0.05em] text-white/90 sm:text-[85px] md:text-[100px]">
+                        {leader.number}
                       </span>
 
-                      <span className="text-[8px] uppercase tracking-[0.25em] text-white/60 sm:text-[9px]">
-                        {leader.number} / 03
-                      </span>
+                    </div>
+
+                    {/* Top right */}
+                    <div className="absolute right-6 top-7 sm:right-9 sm:top-10 md:right-12">
+
+                      <div className="flex h-10 w-10 items-center justify-center rounded-full border border-white/30 text-white">
+
+                        <ArrowUpRight
+                          size={16}
+                          strokeWidth={1}
+                        />
+
+                      </div>
+
+                    </div>
+
+                    {/* Image bottom information */}
+                    <div className="absolute bottom-7 left-6 right-6 sm:bottom-9 sm:left-9 sm:right-9 md:bottom-12 md:left-12 md:right-12">
+
+                      <div className="flex items-end justify-between gap-5 border-t border-white/25 pt-4">
+
+                        <div>
+
+                          <span className="block text-[8px] uppercase tracking-[0.28em] text-white/60 sm:text-[9px]">
+                            Discipline
+                          </span>
+
+                          <span className="mt-2 block max-w-[270px] text-[8px] uppercase tracking-[0.23em] text-white/90 sm:text-[9px]">
+                            {leader.discipline}
+                          </span>
+
+                        </div>
+
+                        <span className="text-[8px] uppercase tracking-[0.28em] text-white/55 sm:text-[9px]">
+                          {leader.number} / 03
+                        </span>
+
+                      </div>
 
                     </div>
 
                   </div>
 
-                </div>
+
+                  {/* =================================================
+                      CONTENT PANEL
+                  ================================================= */}
+
+                  <div className="flex items-center bg-white">
+
+                    <div className="w-full px-7 py-16 sm:px-10 sm:py-20 md:px-14 md:py-24 lg:px-16 xl:px-20 2xl:px-24">
+
+                      {/* Metadata */}
+                      <div className="mb-12 flex items-center justify-between border-b border-black/10 pb-5 sm:mb-14">
+
+                        <span className="text-[8px] uppercase tracking-[0.3em] text-[#999] sm:text-[9px]">
+                          Executive Profile
+                        </span>
+
+                        <span className="text-[8px] uppercase tracking-[0.3em] text-[#6f232a] sm:text-[9px]">
+                          {leader.keyword}
+                        </span>
+
+                      </div>
 
 
-                {/* =================================================
-                    CONTENT
-                ================================================= */}
+                      {/* Name */}
+                      <div>
 
-                <div
-                  className={`
-                    flex
-                    items-center
-                    bg-white
-                    ${index % 2 !== 0 ? "lg:order-1" : ""}
-                  `}
-                >
-
-                  <div className="w-full px-7 py-14 sm:px-10 sm:py-16 md:px-14 md:py-20 lg:px-16 xl:px-20">
-
-                    {/* Header metadata */}
-
-                    <div className="mb-12 flex items-center justify-between border-b border-black/10 pb-5">
-
-                      <span className="text-[8px] uppercase tracking-[0.3em] text-[#999] sm:text-[9px]">
-                        Executive Profile
-                      </span>
-
-                      <span className="text-[8px] uppercase tracking-[0.3em] text-[#6f232a] sm:text-[9px]">
-                        {leader.keyword}
-                      </span>
-
-                    </div>
-
-
-                    {/* Name */}
-
-                    <div>
-
-                      <h3
-                        className="
-                          font-serif
-                          text-[46px]
-                          font-normal
-                          leading-[0.9]
-                          tracking-[-0.04em]
-                          text-[#6f232a]
-                          sm:text-[55px]
-                          md:text-[64px]
-                          lg:text-[70px]
-                        "
-                      >
-                        {leader.firstName}
-                      </h3>
-
-                      <p
-                        className="
-                          mt-2
-                          font-serif
-                          text-[22px]
-                          italic
-                          leading-none
-                          text-[#6f232a]/55
-                          sm:text-[26px]
-                          md:text-[29px]
-                        "
-                      >
-                        {leader.name
-                          .replace(leader.firstName, "")
-                          .trim()}
-                      </p>
-
-                    </div>
-
-
-                    {/* Role */}
-
-                    <div className="mt-9 flex items-center gap-4">
-
-                      <span className="h-px w-9 bg-[#6f232a]" />
-
-                      <span className="text-[9px] uppercase tracking-[0.25em] text-[#555] sm:text-[10px]">
-                        {leader.role}
-                      </span>
-
-                    </div>
-
-
-                    {/* Description */}
-
-                    <div className="mt-10 max-w-[610px] border-t border-black/10 pt-7">
-
-                      <p
-                        className="
-                          text-[14px]
-                          leading-[1.85]
-                          text-[#555]
-                          sm:text-[15px]
-                          md:text-[16px]
-                        "
-                      >
-                        {isExpanded
-                          ? leader.description
-                          : `${leader.description.slice(0, 190)}${
-                              leader.description.length > 190
-                                ? "..."
-                                : ""
-                            }`}
-                      </p>
-
-
-                      {leader.description.length > 190 && (
-
-                        <button
-                          type="button"
-                          onClick={() => toggleCard(index)}
-                          aria-expanded={isExpanded}
+                        <h3
                           className="
-                            mt-7
-                            inline-flex
-                            items-center
-                            gap-3
-                            text-[9px]
-                            uppercase
-                            tracking-[0.25em]
+                            font-serif
+                            text-[53px]
+                            font-normal
+                            leading-[0.82]
+                            tracking-[-0.05em]
                             text-[#6f232a]
-                            transition-opacity
-                            duration-300
-                            hover:opacity-70
-                            sm:text-[10px]
+                            sm:text-[65px]
+                            md:text-[75px]
+                            lg:text-[82px]
+                            xl:text-[92px]
                           "
                         >
+                          {leader.firstName}
+                        </h3>
 
-                          <span className="border-b border-[#6f232a]/40 pb-1.5">
-                            {isExpanded
-                              ? "Read Less"
-                              : "Read Full Profile"}
-                          </span>
+                        <p
+                          className="
+                            mt-3
+                            font-serif
+                            text-[27px]
+                            italic
+                            leading-none
+                            tracking-[-0.025em]
+                            text-[#6f232a]/50
+                            sm:text-[31px]
+                            md:text-[35px]
+                          "
+                        >
+                          {leader.lastName}
+                        </p>
 
-                          <span className="flex h-7 w-7 items-center justify-center rounded-full border border-[#6f232a]/30 text-xs">
-
-                            {isExpanded ? "↑" : "↗"}
-
-                          </span>
-
-                        </button>
-
-                      )}
-
-                    </div>
+                      </div>
 
 
-                    {/* Footer metadata */}
+                      {/* Role */}
+                      <div className="mt-9 flex items-center gap-4">
 
-                    <div className="mt-14 flex items-center justify-between border-t border-black/10 pt-5">
+                        <span className="h-px w-10 bg-[#6f232a]" />
 
-                      <span className="text-[8px] uppercase tracking-[0.28em] text-[#aaa] sm:text-[9px]">
-                        Zynna Leadership System
-                      </span>
+                        <span className="text-[9px] uppercase tracking-[0.27em] text-[#555] sm:text-[10px]">
+                          {leader.role}
+                        </span>
 
-                      <span className="text-[8px] uppercase tracking-[0.28em] text-[#6f232a] sm:text-[9px]">
-                        {leader.number} / 03
-                      </span>
+                      </div>
+
+
+                      {/* Intro */}
+                      <div className="mt-10 max-w-[650px]">
+
+                        <p className="font-serif text-[21px] leading-[1.35] text-[#6f232a] sm:text-[24px] md:text-[26px]">
+                          {leader.intro}
+                        </p>
+
+                      </div>
+
+
+                      {/* Description */}
+                      <div className="mt-9 max-w-[680px] border-t border-black/10 pt-7">
+
+                        <p className="text-[14px] leading-[1.9] text-[#555] sm:text-[15px] md:text-[16px]">
+
+                          {isExpanded
+                            ? leader.description
+                            : `${leader.description.slice(0, 245)}${
+                                leader.description.length > 245
+                                  ? "..."
+                                  : ""
+                              }`}
+
+                        </p>
+
+
+                        {leader.description.length > 245 && (
+
+                          <button
+                            type="button"
+                            onClick={() => toggleCard(index)}
+                            aria-expanded={isExpanded}
+                            className="
+                              mt-8
+                              inline-flex
+                              items-center
+                              gap-3
+                              text-[#6f232a]
+                              transition-all
+                              duration-300
+                              hover:opacity-65
+                            "
+                          >
+
+                            <span className="border-b border-[#6f232a]/40 pb-1.5 text-[9px] uppercase tracking-[0.25em] sm:text-[10px]">
+                              {isExpanded
+                                ? "Read Less"
+                                : "Read Full Profile"}
+                            </span>
+
+                            <span className="flex h-8 w-8 items-center justify-center rounded-full border border-[#6f232a]/25">
+
+                              {isExpanded ? (
+                                <Minus size={13} strokeWidth={1.2} />
+                              ) : (
+                                <Plus size={13} strokeWidth={1.2} />
+                              )}
+
+                            </span>
+
+                          </button>
+
+                        )}
+
+                      </div>
+
+
+                      {/* Quote */}
+                      <div className="mt-12 max-w-[630px] border-l border-[#6f232a]/30 pl-5 sm:pl-7">
+
+                        <p className="font-serif text-[17px] italic leading-[1.55] text-[#6f232a]/75 sm:text-[19px]">
+                          “{leader.quote}”
+                        </p>
+
+                      </div>
+
+
+                      {/* Expertise */}
+                      <div className="mt-12">
+
+                        <span className="text-[8px] uppercase tracking-[0.3em] text-[#999]">
+                          Focus Areas
+                        </span>
+
+                        <div className="mt-4 flex flex-wrap gap-2">
+
+                          {leader.expertise.map((item) => (
+
+                            <span
+                              key={item}
+                              className="
+                                border
+                                border-black/10
+                                px-3
+                                py-2
+                                text-[8px]
+                                uppercase
+                                tracking-[0.2em]
+                                text-[#666]
+                                sm:px-4
+                              "
+                            >
+                              {item}
+                            </span>
+
+                          ))}
+
+                        </div>
+
+                      </div>
+
+
+                      {/* Footer */}
+                      <div className="mt-14 flex items-center justify-between border-t border-black/10 pt-5">
+
+                        <span className="text-[8px] uppercase tracking-[0.28em] text-[#aaa] sm:text-[9px]">
+                          Zynna Leadership System
+                        </span>
+
+                        <span className="text-[8px] uppercase tracking-[0.28em] text-[#6f232a] sm:text-[9px]">
+                          {leader.number} / 03
+                        </span>
+
+                      </div>
 
                     </div>
 
@@ -542,122 +631,207 @@ const Leadership = () => {
 
       </section>
 
+    
+{/* =========================================================
+    LEADERSHIP MODEL
+========================================================= */}
 
-      {/* =========================================================
-          APPROACH
-      ========================================================= */}
+<section className="bg-white">
 
-      <section className="bg-[#f8f5ef]">
+  <div className="mx-auto max-w-[1600px] px-6 py-24 sm:px-10 sm:py-28 md:px-16 md:py-36 lg:px-20 lg:py-40 xl:px-24">
 
-        <div className="mx-auto max-w-[1500px] px-6 py-24 sm:px-10 sm:py-28 md:px-16 md:py-36 lg:px-20">
+    <div className="grid gap-14 lg:grid-cols-[220px_minmax(0,1fr)] lg:gap-20">
 
-          <div className="grid gap-14 lg:grid-cols-[220px_minmax(0,1fr)] lg:gap-20">
+      {/* =====================================================
+          SECTION LABEL
+      ===================================================== */}
 
-            {/* Label */}
+      <div>
 
-            <div>
+        <span className="text-[9px] uppercase tracking-[0.34em] text-[#6f232a] sm:text-[10px]">
+          03 / Our Approach
+        </span>
 
-              <span className="text-[9px] uppercase tracking-[0.32em] text-[#6f232a] sm:text-[10px]">
-                03 / Our Approach
-              </span>
+        <div className="mt-5 h-px w-10 bg-[#6f232a]" />
 
-              <div className="mt-5 h-px w-10 bg-[#6f232a]" />
-
-            </div>
-
-
-            {/* Content */}
-
-            <div>
-
-              <h2
-                className="
-                  font-serif
-                  text-[45px]
-                  font-normal
-                  leading-[0.96]
-                  tracking-[-0.04em]
-                  text-[#6f232a]
-                  sm:text-[55px]
-                  md:text-[68px]
-                  lg:text-[82px]
-                "
-              >
-                Leadership is
-                <br />
-                <span className="italic">
-                  an operating system.
-                </span>
-              </h2>
+      </div>
 
 
-              <div className="mt-14 grid gap-x-10 gap-y-10 sm:grid-cols-2 md:mt-16">
+      {/* =====================================================
+          MAIN CONTENT
+      ===================================================== */}
 
-                {[
-                  {
-                    number: "01",
-                    title: "THINK",
-                    text: "Question convention. Observe deeply. Design with intent.",
-                  },
-                  {
-                    number: "02",
-                    title: "BUILD",
-                    text: "Turn ideas into systems, experiences and measurable outcomes.",
-                  },
-                  {
-                    number: "03",
-                    title: "LEAD",
-                    text: "Create clarity, empower people and move with conviction.",
-                  },
-                  {
-                    number: "04",
-                    title: "EVOLVE",
-                    text: "Stay curious, adapt continuously and keep raising the standard.",
-                  },
-                ].map((item) => (
+      <div>
 
-                  <div
-                    key={item.number}
-                    className="border-t border-black/15 pt-6"
-                  >
+        {/* Heading */}
 
-                    <div className="flex items-center justify-between">
+        <div className="max-w-[1050px]">
 
-                      <span className="text-[9px] tracking-[0.25em] text-[#999]">
-                        {item.number}
-                      </span>
+          <h2
+            className="
+              font-serif
+              text-[47px]
+              font-normal
+              leading-[0.92]
+              tracking-[-0.045em]
+              text-[#6f232a]
+              sm:text-[55px]
+              md:text-[68px]
+              lg:text-[82px]
+              xl:text-[96px]
+            "
+          >
+            Leadership is
+            <br />
 
-                      <span className="text-[9px] tracking-[0.25em] text-[#6f232a]">
-                        ZYNNA
-                      </span>
-
-                    </div>
-
-                    <h4 className="mt-7 text-[11px] tracking-[0.25em] text-[#6f232a]">
-                      {item.title}
-                    </h4>
-
-                    <p className="mt-4 max-w-[380px] text-[13px] leading-[1.8] text-[#666] sm:text-[14px]">
-                      {item.text}
-                    </p>
-
-                  </div>
-
-                ))}
-
-              </div>
-
-            </div>
-
-          </div>
+            <span className="italic text-[#6f232a]/55">
+              an operating system.
+            </span>
+          </h2>
 
         </div>
 
-      </section>
+
+        {/* =================================================
+            LEADERSHIP PRINCIPLES
+        ================================================= */}
+
+        <div className="mt-16 grid border-t border-black/10 sm:grid-cols-2 lg:mt-20 lg:grid-cols-4">
+
+          {[
+            {
+              number: "01",
+              title: "THINK",
+              text:
+                "Question convention. Observe deeply. Design with intent.",
+            },
+            {
+              number: "02",
+              title: "BUILD",
+              text:
+                "Turn ideas into systems, experiences and measurable outcomes.",
+            },
+            {
+              number: "03",
+              title: "LEAD",
+              text:
+                "Create clarity, empower people and move with conviction.",
+            },
+            {
+              number: "04",
+              title: "EVOLVE",
+              text:
+                "Stay curious, adapt continuously and keep raising the standard.",
+            },
+          ].map((item, index) => (
+
+            <div
+              key={item.number}
+              className={`
+                border-b
+                border-black/10
+                py-9
+
+                sm:px-7
+                sm:py-10
+
+                lg:border-b-0
+                lg:border-r
+                lg:px-7
+                lg:py-8
+
+                ${index === 0 ? "lg:pl-0" : ""}
+
+                ${index === 3 ? "lg:border-r-0 lg:pr-0" : ""}
+              `}
+            >
+
+              {/* Number */}
+
+              <span className="font-serif text-[27px] leading-none text-[#6f232a]/35">
+                {item.number}
+              </span>
+
+
+              {/* Title */}
+
+              <h4
+                className="
+                  mt-10
+                  text-[10px]
+                  font-medium
+                  uppercase
+                  tracking-[0.3em]
+                  text-[#6f232a]
+                  sm:text-[11px]
+                "
+              >
+                {item.title}
+              </h4>
+
+
+              {/* Divider */}
+
+              <div className="mt-5 h-px w-8 bg-[#6f232a]/35" />
+
+
+              {/* Description */}
+
+              <p
+                className="
+                  mt-5
+                  max-w-[270px]
+                  text-[13px]
+                  leading-[1.85]
+                  text-[#666]
+                  sm:text-[14px]
+                "
+              >
+                {item.text}
+              </p>
+
+            </div>
+
+          ))}
+
+        </div>
+
+
+        {/* =================================================
+            BOTTOM STATEMENT
+        ================================================= */}
+
+        <div className="mt-16 border-t border-black/10 pt-8 md:mt-20">
+
+          <p
+            className="
+              max-w-[850px]
+              font-serif
+              text-[20px]
+              leading-[1.45]
+              tracking-[-0.015em]
+              text-[#6f232a]/75
+              sm:text-[23px]
+              md:text-[27px]
+            "
+          >
+            The strongest leadership does not simply direct the future.
+            It creates the clarity, culture and systems that allow people
+            to build it together.
+          </p>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
 
     </main>
   );
 };
 
 export default Leadership;
-

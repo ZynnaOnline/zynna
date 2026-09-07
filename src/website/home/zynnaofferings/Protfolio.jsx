@@ -78,6 +78,105 @@ const projectLogos = [
   "https://res.cloudinary.com/dbkji7rbd/image/upload/v1782286506/9_v2mo5h.jpg",
 ];
 
+const clientNetwork = [
+  {
+    title: "Hotels - Delhi NCR",
+    description: "Our patrons in this region include The Maurya Sheraton, Westin Hotels & Resorts, The Grand Hyatt, Hotel Seven Seas, The Ramada, The Surya, Hotel Shangri-la, The Leela, Le Meridien, The Taj, The Radisson Blu, The Oberoi, The Aman, and Crowne Plaza.",
+    logos: [
+      ["The Maurya Sheraton", "https://www.google.com/s2/favicons?domain=itchotels.com&sz=128"],
+      ["Westin Hotels & Resorts", "https://www.google.com/s2/favicons?domain=marriott.com&sz=128"],
+      ["Grand Hyatt", "https://www.google.com/s2/favicons?domain=hyatt.com&sz=128"],
+      ["Ramada", "https://www.google.com/s2/favicons?domain=wyndhamhotels.com&sz=128"],
+      ["Shangri-La", "https://www.google.com/s2/favicons?domain=shangri-la.com&sz=128"],
+      ["The Leela", "https://www.google.com/s2/favicons?domain=theleela.com&sz=128"],
+      ["Le Meridien", "https://www.google.com/s2/favicons?domain=marriott.com&sz=128"],
+      ["Taj", "https://www.google.com/s2/favicons?domain=tajhotels.com&sz=128"],
+      ["Radisson Blu", "https://www.google.com/s2/favicons?domain=radissonhotels.com&sz=128"],
+      ["The Oberoi", "https://www.google.com/s2/favicons?domain=oberoihotels.com&sz=128"],
+      ["Aman", "https://www.google.com/s2/favicons?domain=aman.com&sz=128"],
+      ["Crowne Plaza", "https://www.google.com/s2/favicons?domain=ihg.com&sz=128"]
+    ]
+  },
+  {
+    title: "Hotels - Pan India",
+    description: "Across the country, we serve Soho House (Mumbai), The Hyatt (Mumbai), The Ramayana (Varanasi), The Astor (Goa), Hotel KC Grand (Jammu), Hotel Hans (Bokaro), The Park (Jammu), and James Rosina (Chandigarh).",
+    logos: [
+      ["Soho House", "https://www.google.com/s2/favicons?domain=sohohouse.com&sz=128"],
+      ["Hyatt", "https://www.google.com/s2/favicons?domain=hyatt.com&sz=128"],
+      ["The Park", "https://www.google.com/s2/favicons?domain=theparkhotels.com&sz=128"],
+      ["KC Grand", "https://www.google.com/s2/favicons?domain=hotelkcgrand.com&sz=128"]
+    ]
+  },
+  {
+    title: "Hotels - Overseas",
+    description: "Our international footprint features The Kingsbury (Colombo), Sun Tan Resorts (Bentota), The Soaltee Crown Plaza (Kathmandu), Centara Ceysands Resort (Bentota), Casino Bellagio (Colombo), Cinnamon Grand (Colombo), The Quality Inn (USA), The Park (Kathmandu), and The Radisson (Kathmandu).",
+    logos: [
+      ["The Kingsbury", "https://www.google.com/s2/favicons?domain=thekingsburyhotel.com&sz=128"],
+      ["Centara", "https://www.google.com/s2/favicons?domain=centarahotelsresorts.com&sz=128"],
+      ["Soaltee", "https://www.google.com/s2/favicons?domain=soaltee.com&sz=128"],
+      ["Cinnamon Hotels", "https://www.google.com/s2/favicons?domain=cinnamonhotels.com&sz=128"],
+      ["Quality Inn", "https://www.google.com/s2/favicons?domain=choicehotels.com&sz=128"],
+      ["Radisson", "https://www.google.com/s2/favicons?domain=radissonhotels.com&sz=128"]
+    ]
+  },
+  {
+    title: "Clubs & Cultural Centers",
+    description: "Our premier social and cultural patrons include the India Habitat Center, Delhi Gymkhana, Chelmsford Club of India, The DLF City Club Gurgaon, Qutab Golf Course Club, and the National Sports Club of India (NSCI).",
+    logos: [
+      ["India Habitat Centre", "https://www.google.com/s2/favicons?domain=indiahabitat.org&sz=128"],
+      ["Delhi Gymkhana Club", "https://www.google.com/s2/favicons?domain=delhigymkhana.com&sz=128"],
+      ["NSCI", "https://www.google.com/s2/favicons?domain=nsci.co.in&sz=128"],
+      ["DLF", "https://www.google.com/s2/favicons?domain=dlf.in&sz=128"]
+    ]
+  },
+  {
+    title: "Banks and Financial Institutions",
+    description: "In the financial sector, we serve leading organizations such as American Express Bank and Jammu & Kashmir Bank.",
+    logos: [
+      ["American Express", "https://www.google.com/s2/favicons?domain=americanexpress.com&sz=128"],
+      ["Jammu & Kashmir Bank", "https://www.google.com/s2/favicons?domain=jkbank.com&sz=128"]
+    ]
+  },
+  {
+    title: "Embassies & Consulates",
+    description: "Our diplomatic clientele features key international bodies including The Egypt Embassy, The Embassy of Saudi Arabia, The Iraq Embassy, The Canadian High Commission, The American Embassy, The Botswana High Commission, The Namibia High Commission, and The Embassy of South Africa.",
+    logos: [
+      ["Egypt Embassy", "https://www.google.com/s2/favicons?domain=egyptembassy.net&sz=128"],
+      ["Saudi Arabia", "https://www.google.com/s2/favicons?domain=embassies.mofa.gov.sa&sz=128"],
+      ["Canada", "https://www.google.com/s2/favicons?domain=international.gc.ca&sz=128"],
+      ["United States", "https://www.google.com/s2/favicons?domain=usembassy.gov&sz=128"],
+      ["South Africa", "https://www.google.com/s2/favicons?domain=dirco.gov.za&sz=128"]
+    ]
+  },
+  {
+    title: "Defense",
+    description: "We are honored to serve the Indian Army as part of our esteemed patrons.",
+    logos: [
+      ["Indian Army", "https://www.google.com/s2/favicons?domain=indianarmy.nic.in&sz=128"]
+    ]
+  },
+  {
+    title: "Schools & Educational Institutions",
+    description: "In education, we partner with prestigious institutions such as Convent of Jesus & Mary, Delhi Public School, and The Springdales School.",
+    logos: [
+      ["Delhi Public School", "https://www.google.com/s2/favicons?domain=dpsfamily.org&sz=128"],
+      ["Springdales School", "https://www.google.com/s2/favicons?domain=springdales.com&sz=128"],
+      ["Jesus & Mary", "https://www.google.com/s2/favicons?domain=cjmdelhi.com&sz=128"]
+    ]
+  },
+  {
+    title: "Corporate Groups",
+    description: "Our corporate portfolio includes industry leaders like PVR - INOX, Modi Rubber, Aditya Birla Group, Sonalika Tractors, The Vatika Group, and Elan Builders.",
+    logos: [
+      ["PVR INOX", "https://www.google.com/s2/favicons?domain=pvrinox.com&sz=128"],
+      ["Aditya Birla Group", "https://www.google.com/s2/favicons?domain=adityabirla.com&sz=128"],
+      ["Sonalika Tractors", "https://www.google.com/s2/favicons?domain=sonalika.com&sz=128"],
+      ["Vatika Group", "https://www.google.com/s2/favicons?domain=vatikagroup.com&sz=128"],
+      ["Elan", "https://www.google.com/s2/favicons?domain=elan.co.in&sz=128"]
+    ]
+  }
+];
+
 const Portfolio = () => {
   useEffect(() => {
     window.scrollTo(0, 0);
@@ -567,10 +666,10 @@ const Portfolio = () => {
             </div>
           </div>
 
-         
+
         </div>
 
-      
+
 
 
         {/* =========================================================
@@ -578,20 +677,9 @@ const Portfolio = () => {
         ADD THIS AS ONE SINGLE SECTION 
         ========================================================= */}
 
-        
+
         <section
-          className="
-    w-full
-    bg-white
-    border-y
-    border-black/[0.10]
-    px-6
-    sm:px-8
-    lg:px-16
-    py-20
-    sm:py-24
-    lg:py-32
-  "
+          className=" w-full bg-white border-y border-black/[0.10] px-6 sm:px-8 lg:px-16 py-20 sm:py-24 lg:py-32"
         >
           <div className="max-w-[1350px] mx-auto">
 
@@ -941,469 +1029,76 @@ const Portfolio = () => {
 
             </div>
 
+            {/* =========================================================
+            CLIENT NETWORK — LOGO WALL
+            ========================================================= */}
 
-            {/* =====================================================
-        CLIENT CATEGORIES
-        SCREENSHOT STYLE — CENTERED
-    ===================================================== */}
+            <div className="w-full border-t border-black/[0.10]">
 
-            <div
-              className="
-        w-full
-        border-t
-        border-black/[0.10]
-      "
-            >
+              {clientNetwork.map((category, index) => (
+                <div key={category.title} className="border-b border-black/[0.10] py-12 sm:py-14 lg:py-16">
 
-              {/* =================================================
-          HOTELS - DELHI NCR
-      ================================================= */}
+                  <div className="mx-auto max-w-[1500px] px-5 sm:px-8 lg:px-12 xl:px-16">
 
-              <div
-                className="
-          text-center
-          py-10
-          sm:py-12
-          lg:py-14
-          border-b
-          border-black/[0.10]
-        "
-              >
+                    <div className="mb-9 max-w-[1250px]">
 
-                <h4
-                  className="
-            font-serif
-            text-[25px]
-            sm:text-[30px]
-            lg:text-[34px]
-            text-[#7f252d]
-            mb-4
-          "
-                >
-                  Hotels - Delhi NCR
-                </h4>
+                      <div className="mb-3 text-[10px] font-medium uppercase tracking-[0.28em] text-[#7f252d]/60 sm:text-[11px]">
+                        {String(index + 1).padStart(2, "0")} / Client Network
+                      </div>
 
-                <p
-                  className="
-            max-w-[1200px]
-            mx-auto
-            text-[14px]
-            sm:text-[15px]
-            lg:text-[17px]
-            leading-8
-            text-[#222]
-          "
-                >
-                  Our patrons in this region include The Maurya Sheraton, Westin
-                  Hotels & Resorts, The Grand Hyatt, Hotel Seven Seas, The Ramada,
-                  The Surya, Hotel Shangri-la, The Leela, Le Meridien, The Taj,
-                  The Radisson Blu, The Oberoi, The Aman, and Crowne Plaza.
-                </p>
+                      <h4 className="font-serif text-[27px] leading-tight text-[#7f252d] sm:text-[32px] lg:text-[38px]">
+                        {category.title}
+                      </h4>
 
-              </div>
+                      <p className="mt-4 max-w-[1150px] text-[13px] leading-6 text-[#222]/75 sm:text-[14px] sm:leading-7 lg:text-[16px] lg:leading-8">
+                        {category.description}
+                      </p>
 
+                    </div>
 
-              {/* =================================================
-          HOTELS - PAN INDIA
-      ================================================= */}
+                    <div className="grid grid-cols-2 border-l border-t border-black/[0.10] sm:grid-cols-3 lg:grid-cols-4">
 
-              <div
-                className="
-          text-center
-          py-10
-          sm:py-12
-          lg:py-14
-          border-b
-          border-black/[0.10]
-        "
-              >
+                      {category.logos.map(([name, logo]) => (
+                        <div key={name} className="group flex min-h-[145px] items-center justify-start border-b border-r border-black/[0.10] bg-white px-5 py-7 transition-all duration-300 hover:bg-[#f8f5ef] sm:min-h-[155px] sm:px-7 lg:min-h-[170px] lg:px-8 xl:px-10">
 
-                <h4
-                  className="
-            font-serif
-            text-[25px]
-            sm:text-[30px]
-            lg:text-[34px]
-            text-[#7f252d]
-            mb-4
-          "
-                >
-                  Hotels - Pan India
-                </h4>
+                          <div className="flex w-full items-center gap-5 sm:gap-6 lg:gap-7">
 
-                <p
-                  className="
-            max-w-[1200px]
-            mx-auto
-            text-[14px]
-            sm:text-[15px]
-            lg:text-[17px]
-            leading-8
-            text-[#222]
-          "
-                >
-                  Across the country, we serve Soho House (Mumbai), The Hyatt
-                  (Mumbai), The Ramayana (Varanasi), The Astor (Goa), Hotel KC
-                  Grand (Jammu), Hotel Hans (Bokaro), The Park (Jammu), and
-                  James Rosina (Chandigarh).
-                </p>
+                            <div className="flex h-16 w-20 shrink-0 items-center justify-start sm:h-20 sm:w-24 lg:h-24 lg:w-28">
+                              <img src={logo} alt={`${name} logo`} className="max-h-16 max-w-[88px] object-contain grayscale opacity-65 transition-all duration-500 group-hover:scale-105 group-hover:grayscale-0 group-hover:opacity-100 sm:max-h-20 sm:max-w-[105px] lg:max-h-24 lg:max-w-[120px]" loading="lazy" onError={(e) => { e.currentTarget.style.display = "none"; }} />
+                            </div>
 
-              </div>
+                            <div className="min-w-0">
+                              <span className="block text-left text-[10px] font-medium uppercase leading-5 tracking-[0.12em] text-[#222]/65 transition-colors duration-300 group-hover:text-[#7f252d] sm:text-[11px] lg:text-[12px]">
+                                {name}
+                              </span>
+                            </div>
 
+                          </div>
 
-              {/* =================================================
-          HOTELS - OVERSEAS
-      ================================================= */}
+                        </div>
+                      ))}
 
-              <div
-                className="
-          text-center
-          py-10
-          sm:py-12
-          lg:py-14
-          border-b
-          border-black/[0.10]
-        "
-              >
+                    </div>
 
-                <h4
-                  className="
-            font-serif
-            text-[25px]
-            sm:text-[30px]
-            lg:text-[34px]
-            text-[#7f252d]
-            mb-4
-          "
-                >
-                  Hotels - Overseas
-                </h4>
+                  </div>
 
-                <p
-                  className="
-            max-w-[1200px]
-            mx-auto
-            text-[14px]
-            sm:text-[15px]
-            lg:text-[17px]
-            leading-8
-            text-[#222]
-          "
-                >
-                  Our international footprint features The Kingsbury (Colombo),
-                  Sun Tan Resorts (Bentota), The Soaltee Crown Plaza (Kathmandu),
-                  Centara Ceysands Resort (Bentota), Casino Bellagio (Colombo),
-                  Cinnamon Grand (Colombo), The Quality Inn (USA), The Park
-                  (Kathmandu), and The Radisson (Kathmandu).
-                </p>
-
-              </div>
-
-
-              {/* =================================================
-          CLUBS & CULTURAL CENTERS
-      ================================================= */}
-
-              <div
-                className="
-          text-center
-          py-10
-          sm:py-12
-          lg:py-14
-          border-b
-          border-black/[0.10]
-        "
-              >
-
-                <h4
-                  className="
-            font-serif
-            text-[25px]
-            sm:text-[30px]
-            lg:text-[34px]
-            text-[#7f252d]
-            mb-4
-          "
-                >
-                  Clubs & Cultural Centers
-                </h4>
-
-                <p
-                  className="
-            max-w-[1200px]
-            mx-auto
-            text-[14px]
-            sm:text-[15px]
-            lg:text-[17px]
-            leading-8
-            text-[#222]
-          "
-                >
-                  Our premier social and cultural patrons include the India Habitat
-                  Center, Delhi Gymkhana, Chelmsford Club of India, The DLF City
-                  Club Gurgaon, Qutab Golf Course Club, and the National Sports
-                  Club of India (NSCI).
-                </p>
-
-              </div>
-
-
-              {/* =================================================
-          BANKS
-      ================================================= */}
-
-              <div
-                className="
-          text-center
-          py-10
-          sm:py-12
-          lg:py-14
-          border-b
-          border-black/[0.10]
-        "
-              >
-
-                <h4
-                  className="
-            font-serif
-            text-[25px]
-            sm:text-[30px]
-            lg:text-[34px]
-            text-[#7f252d]
-            mb-4
-          "
-                >
-                  Banks and Financial Institutions
-                </h4>
-
-                <p
-                  className="
-            max-w-[1200px]
-            mx-auto
-            text-[14px]
-            sm:text-[15px]
-            lg:text-[17px]
-            leading-8
-            text-[#222]
-          "
-                >
-                  In the financial sector, we serve leading organizations such as
-                  American Express Bank and Jammu & Kashmir Bank.
-                </p>
-
-              </div>
-
-
-              {/* =================================================
-          EMBASSIES & CONSULATES
-      ================================================= */}
-
-              <div
-                className="
-          text-center
-          py-10
-          sm:py-12
-          lg:py-14
-          border-b
-          border-black/[0.10]
-        "
-              >
-
-                <h4
-                  className="
-            font-serif
-            text-[25px]
-            sm:text-[30px]
-            lg:text-[34px]
-            text-[#7f252d]
-            mb-4
-          "
-                >
-                  Embassies & Consulates
-                </h4>
-
-                <p
-                  className="
-            max-w-[1200px]
-            mx-auto
-            text-[14px]
-            sm:text-[15px]
-            lg:text-[17px]
-            leading-8
-            text-[#222]
-          "
-                >
-                  Our diplomatic clientele features key international bodies
-                  including The Egypt Embassy, The Embassy of Saudi Arabia,
-                  The Iraq Embassy, The Canadian High Commission, The American
-                  Embassy, The Botswana High Commission, The Namibia High
-                  Commission, and The Embassy of South Africa.
-                </p>
-
-              </div>
-
-
-              {/* =================================================
-          DEFENSE
-      ================================================= */}
-
-              <div
-                className="
-          text-center
-          py-10
-          sm:py-12
-          lg:py-14
-          border-b
-          border-black/[0.10]
-        "
-              >
-
-                <h4
-                  className="
-            font-serif
-            text-[25px]
-            sm:text-[30px]
-            lg:text-[34px]
-            text-[#7f252d]
-            mb-4
-          "
-                >
-                  Defense
-                </h4>
-
-                <p
-                  className="
-            max-w-[1200px]
-            mx-auto
-            text-[14px]
-            sm:text-[15px]
-            lg:text-[17px]
-            leading-8
-            text-[#222]
-          "
-                >
-                  We are honored to serve The <strong>Indian Army</strong> as part
-                  of our esteemed patrons.
-                </p>
-
-              </div>
-
-
-              {/* =================================================
-          SCHOOLS
-      ================================================= */}
-
-              <div
-                className="
-          text-center
-          py-10
-          sm:py-12
-          lg:py-14
-          border-b
-          border-black/[0.10]
-        "
-              >
-
-                <h4
-                  className="
-            font-serif
-            text-[25px]
-            sm:text-[30px]
-            lg:text-[34px]
-            text-[#7f252d]
-            mb-4
-          "
-                >
-                  Schools & Educational Institutions
-                </h4>
-
-                <p
-                  className="
-            max-w-[1200px]
-            mx-auto
-            text-[14px]
-            sm:text-[15px]
-            lg:text-[17px]
-            leading-8
-            text-[#222]
-          "
-                >
-                  In education, we partner with prestigious institutions such as
-                  Convent of Jesus & Mary, Delhi Public School, and The Springdales
-                  School.
-                </p>
-
-              </div>
-
-
-              {/* =================================================
-          CORPORATE GROUPS
-      ================================================= */}
-
-              <div
-                className="
-          text-center
-          py-10
-          sm:py-12
-          lg:py-14
-          border-b
-          border-black/[0.10]
-        "
-              >
-
-                <h4
-                  className="
-            font-serif
-            text-[25px]
-            sm:text-[30px]
-            lg:text-[34px]
-            text-[#7f252d]
-            mb-4
-          "
-                >
-                  Corporate Groups
-                </h4>
-
-                <p
-                  className="
-            max-w-[1200px]
-            mx-auto
-            text-[14px]
-            sm:text-[15px]
-            lg:text-[17px]
-            leading-8
-            text-[#222]
-          "
-                >
-                  Our corporate portfolio includes industry leaders like The PVR -
-                  INOX, Modi Rubber, Aditya Birla Group, Sonalika Tractors, The
-                  Vatika Group, and Elan Builders.
-                </p>
-
-              </div>
+                </div>
+              ))}
 
             </div>
 
-
-         
-
-
             {/* =====================================================
              CLOSING STATEMENT
-         ===================================================== */}
+           ===================================================== */}
 
             <div
               className="
         text-center
         max-w-[1050px]
         mx-auto
-        mt-20
-        sm:mt-24
-        lg:mt-28
         pt-12
         sm:pt-16
-        border-t
-        border-black/[0.10]
+       
       "
             >
 
