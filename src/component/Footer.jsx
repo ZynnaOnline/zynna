@@ -27,11 +27,11 @@ const Footer = () => {
     },
     {
       Icon: FaXTwitter,
-      link: "https://x.com/zynnashowroom",
+      link: "https://x.com/zynnacurtains?s=11",
     },
     {
       Icon: FaLinkedinIn,
-      link: "https://www.linkedin.com/company/zynna/",
+      link: "https://www.linkedin.com/in/zynna-curtains-030780434/",
     },
   ];
 
@@ -211,21 +211,21 @@ const Footer = () => {
                     >
 
                       <a
-                        href="/about/vision"
+                        href="/vision"
                         className="block transition"
                       >
                         Our Vision
                       </a>
 
                       <a
-                        href="/about/journey"
+                        href="/journey"
                         className="block transition"
                       >
                         Our Journey
                       </a>
 
                       <a
-                        href="/about/leadership"
+                        href="/leadership"
                         className="block transition"
                       >
                         Our Leadership
