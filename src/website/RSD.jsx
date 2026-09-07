@@ -182,7 +182,7 @@ const RSD = () => {
           HERO
       ========================================================= */}
 
-      <section className="relative w-full min-h-[68vh] sm:min-h-[72vh] flex items-center justify-center overflow-hidden bg-[#f8f5ef]">
+      <section className="relative w-full min-h-[80vh] sm:min-h-[100vh] flex items-center justify-center overflow-hidden bg-[#f8f5ef]">
 
         <div
           className="absolute inset-0 bg-cover bg-center"

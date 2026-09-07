@@ -712,38 +712,13 @@ const Footer = () => {
               title="Zynna Gurgaon Location"
             />
           </div>
-
-        </div>
-
-
+     
+    
         {/* =================================================
             COPYRIGHT
         ================================================= */}
-        <div
-          className="
-            w-full
-            bg-[#f8f5ef]
-            border-t
-            border-black/[0.08]
-          "
-        >
 
-          <div
-            className="
-              max-w-[1400px]
-              mx-auto
-
-              px-4
-              sm:px-5
-              md:px-8
-              lg:px-11
-
-              py-4
-              sm:py-5
-            "
-          >
-
-            <div className="flex items-center justify-center">
+      <div className="flex items-center justify-center">
 
               <p
                 className="
@@ -754,9 +729,10 @@ const Footer = () => {
                   tracking-[0.10em]
                   sm:tracking-[0.12em]
 
-                  text-[#6f232a]
+                  text-white
                   text-center
                   leading-5
+                  mt-10
                 "
               >
                 © {new Date().getFullYear()} Zynna. All Rights Reserved.
@@ -764,9 +740,9 @@ const Footer = () => {
 
             </div>
 
-          </div>
-
         </div>
+
+
 
       </footer>
     </>

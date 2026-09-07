@@ -567,55 +567,10 @@ const Portfolio = () => {
             </div>
           </div>
 
-          {/* =================================================
-              CLIENTS INTRO
-          ================================================= */}
-
-          <div className="py-10 sm:py-14 lg:py-12">
-            <div className="text-center max-w-[750px] mx-auto">
-              <p className="uppercase tracking-[3px] text-[40px] sm:text-3xl text-[#99928a]">
-                Our Clients
-              </p>
-
-              <h2 className="font-serif text-[40px] sm:text-[50px] lg:text-[60px] leading-[1.05] text-[#292929] mt-5">
-                Trusted across
-                <br />
-                <span className="italic">multiple industries.</span>
-              </h2>
-
-              <div className="w-14 h-px bg-[#7f7466] mx-auto mt-8 mb-8" />
-
-              <p className="text-[14px] sm:text-[15px] lg:text-[16px] leading-8 text-[#706b65]">
-                Our project experience spans banks, corporate organisations,
-                educational institutions, embassies, hospitals, hotels,
-                restaurants and other large-format environments.
-              </p>
-            </div>
-          </div>
+         
         </div>
 
-        {/* =====================================================
-            CLIENT LOGOS
-        ===================================================== */}
-
-        <section className="border-y border-black/[0.10] px-4 sm:px-5 lg:px-10 py-10 sm:py-10 lg:py-18 bg-[#f8f5ef]">
-          <div className="max-w-[1280px] mx-auto">
-            <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 border-t border-l border-black/[0.08]">
-              {projectLogos.map((logo, index) => (
-                <div
-                  key={index}
-                  className="h-[120px] sm:h-[140px] md:h-[155px] flex items-center justify-center p-5 sm:p-7 border-r border-b border-black/[0.08]  bg-white"
-                >
-                  <img
-                    src={logo}
-                    alt={`Zynna client logo ${index + 1}`}
-                    className="w-full max-w-[145px] sm:max-w-[165px] md:max-w-[180px] max-h-[75px] object-contain grayscale opacity-65 transition-all duration-500 "
-                  />
-                </div>
-              ))}
-            </div>
-          </div>
-        </section>
+      
 
 
         {/* =========================================================
@@ -627,7 +582,7 @@ const Portfolio = () => {
         <section
           className="
     w-full
-    bg-[#f8f5ef]
+    bg-white
     border-y
     border-black/[0.10]
     px-6
@@ -1430,87 +1385,12 @@ const Portfolio = () => {
             </div>
 
 
-            {/* =====================================================
-        CLIENT LOGOS
-        USES YOUR EXISTING projectLogos ARRAY
-    ===================================================== */}
-
-            <div className="mt-20 sm:mt-24 lg:mt-28">
-
-              <div className="text-center mb-10 sm:mb-12">
-
-                <p
-                  className="
-            uppercase
-            tracking-[3px]
-            text-[10px]
-            sm:text-xs
-            text-[#99928a]
-          "
-                >
-                  Selected Client Logos
-                </p>
-
-              </div>
-
-              <div
-                className="
-          grid
-          grid-cols-2
-          sm:grid-cols-3
-          md:grid-cols-4
-          lg:grid-cols-5
-          border-t
-          border-l
-          border-black/[0.08]
-        "
-              >
-
-                {projectLogos.map((logo, index) => (
-                  <div
-                    key={index}
-                    className="
-              h-[120px]
-              sm:h-[140px]
-              md:h-[155px]
-              flex
-              items-center
-              justify-center
-              p-5
-              sm:p-7
-              bg-white
-              border-r
-              border-b
-              border-black/[0.08]
-            "
-                  >
-
-                    <img
-                      src={logo}
-                      alt={`Zynna client ${index + 1}`}
-                      className="
-                w-full
-                max-w-[145px]
-                sm:max-w-[165px]
-                md:max-w-[180px]
-                max-h-[75px]
-                object-contain
-                grayscale
-                opacity-65
-              "
-                    />
-
-                  </div>
-                ))}
-
-              </div>
-
-            </div>
+         
 
 
             {/* =====================================================
-        CLOSING STATEMENT
-    ===================================================== */}
+             CLOSING STATEMENT
+         ===================================================== */}
 
             <div
               className="
