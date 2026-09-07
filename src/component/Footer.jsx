@@ -102,13 +102,18 @@ const Footer = () => {
           className="
             max-w-[1800px]
             mx-auto
+
             px-4
             sm:px-10
-            lg:px-16
-            xl:px-20
+
+            lg:px-12
+            xl:px-16
+            2xl:px-20
+
             py-10
             sm:py-14
             lg:py-16
+            
           "
         >
           <div
@@ -117,10 +122,15 @@ const Footer = () => {
               grid-cols-1
               sm:grid-cols-2
               lg:grid-cols-5
+
               gap-x-10
-              xl:gap-x-16
+              lg:gap-x-8
+              xl:gap-x-12
+              2xl:gap-x-16
+
               gap-y-9
               sm:gap-y-12
+              mb-10
             "
           >
 
@@ -136,6 +146,7 @@ const Footer = () => {
                   lg:text-[20px]
                   uppercase
                   tracking-[0.08em]
+
                   mb-5
                   sm:mb-7
                 "
@@ -178,6 +189,7 @@ const Footer = () => {
                       max-h-60
                       lg:max-h-none
                       lg:mt-4
+
                       ${
                         footerAboutOpen
                           ? "mt-3"
@@ -223,6 +235,7 @@ const Footer = () => {
                   </div>
 
                 </div>
+
               </div>
             </div>
 
@@ -239,6 +252,7 @@ const Footer = () => {
                   lg:text-[20px]
                   uppercase
                   tracking-[0.08em]
+
                   mb-5
                   sm:mb-7
                 "
@@ -264,6 +278,7 @@ const Footer = () => {
                     duration-500
                     max-h-96
                     lg:max-h-none
+
                     ${
                       footerOfferingOpen
                         ? "mt-3"
@@ -327,13 +342,15 @@ const Footer = () => {
                     </a>
 
                   </div>
+
                 </div>
+
               </div>
             </div>
 
 
             {/* =================================================
-                RSD / MEDIA / CAREER
+                MORE 
             ================================================= */}
             <div className="min-w-0">
 
@@ -344,6 +361,7 @@ const Footer = () => {
                   lg:text-[20px]
                   uppercase
                   tracking-[0.08em]
+
                   mb-5
                   sm:mb-7
                 "
@@ -376,7 +394,7 @@ const Footer = () => {
                 </a>
 
 
-                {/* commercial */}
+                {/* Commercial */}
                 <a
                   href="/commercial"
                   className="
@@ -391,13 +409,10 @@ const Footer = () => {
                 </a>
 
 
-                {/* consultancy */}
+                {/* Consultancy */}
                 <div
                   className="
-                    border-b
-                    border-[#832a32]/10
-                    py-3
-                    sm:py-4
+                  
                   "
                 >
 
@@ -417,6 +432,7 @@ const Footer = () => {
                       text-[15px]
                       sm:text-[18px]
                       lg:text-[18px]
+
                       gap-4
                     "
                   >
@@ -429,6 +445,7 @@ const Footer = () => {
                         shrink-0
                         transition-transform
                         duration-300
+
                         ${
                           consultancyOpen
                             ? "rotate-180"
@@ -448,8 +465,10 @@ const Footer = () => {
                       className="
                         ml-4
                         sm:ml-5
+
                         mt-3
                         sm:mt-4
+
                         space-y-2
                         sm:space-y-3
                       "
@@ -521,6 +540,7 @@ const Footer = () => {
                   lg:text-[20px]
                   uppercase
                   tracking-[0.08em]
+
                   mb-5
                   sm:mb-7
                 "
@@ -583,10 +603,13 @@ const Footer = () => {
                   className="
                     flex
                     items-center
+
                     gap-2
+
                     text-[15px]
                     sm:text-[18px]
                     lg:text-[18px]
+
                     transition
                   "
                 >
@@ -604,11 +627,12 @@ const Footer = () => {
                 </a>
 
               </address>
+
             </div>
 
 
             {/* =================================================
-              Find us on
+                FIND US ON
             ================================================= */}
             <div className="min-w-0">
 
@@ -621,6 +645,7 @@ const Footer = () => {
                     lg:text-[20px]
                     uppercase
                     tracking-[0.08em]
+
                     mb-4
                   "
                 >
@@ -632,6 +657,7 @@ const Footer = () => {
                   className="
                     flex
                     items-center
+
                     gap-4
                     sm:gap-4
                   "
@@ -659,7 +685,9 @@ const Footer = () => {
                   ))}
 
                 </div>
+
               </div>
+
             </div>
 
           </div>
@@ -668,26 +696,29 @@ const Footer = () => {
           {/* =================================================
               GOOGLE MAP
           ================================================= */}
-          
-          <div className="w-full h-[300px]">
-  <iframe
-    src="https://www.google.com/maps?q=Zynna%20Gurgaon&output=embed"
-    width="100%"
-    height="100%"
-    style={{ border: 0 }}
-    allowFullScreen
-    loading="eager"
-    title="Zynna Gurgaon Location"
-  />
-</div>
-
+          <div
+            className="
+              w-full
+              h-[300px]
+            "
+          >
+            <iframe
+              src="https://www.google.com/maps?q=Zynna%20Gurgaon&output=embed"
+              width="100%"
+              height="100%"
+              style={{ border: 0 }}
+              allowFullScreen
+              loading="eager"
+              title="Zynna Gurgaon Location"
+            />
+          </div>
 
         </div>
 
 
         {/* =================================================
-          COPYRIGHT
-         ================================================= */}
+            COPYRIGHT
+        ================================================= */}
         <div
           className="
             w-full
@@ -701,10 +732,12 @@ const Footer = () => {
             className="
               max-w-[1400px]
               mx-auto
+
               px-4
               sm:px-5
               md:px-8
               lg:px-11
+
               py-4
               sm:py-5
             "
@@ -717,8 +750,10 @@ const Footer = () => {
                   font-serif
                   text-[10px]
                   sm:text-[12px]
+
                   tracking-[0.10em]
                   sm:tracking-[0.12em]
+
                   text-[#6f232a]
                   text-center
                   leading-5
@@ -728,7 +763,9 @@ const Footer = () => {
               </p>
 
             </div>
+
           </div>
+
         </div>
 
       </footer>

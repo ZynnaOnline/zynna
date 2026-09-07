@@ -66,12 +66,12 @@ const RSM = () => {
   }, []);
 
   return (
-    <main className="min-h-screen bg-[#faf9f5] text-[#454545]">
+    <main className="min-h-screen bg-white text-[#454545]">
 
       {/* =========================================================
     RSM HERO BANNER
      ========================================================= */}
-      <section className="relative w-full min-h-[65vh] sm:min-h-[70vh] flex items-center justify-center overflow-hidden bg-[#f8f5ef]">
+      <section className="relative w-full min-h-[65vh] sm:min-h-[70vh] flex items-center justify-center overflow-hidden ">
 
         {/* Background Image */}
         <div
@@ -90,7 +90,7 @@ const RSM = () => {
       {/* =========================================================
     RSM INTRODUCTION
      ========================================================= */}
-      <section className="pt-16 md:pt-24 pb-16 md:pb-24">
+      <section className="pt-16 md:pt-24 pb-16 md:pb-24 bg-[#f8f5ef]">
 
         <div className="max-w-[1280px] mx-auto px-6 sm:px-8 md:px-10 lg:px-16">
 
@@ -167,7 +167,7 @@ const RSM = () => {
           <div className="grid grid-cols-1 lg:grid-cols-2 border-l border-[#c9c8c2]">
 
             {/* ABOUT */}
-            <div className="border-r border-b border-[#c9c8c2] bg-[#f5f3ed] p-8 sm:p-10 md:p-14 lg:p-16 min-h-[360px]">
+            <div className="border-r border-b border-[#c9c8c2] bg-[#f8f5ef] p-8 sm:p-10 md:p-14 lg:p-16 min-h-[360px]">
 
               <p className="uppercase tracking-[0.24em] text-[10px] md:text-xs text-[#777] mb-7">
                 The Masterclass
@@ -188,7 +188,7 @@ const RSM = () => {
             </div>
 
             {/* DESCRIPTION */}
-            <div className="border-r border-b border-[#c9c8c2] bg-[#faf9f5] p-8 sm:p-10 md:p-14 lg:p-16">
+            <div className="border-r border-b border-[#c9c8c2]  p-8 sm:p-10 md:p-14 lg:p-16">
 
               <p className="uppercase tracking-[0.24em] text-[10px] md:text-xs text-[#777] mb-7">
                 What RSM Is About
@@ -303,7 +303,7 @@ const RSM = () => {
       {/* =========================================================
           WHAT YOU WILL LEARN
       ========================================================= */}
-      <section className="py-20 md:py-28 lg:py-32">
+      <section className="py-20 md:py-28 lg:py-32 bg-[#f8f5ef]">
 
         <div className="max-w-[1280px] mx-auto px-6 sm:px-8 md:px-10 lg:px-16">
 
@@ -367,7 +367,7 @@ const RSM = () => {
       {/* =========================================================
           BOOKS
       ========================================================= */}
-      <section className="py-20 md:py-28 lg:py-32 bg-[#f5f3ed] border-y border-[#d1d0ca]">
+      <section className="py-20 md:py-28 lg:py-32  border-y border-[#d1d0ca]">
 
         <div className="max-w-[1280px] mx-auto px-6 sm:px-8 md:px-10 lg:px-16">
 
@@ -399,7 +399,7 @@ const RSM = () => {
 
               <article
                 key={book.title}
-                className="bg-[#faf9f5] border border-[#d1d0ca] overflow-hidden"
+                className="bg-[#f8f5ef] border border-[#d1d0ca] overflow-hidden"
               >
 
                 <div className="h-[230px] sm:h-[320px] lg:h-[390px]">
@@ -477,7 +477,7 @@ const RSM = () => {
 
               <div
                 key={item}
-                className="border border-[#d1d0ca] bg-[#f5f3ed] px-4 py-6 sm:py-8 text-[11px] sm:text-[13px] uppercase tracking-[0.08em] text-[#555]"
+                className="border border-[#d1d0ca] bg-[#f8f5ef] px-4 py-6 sm:py-8 text-[11px] sm:text-[13px] uppercase tracking-[0.08em] text-[#555]"
               >
                 {item}
               </div>
