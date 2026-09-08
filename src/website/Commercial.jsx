@@ -83,13 +83,7 @@ const Commercial = () => {
 
           <div className="mt-9">
 
-            <a
-              href="#commercial-enquiry"
-              className="inline-flex items-center gap-3 bg-white text-[#222] px-7 py-3.5 rounded-full text-sm font-medium hover:bg-gray-100 transition"
-            >
-              Discuss Your Project
-              <ArrowUpRight size={16} />
-            </a>
+           
 
           </div>
 
@@ -344,10 +338,7 @@ const Commercial = () => {
                   role in creating atmosphere, comfort and privacy.
                 </p>
 
-                <div className="mt-6 inline-flex items-center gap-2 text-sm text-[#292929]">
-                  Hospitality Solutions
-                  <ArrowUpRight size={16} />
-                </div>
+                
 
               </div>
 

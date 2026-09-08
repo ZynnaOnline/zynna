@@ -92,17 +92,6 @@ const Bespokes = () => {
             requirements and your individual sense of style.
           </p>
 
-          <div className="mt-9">
-
-            <a
-              href="#bespoke-enquiry"
-              className="inline-flex items-center gap-3 bg-white text-[#222] px-7 py-3.5 rounded-full text-sm font-medium hover:bg-gray-100 transition"
-            >
-              Begin Your Bespoke
-              <ArrowUpRight size={16} />
-            </a>
-
-          </div>
 
         </div>
       </section>

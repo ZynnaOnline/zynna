@@ -41,29 +41,32 @@ const Leadership = () => {
       expertise: ["Design Thinking", "Entrepreneurship", "Mentorship"],
     },
 
-    {
-      number: "02",
-      name: "RISHABH SHARMA",
-      firstName: "Rishabh",
-      lastName: "Sharma",
-      role: "Director of Operations",
-      shortRole: "Director / Operations",
-      discipline: "STRATEGY • OPERATIONS • EXPERIENCE",
-      keyword: "EXECUTION",
-      image:
-        "https://res.cloudinary.com/pvxnpawn/image/upload/v1787641017/New_Zynna_Brochure_2_page-0005_qigg8f.jpg",
 
-      intro:
-        "Transforming operational complexity into seamless experiences across the Zynna ecosystem.",
+{
+  number: "02",
+  name: "RISHABH SHARMA",
+  firstName: "Rishabh",
+  lastName: "Sharma",
+  role: "Chief Marketing Officer",
+  shortRole: "CMO / Marketing",
+  discipline: "MARKETING • BRAND • GROWTH",
+  keyword: "CONNECTION",
+  image:
+    "https://res.cloudinary.com/pvxnpawn/image/upload/v1787641017/New_Zynna_Brochure_2_page-0005_qigg8f.jpg",
 
-      description:
-        "As the Director of Operations at Zynna, I am responsible for driving operational excellence and ensuring the seamless delivery of our luxury window treatments, designer curtains, window dressing solutions, and premium home furnishing fabrics across our extensive dealership network. At Zynna, our vision is to transform interiors into sophisticated spaces through exceptional design, quality craftsmanship, and innovative furnishing solutions. My focus is on strengthening our operations, supporting our dealership network, and ensuring that every part of the customer journey reflects the quality and standards associated with Zynna. From coordination and execution to consistency and service, I work towards creating efficient systems that enable our teams and partners to deliver exceptional experiences.",
+  intro:
+    "Building the voice of Zynna and connecting luxury, design, and innovation with audiences across markets.",
 
-      quote:
-        "Operational excellence is about creating consistency, clarity and confidence at every stage of the journey.",
+  description:
+    "As the Chief Marketing Officer at Zynna, I lead the brand's marketing vision, communication, and growth initiatives, helping strengthen Zynna's position in the world of luxury window treatments and premium home furnishings. My focus is on building meaningful connections between the brand, our design philosophy, and the people who experience Zynna. From designer curtains and bespoke window treatments to premium furnishing fabrics and complete soft furnishing solutions, Zynna represents customization, craftsmanship, and exceptional design. I work towards translating these values into impactful brand experiences across digital platforms, strategic partnerships, dealer networks, and customer engagement. With a focus on innovation, market development, and brand building, my goal is to take the Zynna experience to new audiences while strengthening our legacy of creating elegant, distinctive, and personalized spaces.",
 
-      expertise: ["Operations", "Network", "Execution"],
-    },
+  quote:
+    "Great marketing doesn't just build a brand—it creates a lasting connection between a vision and the people who believe in it.",
+
+  expertise: ["Marketing", "Brand", "Growth"],
+},
+
+
 
     {
       number: "03",

@@ -56,7 +56,7 @@ const Header = () => {
           <div className="relative max-w-[1800px] mx-auto h-[40px] px-5 md:px-10 flex items-center justify-center">
 
             <p className="text-[11px] sm:text-xs md:text-sm text-gray-500 tracking-wide text-center">
-              Think Curtains Think Zynna
+              Think Curtains Think Zynna<sup className="text-[8px] sm:text-[9px]">TM</sup>
               <span className="hidden sm:inline">
                 &nbsp;&nbsp; India &nbsp;
               </span>

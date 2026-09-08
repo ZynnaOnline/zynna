@@ -615,7 +615,7 @@ const Portfolio = () => {
                       {project.title}
                     </h3>
 
-                    <span className="text-sm text-[#77716a]">↗</span>
+                    
                   </div>
                 </article>
               ))}

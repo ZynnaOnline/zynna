@@ -1,13 +1,13 @@
 import React from "react";
 
+
 const Vision = () => {
-  const pillars = [
-    "Zynna Curtains",
-    "Zynna Textiles",
-    "Zynna Portfolio",
-    "Zynna Home",
-    
-  ];
+const pillars = [
+  { name: "Zynna Curtains", link: "/curtains" },
+  { name: "Zynna Textiles", link: "/textiles" },
+  { name: "Zynna Portfolio", link: "/portfolio" },
+  { name: "Zynna Home", link: "/home" },
+];
 
   const values = [
     {
@@ -264,41 +264,38 @@ const Vision = () => {
     <div className="grid grid-cols-1 border-l border-t border-black/[0.10] sm:grid-cols-2 lg:grid-cols-4">
 
       {pillars.map((pillar, index) => (
+  <a
+    key={pillar.name}
+    href={pillar.link}
+    className="group flex min-h-[190px] flex-col justify-between border-b border-r border-black/[0.10] bg-[#f8f5ef] p-7 transition-all duration-300 hover:bg-white sm:min-h-[210px] sm:p-8 lg:min-h-[240px] lg:p-9"
+  >
 
-        <div
-          key={pillar}
-          className="group flex min-h-[190px] flex-col justify-between border-b border-r border-black/[0.10] bg-[#f8f5ef] p-7 transition-all duration-300 hover:bg-white sm:min-h-[210px] sm:p-8 lg:min-h-[240px] lg:p-9"
-        >
+    <div className="flex items-start justify-between">
 
-          {/* NUMBER + ARROW */}
-          <div className="flex items-start justify-between">
+      <span className="font-serif text-[30px] text-[#c8c1b8]">
+        0{index + 1}
+      </span>
 
-            <span className="font-serif text-[30px] text-[#c8c1b8]">
-              0{index + 1}
-            </span>
+      <span className="flex h-7 w-7 items-center justify-center rounded-full border border-black/[0.12] text-xs text-[#77716a] transition-transform duration-300 group-hover:translate-x-1">
+        ↗
+      </span>
 
-            <span className="flex h-7 w-7 items-center justify-center rounded-full border border-black/[0.12] text-xs text-[#77716a] transition-transform duration-300 group-hover:translate-x-1">
-              ↗
-            </span>
+    </div>
 
-          </div>
+    <div>
 
-          {/* CONTENT */}
-          <div>
+      <p className="mb-3 text-[9px] uppercase tracking-[2px] text-[#99928a]">
+        Zynna
+      </p>
 
-            <p className="mb-3 text-[9px] uppercase tracking-[2px] text-[#99928a]">
-              Zynna
-            </p>
+      <h3 className="font-serif text-[23px] leading-tight text-[#333] sm:text-[25px]">
+        {pillar.name}
+      </h3>
 
-            <h3 className="font-serif text-[23px] leading-tight text-[#333] sm:text-[25px]">
-              {pillar}
-            </h3>
+    </div>
 
-          </div>
-
-        </div>
-
-      ))}
+  </a>
+))}
 
     </div>
 
