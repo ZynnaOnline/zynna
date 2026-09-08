@@ -352,9 +352,6 @@ const Portfolio = () => {
                         {String(index + 1).padStart(2, "0")}
                       </span>
 
-                      <span className="w-7 h-7 rounded-full border border-black/[0.12] flex items-center justify-center text-xs text-[#77716a] transition-transform duration-300 group-hover:rotate-45">
-                        ↗
-                      </span>
                     </div>
 
                     <p className="font-serif text-[20px] sm:text-[22px] lg:text-[24px] leading-[1.3] text-[#353535] max-w-[280px]">

@@ -328,7 +328,7 @@ const Journey = () => {
                   text-[#6f232a]
                 "
               >
-                The Five Pillars
+                The Four Pillars
                 <br />
                 of Zynna
               </h2>
