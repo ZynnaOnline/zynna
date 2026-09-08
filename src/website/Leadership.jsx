@@ -11,10 +11,10 @@ const Leadership = () => {
   const [expandedCard, setExpandedCard] = useState(null);
 
   const desktopBanner =
-    "https://res.cloudinary.com/pvxnpawn/image/upload/v1787552358/a_generate_a_image_in_.png";
+    "https://res.cloudinary.com/pvxnpawn/image/upload/v1788848506/learership.png";
 
   const mobileBanner =
-    "https://res.cloudinary.com/pvxnpawn/image/upload/v1787552358/a_generate_a_image_in_.png";
+    "https://res.cloudinary.com/pvxnpawn/image/upload/v1788848506/learership.png";
 
   const leaders = [
     {
@@ -104,7 +104,7 @@ const Leadership = () => {
           HERO
       ========================================================= */}
 
-      <section className="relative min-h-[680px] h-[88vh] max-h-[980px] overflow-hidden bg-[#211718]">
+      <section className="relative min-h-[480px] h-[88vh] max-h-[580px] overflow-hidden bg-[#211718]">
 
         <picture className="absolute inset-0 h-full w-full">
           <source media="(max-width: 768px)" srcSet={mobileBanner} />
@@ -117,82 +117,12 @@ const Leadership = () => {
         </picture>
 
         {/* Cinematic overlays */}
-        <div className="absolute inset-0 bg-black/45" />
+        <div className="absolute inset-0 bg-black/15" />
 
-        <div className="absolute inset-0 bg-gradient-to-b from-black/10 via-transparent to-black/75" />
+        <div className="absolute inset-0 bg-gradient-to-b from-black/10 via-transparent to-black/15" />
 
-        <div className="absolute inset-0 bg-gradient-to-r from-black/35 via-transparent to-transparent" />
+        <div className="absolute inset-0 bg-gradient-to-r from-black/15 via-transparent to-transparent" />
 
-        {/* Hero Content */}
-        <div className="relative z-10 flex h-full items-end">
-
-          <div className="mx-auto w-full max-w-[1600px] px-6 pb-20 sm:px-10 sm:pb-24 md:px-16 md:pb-28 lg:px-20 xl:px-24">
-
-            <div className="max-w-[1100px]">
-
-              {/* Eyebrow */}
-              <div className="mb-7 flex items-center gap-4 md:mb-10">
-
-                <span className="h-px w-10 bg-[#d6b7a5] md:w-16" />
-
-                <span className="text-[9px] uppercase tracking-[0.38em] text-white/75 sm:text-[10px] md:text-xs">
-                  The people behind the vision
-                </span>
-
-              </div>
-
-              {/* Heading */}
-              <h1
-                className="
-                  font-serif
-                  text-[62px]
-                  font-normal
-                  leading-[0.82]
-                  tracking-[-0.055em]
-                  text-white
-                  sm:text-[82px]
-                  md:text-[110px]
-                  lg:text-[140px]
-                  xl:text-[165px]
-                "
-              >
-                Leadership
-              </h1>
-
-              <div className="mt-8 flex flex-col gap-8 sm:mt-10 md:flex-row md:items-end md:justify-between">
-
-                <p className="max-w-[650px] text-[15px] font-light leading-[1.8] text-white/80 sm:text-lg md:text-xl">
-                  Where design meets direction.
-                  <br />
-                  Where ideas become systems,
-                  <br className="hidden sm:block" />
-                  and ambition becomes architecture.
-                </p>
-
-              </div>
-
-            </div>
-
-          </div>
-
-        </div>
-
-        {/* Hero Footer */}
-        <div className="absolute bottom-6 left-6 right-6 z-20 sm:left-10 sm:right-10 md:bottom-8 md:left-16 md:right-16 lg:left-20 lg:right-20">
-
-          <div className="flex items-end justify-between border-t border-white/20 pt-4">
-
-            <span className="text-[8px] uppercase tracking-[0.32em] text-white/50 sm:text-[9px]">
-              ZYNNA / LEADERSHIP
-            </span>
-
-            <span className="text-right text-[8px] uppercase tracking-[0.32em] text-white/50 sm:text-[9px]">
-              EST. DESIGN • INDIA
-            </span>
-
-          </div>
-
-        </div>
 
       </section>
 
