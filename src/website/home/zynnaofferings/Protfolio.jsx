@@ -86,7 +86,7 @@ const clientNetwork = [
       ["The Maurya Sheraton", "https://www.google.com/s2/favicons?domain=itchotels.com&sz=128"],
       ["Westin Hotels & Resorts", "https://www.google.com/s2/favicons?domain=marriott.com&sz=128"],
       ["Grand Hyatt", "https://www.google.com/s2/favicons?domain=hyatt.com&sz=128"],
-      ["Ramada", "https://www.google.com/s2/favicons?domain=wyndhamhotels.com&sz=128"],
+      ["Ramada", "https://www.wyndhamhotels.com/content/dam/images/global/logos/ra_bywynd_rgb_solid.svg"],
       ["Shangri-La", "https://www.google.com/s2/favicons?domain=shangri-la.com&sz=128"],
       ["The Leela", "https://www.google.com/s2/favicons?domain=theleela.com&sz=128"],
       ["Le Meridien", "https://www.google.com/s2/favicons?domain=marriott.com&sz=128"],
@@ -103,8 +103,8 @@ const clientNetwork = [
     logos: [
       ["Soho House", "https://www.google.com/s2/favicons?domain=sohohouse.com&sz=128"],
       ["Hyatt", "https://www.google.com/s2/favicons?domain=hyatt.com&sz=128"],
-      ["The Park", "https://www.google.com/s2/favicons?domain=theparkhotels.com&sz=128"],
-      ["KC Grand", "https://www.google.com/s2/favicons?domain=hotelkcgrand.com&sz=128"]
+      ["The Park", "https://www.theparkhotels.com/images/component_images/footer-logo.png"],
+      ["KC Grand", "https://www.kchotels.in/images/kchotels.gif"]
     ]
   },
   {
@@ -113,7 +113,7 @@ const clientNetwork = [
     logos: [
       ["The Kingsbury", "https://www.google.com/s2/favicons?domain=thekingsburyhotel.com&sz=128"],
       ["Centara", "https://www.google.com/s2/favicons?domain=centarahotelsresorts.com&sz=128"],
-      ["Soaltee", "https://www.google.com/s2/favicons?domain=soaltee.com&sz=128"],
+      ["Soaltee", "https://soaltee.com/uploads/configurations/1734672391170479715517042712161702985306.soaltee-logo-header.svg"],
       ["Cinnamon Hotels", "https://www.google.com/s2/favicons?domain=cinnamonhotels.com&sz=128"],
       ["Quality Inn", "https://www.google.com/s2/favicons?domain=choicehotels.com&sz=128"],
       ["Radisson", "https://www.google.com/s2/favicons?domain=radissonhotels.com&sz=128"]
@@ -123,8 +123,8 @@ const clientNetwork = [
     title: "Clubs & Cultural Centers",
     description: "Our premier social and cultural patrons include the India Habitat Center, Delhi Gymkhana, Chelmsford Club of India, The DLF City Club Gurgaon, Qutab Golf Course Club, and the National Sports Club of India (NSCI).",
     logos: [
-      ["India Habitat Centre", "https://www.google.com/s2/favicons?domain=indiahabitat.org&sz=128"],
-      ["Delhi Gymkhana Club", "https://www.google.com/s2/favicons?domain=delhigymkhana.com&sz=128"],
+      ["India Habitat Centre", "https://indiahabitat.org//assets/user/img/logo.png"],
+      ["Delhi Gymkhana Club", "https://delhigymkhana.org.in/wp-content/uploads/2022/03/dgkl.png"],
       ["NSCI", "https://www.google.com/s2/favicons?domain=nsci.co.in&sz=128"],
       ["DLF", "https://www.google.com/s2/favicons?domain=dlf.in&sz=128"]
     ]
@@ -133,16 +133,16 @@ const clientNetwork = [
     title: "Banks and Financial Institutions",
     description: "In the financial sector, we serve leading organizations such as American Express Bank and Jammu & Kashmir Bank.",
     logos: [
-      ["American Express", "https://www.google.com/s2/favicons?domain=americanexpress.com&sz=128"],
-      ["Jammu & Kashmir Bank", "https://www.google.com/s2/favicons?domain=jkbank.com&sz=128"]
+      ["American Express", "https://www.aexp-static.com/cdaas/one/statics/axp-static-assets/1.8.0/package/dist/img/logos/dls-logo-bluebox-solid.svg"],
+      ["Jammu & Kashmir Bank", "https://res.cloudinary.com/pvxnpawn/image/upload/v1788852267/j_klogo.png"]
     ]
   },
   {
     title: "Embassies & Consulates",
     description: "Our diplomatic clientele features key international bodies including The Egypt Embassy, The Embassy of Saudi Arabia, The Iraq Embassy, The Canadian High Commission, The American Embassy, The Botswana High Commission, The Namibia High Commission, and The Embassy of South Africa.",
     logos: [
-      ["Egypt Embassy", "https://www.google.com/s2/favicons?domain=egyptembassy.net&sz=128"],
-      ["Saudi Arabia", "https://www.google.com/s2/favicons?domain=embassies.mofa.gov.sa&sz=128"],
+      ["Egypt Embassy", "https://res.cloudinary.com/pvxnpawn/image/upload/v1788851308/logosa.svg"],
+      ["Saudi Arabia", "https://res.cloudinary.com/pvxnpawn/image/upload/v1788851374/embassy_logo.png"],
       ["Canada", "https://www.google.com/s2/favicons?domain=international.gc.ca&sz=128"],
       ["United States", "https://www.google.com/s2/favicons?domain=usembassy.gov&sz=128"],
       ["South Africa", "https://www.google.com/s2/favicons?domain=dirco.gov.za&sz=128"]
@@ -152,7 +152,7 @@ const clientNetwork = [
     title: "Defense",
     description: "We are honored to serve the Indian Army as part of our esteemed patrons.",
     logos: [
-      ["Indian Army", "https://www.google.com/s2/favicons?domain=indianarmy.nic.in&sz=128"]
+      ["Indian Army", "https://res.cloudinary.com/pvxnpawn/image/upload/v1788852268/armyindialogo.png"],
     ]
   },
   {
@@ -161,7 +161,7 @@ const clientNetwork = [
     logos: [
       ["Delhi Public School", "https://www.google.com/s2/favicons?domain=dpsfamily.org&sz=128"],
       ["Springdales School", "https://www.google.com/s2/favicons?domain=springdales.com&sz=128"],
-      ["Jesus & Mary", "https://www.google.com/s2/favicons?domain=cjmdelhi.com&sz=128"]
+      ["Jesus & Mary", "https://res.cloudinary.com/pvxnpawn/image/upload/v1788851006/logo.png"],
     ]
   },
   {
@@ -169,7 +169,7 @@ const clientNetwork = [
     description: "Our corporate portfolio includes industry leaders like PVR - INOX, Modi Rubber, Aditya Birla Group, Sonalika Tractors, The Vatika Group, and Elan Builders.",
     logos: [
       ["PVR INOX", "https://www.google.com/s2/favicons?domain=pvrinox.com&sz=128"],
-      ["Aditya Birla Group", "https://www.google.com/s2/favicons?domain=adityabirla.com&sz=128"],
+      ["Aditya Birla Group", "https://www.adityabirla.com/favicon.ico"],
       ["Sonalika Tractors", "https://www.google.com/s2/favicons?domain=sonalika.com&sz=128"],
       ["Vatika Group", "https://www.google.com/s2/favicons?domain=vatikagroup.com&sz=128"],
       ["Elan", "https://www.google.com/s2/favicons?domain=elan.co.in&sz=128"]
@@ -615,7 +615,7 @@ const Portfolio = () => {
                       {project.title}
                     </h3>
 
-                    
+
                   </div>
                 </article>
               ))}
@@ -1061,7 +1061,7 @@ const Portfolio = () => {
                           <div className="flex w-full items-center gap-5 sm:gap-6 lg:gap-7">
 
                             <div className="flex h-16 w-20 shrink-0 items-center justify-start sm:h-20 sm:w-24 lg:h-24 lg:w-28">
-                              <img src={logo} alt={`${name} logo`} className="max-h-16 max-w-[88px] object-contain grayscale opacity-65 transition-all duration-500 group-hover:scale-105 group-hover:grayscale-0 group-hover:opacity-100 sm:max-h-20 sm:max-w-[105px] lg:max-h-24 lg:max-w-[120px]" loading="lazy" onError={(e) => { e.currentTarget.style.display = "none"; }} />
+                            <img src={logo} alt={`${name} logo`} className="max-h-16 max-w-[88px] object-contain grayscale opacity-65 transition-all duration-500 group-hover:scale-105 group-hover:grayscale-0 group-hover:opacity-100 sm:max-h-20 sm:max-w-[105px] lg:max-h-24 lg:max-w-[120px]"/>
                             </div>
 
                             <div className="min-w-0">

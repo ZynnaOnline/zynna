@@ -104,7 +104,7 @@ const Leadership = () => {
           HERO
       ========================================================= */}
 
-      <section className="relative min-h-[480px] h-[88vh] max-h-[580px] overflow-hidden bg-[#211718]">
+      <section className="relative min-h-[500px] h-[90vh] max-h-[600px] overflow-hidden bg-[#211718]">
 
         <picture className="absolute inset-0 h-full w-full">
           <source media="(max-width: 768px)" srcSet={mobileBanner} />
