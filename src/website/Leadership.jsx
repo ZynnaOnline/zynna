@@ -11,10 +11,10 @@ const Leadership = () => {
   const [expandedCard, setExpandedCard] = useState(null);
 
   const desktopBanner =
-    "https://res.cloudinary.com/pvxnpawn/image/upload/v1788848506/learership.png";
+    "https://res.cloudinary.com/pvxnpawn/image/upload/v1788927431/lead.png";
 
   const mobileBanner =
-    "https://res.cloudinary.com/pvxnpawn/image/upload/v1788848506/learership.png";
+    "https://res.cloudinary.com/pvxnpawn/image/upload/v1788927431/lead.png";
 
   const leaders = [
     {
