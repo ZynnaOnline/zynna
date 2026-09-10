@@ -14,9 +14,9 @@ const clientTypes = [
 const banners = [
   {
     desktopImage:
-      "https://res.cloudinary.com/pvxnpawn/image/upload/v1787552358/ChatGPT_Image_Aug_8_2026_12_12_19_PM.png",
+      "https://res.cloudinary.com/pvxnpawn/image/upload/v1789019891/4_1.png",
     mobileImage:
-      "https://res.cloudinary.com/pvxnpawn/image/upload/v1787552358/ChatGPT_Image_Aug_8_2026_12_12_19_PM.png",
+      "https://res.cloudinary.com/pvxnpawn/image/upload/v1789019891/4_1.png",
   },
 ];
 

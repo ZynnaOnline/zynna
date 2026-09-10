@@ -78,9 +78,9 @@ const homegrownBrands = [
 const banners = [
   {
     desktopImage:
-      "https://res.cloudinary.com/pvxnpawn/image/upload/v1787552357/ChatGPT_Image_Aug_8_2026_11_24_50_AM.png",
+      "https://res.cloudinary.com/pvxnpawn/image/upload/v1789019896/10.png",
     mobileImage:
-      "https://res.cloudinary.com/pvxnpawn/image/upload/v1787552357/ChatGPT_Image_Aug_8_2026_11_24_50_AM.png",
+      "https://res.cloudinary.com/pvxnpawn/image/upload/v1789019896/10.png",
   },
 ];
 

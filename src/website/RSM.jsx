@@ -71,20 +71,59 @@ const RSM = () => {
       {/* =========================================================
     RSM HERO BANNER
      ========================================================= */}
-      <section className="relative w-full min-h-[65vh] sm:min-h-[70vh] flex items-center justify-center overflow-hidden ">
+      {/* =========================================================
+    RSM HERO BANNER
+========================================================= */}
 
-        {/* Background Image */}
-        <div
-          className="absolute inset-0 bg-cover bg-center"
-          style={{
-            backgroundImage:
-              "url('https://res.cloudinary.com/pvxnpawn/image/upload/v1787640262/Masterclass.png')",
-          }}
-        />
+<section className="relative w-full min-h-[65vh] sm:min-h-[80vh] lg:min-h-[82vh] flex items-center justify-center overflow-hidden">
 
-       
+  {/* Background Image */}
+  <div
+    className="absolute inset-0 bg-cover bg-center"
+    style={{
+      backgroundImage:
+        "url('https://res.cloudinary.com/pvxnpawn/image/upload/v1789019896/RSM_Banner_pic.png')",
+    }}
+  />
 
-      </section>
+  {/* Right Side Overlay */}
+  <div className="absolute inset-0 bg-gradient-to-l from-black/65 via-black/20 to-transparent" />
+
+  {/* Hero Content */}
+  <div className="relative z-10 w-full max-w-[1400px] mx-auto px-6 sm:px-10 lg:px-16">
+
+    <div className="ml-auto max-w-[560px] text-white text-right">
+
+      <p className="uppercase tracking-[0.35em] text-[9px] sm:text-[11px] text-white/75 mb-5">
+        Reteish Sharma Masterclass
+      </p>
+
+      <h1 className="font-serif text-[42px] sm:text-[56px] md:text-[68px] lg:text-[76px] leading-[0.98] font-normal tracking-[-0.02em]">
+        From Vision
+        <br />
+        To Value
+      </h1>
+
+      <div className="w-14 h-px bg-white/70 ml-auto mt-7 mb-7" />
+
+      <p className="text-[13px] sm:text-[15px] leading-[1.8] text-white/80 max-w-[480px] ml-auto">
+        Learn the thinking, strategy and practical principles
+        behind building a distinctive brand and creating
+        meaningful business growth.
+      </p>
+
+      <div className="mt-8">
+
+     
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
 
 
       {/* =========================================================

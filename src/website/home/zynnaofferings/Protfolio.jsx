@@ -4,17 +4,17 @@ const projects = [
   {
     title: "Green Park, New Delhi",
     image:
-      "https://res.cloudinary.com/pvxnpawn/image/upload/v1787552359/b_generate_a_image_tha.png",
+      "https://res.cloudinary.com/pvxnpawn/image/upload/v1789019890/6.png",
   },
   {
     title: "Gurugram",
     image:
-      "https://res.cloudinary.com/pvxnpawn/image/upload/v1787552358/a_generate_a_ultra_lux.png",
+      "https://res.cloudinary.com/pvxnpawn/image/upload/v1789019890/2.png",
   },
   {
     title: "Vasant Vihar, New Delhi",
     image:
-      "https://res.cloudinary.com/pvxnpawn/image/upload/v1787552357/ChatGPT_Image_Aug_8_2026_11_24_50_AM.png",
+      "https://res.cloudinary.com/pvxnpawn/image/upload/v1789019890/7.png",
   },
 ];
 
@@ -52,9 +52,9 @@ const whyChoose = [
 const banners = [
   {
     desktopImage:
-      "https://res.cloudinary.com/pvxnpawn/image/upload/v1787552359/b_generate_a_image_tha.png",
+      "https://res.cloudinary.com/pvxnpawn/image/upload/v1789019894/1_1.png",
     mobileImage:
-      "https://res.cloudinary.com/pvxnpawn/image/upload/v1787552359/b_generate_a_image_tha.png",
+      "https://res.cloudinary.com/pvxnpawn/image/upload/v1789019894/1_1.png",
   },
 ];
 
@@ -300,7 +300,7 @@ const Portfolio = () => {
             <div className="lg:col-span-5">
               <div className="overflow-hidden">
                 <img
-                  src={projects[0].image}
+                  src="https://res.cloudinary.com/pvxnpawn/image/upload/v1789019892/8.png"
                   alt="Zynna Projects luxury furnishing"
                   className="w-full h-[330px] sm:h-[420px] lg:h-[560px] object-cover"
                 />
@@ -631,7 +631,7 @@ const Portfolio = () => {
               <div className="lg:col-span-5">
                 <div className="bg-white p-3 sm:p-4">
                   <img
-                    src={projects[1].image}
+                    src="https://res.cloudinary.com/pvxnpawn/image/upload/v1789019891/3.png"
                     alt="Zynna commercial project"
                     className="w-full h-[350px] sm:h-[450px] lg:h-[560px] object-cover"
                   />

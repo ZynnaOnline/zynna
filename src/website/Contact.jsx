@@ -28,18 +28,18 @@ const Contact = () => {
 
         {/* Background */}
         <div
-          className="absolute inset-0 bg-cover bg-center opacity-30"
+          className="absolute inset-0 bg-cover bg-center opacity-80"
           style={{
             backgroundImage:
-              "url('https://res.cloudinary.com/pvxnpawn/image/upload/v1787638907/zynna_home.._kvwaka.png')",
+              "url('https://res.cloudinary.com/pvxnpawn/image/upload/v1789019889/2_1.png')",
           }}
         />
 
-        <div className="absolute inset-0 bg-black/50" />
+        <div className="absolute inset-0 bg-black/20" />
 
         <div className="relative z-10 max-w-[900px] mx-auto text-center text-white">
 
-          <p className="uppercase tracking-[4px] text-[11px] sm:text-sm text-white/70 mb-5">
+          <p className="uppercase tracking-[4px] text-[11px] sm:text-sm text-white/60 mb-5">
             Get In Touch
           </p>
 

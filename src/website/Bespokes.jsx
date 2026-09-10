@@ -67,13 +67,13 @@ const Bespokes = () => {
           className="absolute inset-0 bg-cover bg-center"
           style={{
             backgroundImage:
-              "url('https://res.cloudinary.com/pvxnpawn/image/upload/v1787638907/zynna_home.._kvwaka.png')",
+              "url('https://res.cloudinary.com/pvxnpawn/image/upload/v1789019897/15.png')",
           }}
         />
 
-        <div className="absolute inset-0 bg-black/55" />
+        <div className="absolute inset-0 bg-black/35" />
 
-        <div className="absolute inset-0 bg-gradient-to-b from-black/10 via-black/20 to-black/60" />
+        <div className="absolute inset-0 bg-gradient-to-b from-black/10 via-black/20 to-black/30" />
 
         <div className="relative z-10 max-w-[900px] mx-auto text-center text-white">
 
@@ -144,7 +144,7 @@ const Bespokes = () => {
           <div className="relative h-[420px] sm:h-[520px] lg:h-[650px] rounded-[22px] overflow-hidden">
 
             <img
-              src="https://res.cloudinary.com/pvxnpawn/image/upload/v1787552357/ChatGPT_Image_Aug_8_2026_11_24_50_AM.png"
+              src="https://res.cloudinary.com/pvxnpawn/image/upload/v1789019890/1.png"
               alt="Zynna bespoke interior"
               className="w-full h-full object-cover"
             />
@@ -424,7 +424,7 @@ const Bespokes = () => {
             <div className="h-[420px] sm:h-[500px] lg:h-[600px] rounded-[22px] overflow-hidden">
 
               <img
-                src="https://res.cloudinary.com/pvxnpawn/image/upload/v1787552357/ChatGPT_Image_Aug_7_2026_05_24_37_PM.png"
+                src="https://res.cloudinary.com/pvxnpawn/image/upload/v1789019893/4.png"
                 alt="Bespoke Zynna space"
                 className="w-full h-full object-cover"
               />

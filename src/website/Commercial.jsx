@@ -56,13 +56,13 @@ const Commercial = () => {
           className="absolute inset-0 bg-cover bg-center"
           style={{
             backgroundImage:
-              "url('https://res.cloudinary.com/pvxnpawn/image/upload/v1787552358/a_generate_a_ultra_lux_2.png')",
+              "url('https://res.cloudinary.com/pvxnpawn/image/upload/v1789019900/13.png')",
           }}
         />
 
-        <div className="absolute inset-0 bg-black/60" />
+        <div className="absolute inset-0 bg-black/30" />
 
-        <div className="absolute inset-0 bg-gradient-to-b from-black/10 via-black/20 to-black/60" />
+        <div className="absolute inset-0 bg-gradient-to-b from-black/10 via-black/20 to-black/30" />
 
         <div className="relative z-10 max-w-[900px] mx-auto text-center text-white">
 
@@ -136,7 +136,7 @@ const Commercial = () => {
           <div className="relative h-[420px] sm:h-[520px] lg:h-[650px] rounded-[22px] overflow-hidden">
 
             <img
-              src="https://res.cloudinary.com/pvxnpawn/image/upload/v1787552357/ChatGPT_Image_Aug_8_2026_11_24_50_AM.png"
+              src="https://res.cloudinary.com/pvxnpawn/image/upload/v1789019894/5.png"
               alt="Zynna commercial space"
               className="w-full h-full object-cover"
             />
@@ -315,7 +315,7 @@ const Commercial = () => {
               <div className="h-[300px] sm:h-[380px] overflow-hidden">
 
                 <img
-                  src="https://res.cloudinary.com/pvxnpawn/image/upload/v1787552358/a_generate_a_image_in_.png"
+                  src="https://res.cloudinary.com/pvxnpawn/image/upload/v1789019891/8_1.png"
                   alt="Hotel furnishing"
                   className="w-full h-full object-cover hover:scale-[1.04] transition-transform duration-700"
                 />
