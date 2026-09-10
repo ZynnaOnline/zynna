@@ -14,7 +14,7 @@ const Leadership = () => {
     "https://res.cloudinary.com/pvxnpawn/image/upload/v1788927431/lead.png";
 
   const mobileBanner =
-    "https://res.cloudinary.com/pvxnpawn/image/upload/v1788927431/lead.png";
+    "https://res.cloudinary.com/pvxnpawn/image/upload/v1789025638/Gemini_Generated_Image_9ytq8i9ytq8i9ytq.png";
 
   const leaders = [
     {
@@ -42,29 +42,29 @@ const Leadership = () => {
     },
 
 
-{
-  number: "02",
-  name: "RISHABH SHARMA",
-  firstName: "Rishabh",
-  lastName: "Sharma",
-  role: "Chief Marketing Officer",
-  shortRole: "CMO / Marketing",
-  discipline: "MARKETING • BRAND • GROWTH",
-  keyword: "CONNECTION",
-  image:
-    "https://res.cloudinary.com/pvxnpawn/image/upload/v1787641017/New_Zynna_Brochure_2_page-0005_qigg8f.jpg",
+    {
+      number: "02",
+      name: "RISHABH SHARMA",
+      firstName: "Rishabh",
+      lastName: "Sharma",
+      role: "Chief Marketing Officer",
+      shortRole: "CMO / Marketing",
+      discipline: "MARKETING • BRAND • GROWTH",
+      keyword: "CONNECTION",
+      image:
+        "https://res.cloudinary.com/pvxnpawn/image/upload/v1787641017/New_Zynna_Brochure_2_page-0005_qigg8f.jpg",
 
-  intro:
-    "Building the voice of Zynna and connecting luxury, design, and innovation with audiences across markets.",
+      intro:
+        "Building the voice of Zynna and connecting luxury, design, and innovation with audiences across markets.",
 
-  description:
-    "As the Chief Marketing Officer at Zynna, I lead the brand's marketing vision, communication, and growth initiatives, helping strengthen Zynna's position in the world of luxury window treatments and premium home furnishings. My focus is on building meaningful connections between the brand, our design philosophy, and the people who experience Zynna. From designer curtains and bespoke window treatments to premium furnishing fabrics and complete soft furnishing solutions, Zynna represents customization, craftsmanship, and exceptional design. I work towards translating these values into impactful brand experiences across digital platforms, strategic partnerships, dealer networks, and customer engagement. With a focus on innovation, market development, and brand building, my goal is to take the Zynna experience to new audiences while strengthening our legacy of creating elegant, distinctive, and personalized spaces.",
+      description:
+        "As the Chief Marketing Officer at Zynna, I lead the brand's marketing vision, communication, and growth initiatives, helping strengthen Zynna's position in the world of luxury window treatments and premium home furnishings. My focus is on building meaningful connections between the brand, our design philosophy, and the people who experience Zynna. From designer curtains and bespoke window treatments to premium furnishing fabrics and complete soft furnishing solutions, Zynna represents customization, craftsmanship, and exceptional design. I work towards translating these values into impactful brand experiences across digital platforms, strategic partnerships, dealer networks, and customer engagement. With a focus on innovation, market development, and brand building, my goal is to take the Zynna experience to new audiences while strengthening our legacy of creating elegant, distinctive, and personalized spaces.",
 
-  quote:
-    "Great marketing doesn't just build a brand—it creates a lasting connection between a vision and the people who believe in it.",
+      quote:
+        "Great marketing doesn't just build a brand—it creates a lasting connection between a vision and the people who believe in it.",
 
-  expertise: ["Marketing", "Brand", "Growth"],
-},
+      expertise: ["Marketing", "Brand", "Growth"],
+    },
 
 
 
@@ -104,7 +104,7 @@ const Leadership = () => {
           HERO
       ========================================================= */}
 
-      <section className="relative h-[72svh] min-h-[480px] sm:h-[78svh] sm:min-h-[520px] lg:h-[80vh] lg:min-h-[400px] lg:max-h-[1000px] overflow-hidden bg-[#211718]">
+      <section className="relative h-[75svh] min-h-[420px] sm:h-[78svh] sm:min-h-[520px] lg:h-[80vh] lg:min-h-[400px] lg:max-h-[1000px] overflow-hidden bg-[#211718]">
 
         <picture className="absolute inset-0 h-full w-full">
           <source media="(max-width: 768px)" srcSet={mobileBanner} />
@@ -112,7 +112,7 @@ const Leadership = () => {
           <img
             src={desktopBanner}
             alt="Zynna Leadership"
-            className="h-full w-full object-cover object-center"
+            className="h-full w-full object-cover object-center max-[768px]:object-[center_35%] max-[768px]:scale-[1.05]"
           />
         </picture>
 
@@ -122,7 +122,6 @@ const Leadership = () => {
         <div className="absolute inset-0 bg-gradient-to-b from-black/10 via-transparent to-black/15" />
 
         <div className="absolute inset-0 bg-gradient-to-r from-black/15 via-transparent to-transparent" />
-
 
       </section>
 
@@ -442,11 +441,10 @@ const Leadership = () => {
 
                           {isExpanded
                             ? leader.description
-                            : `${leader.description.slice(0, 245)}${
-                                leader.description.length > 245
-                                  ? "..."
-                                  : ""
-                              }`}
+                            : `${leader.description.slice(0, 245)}${leader.description.length > 245
+                              ? "..."
+                              : ""
+                            }`}
 
                         </p>
 
@@ -564,44 +562,44 @@ const Leadership = () => {
 
       </section>
 
-    
-{/* =========================================================
+
+      {/* =========================================================
     LEADERSHIP MODEL
 ========================================================= */}
 
-<section className="bg-white">
+      <section className="bg-white">
 
-  <div className="mx-auto max-w-[1600px] px-6 py-24 sm:px-10 sm:py-28 md:px-16 md:py-36 lg:px-20 lg:py-40 xl:px-24">
+        <div className="mx-auto max-w-[1600px] px-6 py-24 sm:px-10 sm:py-28 md:px-16 md:py-36 lg:px-20 lg:py-40 xl:px-24">
 
-    <div className="grid gap-14 lg:grid-cols-[220px_minmax(0,1fr)] lg:gap-20">
+          <div className="grid gap-14 lg:grid-cols-[220px_minmax(0,1fr)] lg:gap-20">
 
-      {/* =====================================================
+            {/* =====================================================
           SECTION LABEL
       ===================================================== */}
 
-      <div>
+            <div>
 
-        <span className="text-[9px] uppercase tracking-[0.34em] text-[#6f232a] sm:text-[10px]">
-          03 / Our Approach
-        </span>
+              <span className="text-[9px] uppercase tracking-[0.34em] text-[#6f232a] sm:text-[10px]">
+                03 / Our Approach
+              </span>
 
-        <div className="mt-5 h-px w-10 bg-[#6f232a]" />
+              <div className="mt-5 h-px w-10 bg-[#6f232a]" />
 
-      </div>
+            </div>
 
 
-      {/* =====================================================
+            {/* =====================================================
           MAIN CONTENT
       ===================================================== */}
 
-      <div>
+            <div>
 
-        {/* Heading */}
+              {/* Heading */}
 
-        <div className="max-w-[1050px]">
+              <div className="max-w-[1050px]">
 
-          <h2
-            className="
+                <h2
+                  className="
               font-serif
               text-[47px]
               font-normal
@@ -613,54 +611,54 @@ const Leadership = () => {
               lg:text-[82px]
               xl:text-[96px]
             "
-          >
-            Leadership is
-            <br />
+                >
+                  Leadership is
+                  <br />
 
-            <span className="italic text-[#6f232a]/55">
-              an operating system.
-            </span>
-          </h2>
+                  <span className="italic text-[#6f232a]/55">
+                    an operating system.
+                  </span>
+                </h2>
 
-        </div>
+              </div>
 
 
-        {/* =================================================
+              {/* =================================================
             LEADERSHIP PRINCIPLES
         ================================================= */}
 
-        <div className="mt-16 grid border-t border-black/10 sm:grid-cols-2 lg:mt-20 lg:grid-cols-4">
+              <div className="mt-16 grid border-t border-black/10 sm:grid-cols-2 lg:mt-20 lg:grid-cols-4">
 
-          {[
-            {
-              number: "01",
-              title: "THINK",
-              text:
-                "Question convention. Observe deeply. Design with intent.",
-            },
-            {
-              number: "02",
-              title: "BUILD",
-              text:
-                "Turn ideas into systems, experiences and measurable outcomes.",
-            },
-            {
-              number: "03",
-              title: "LEAD",
-              text:
-                "Create clarity, empower people and move with conviction.",
-            },
-            {
-              number: "04",
-              title: "EVOLVE",
-              text:
-                "Stay curious, adapt continuously and keep raising the standard.",
-            },
-          ].map((item, index) => (
+                {[
+                  {
+                    number: "01",
+                    title: "THINK",
+                    text:
+                      "Question convention. Observe deeply. Design with intent.",
+                  },
+                  {
+                    number: "02",
+                    title: "BUILD",
+                    text:
+                      "Turn ideas into systems, experiences and measurable outcomes.",
+                  },
+                  {
+                    number: "03",
+                    title: "LEAD",
+                    text:
+                      "Create clarity, empower people and move with conviction.",
+                  },
+                  {
+                    number: "04",
+                    title: "EVOLVE",
+                    text:
+                      "Stay curious, adapt continuously and keep raising the standard.",
+                  },
+                ].map((item, index) => (
 
-            <div
-              key={item.number}
-              className={`
+                  <div
+                    key={item.number}
+                    className={`
                 border-b
                 border-black/10
                 py-9
@@ -677,19 +675,19 @@ const Leadership = () => {
 
                 ${index === 3 ? "lg:border-r-0 lg:pr-0" : ""}
               `}
-            >
+                  >
 
-              {/* Number */}
+                    {/* Number */}
 
-              <span className="font-serif text-[27px] leading-none text-[#6f232a]/35">
-                {item.number}
-              </span>
+                    <span className="font-serif text-[27px] leading-none text-[#6f232a]/35">
+                      {item.number}
+                    </span>
 
 
-              {/* Title */}
+                    {/* Title */}
 
-              <h4
-                className="
+                    <h4
+                      className="
                   mt-10
                   text-[10px]
                   font-medium
@@ -698,20 +696,20 @@ const Leadership = () => {
                   text-[#6f232a]
                   sm:text-[11px]
                 "
-              >
-                {item.title}
-              </h4>
+                    >
+                      {item.title}
+                    </h4>
 
 
-              {/* Divider */}
+                    {/* Divider */}
 
-              <div className="mt-5 h-px w-8 bg-[#6f232a]/35" />
+                    <div className="mt-5 h-px w-8 bg-[#6f232a]/35" />
 
 
-              {/* Description */}
+                    {/* Description */}
 
-              <p
-                className="
+                    <p
+                      className="
                   mt-5
                   max-w-[270px]
                   text-[13px]
@@ -719,25 +717,25 @@ const Leadership = () => {
                   text-[#666]
                   sm:text-[14px]
                 "
-              >
-                {item.text}
-              </p>
+                    >
+                      {item.text}
+                    </p>
 
-            </div>
+                  </div>
 
-          ))}
+                ))}
 
-        </div>
+              </div>
 
 
-        {/* =================================================
+              {/* =================================================
             BOTTOM STATEMENT
         ================================================= */}
 
-        <div className="mt-16 border-t border-black/10 pt-8 md:mt-20">
+              <div className="mt-16 border-t border-black/10 pt-8 md:mt-20">
 
-          <p
-            className="
+                <p
+                  className="
               max-w-[850px]
               font-serif
               text-[20px]
@@ -747,21 +745,21 @@ const Leadership = () => {
               sm:text-[23px]
               md:text-[27px]
             "
-          >
-            The strongest leadership does not simply direct the future.
-            It creates the clarity, culture and systems that allow people
-            to build it together.
-          </p>
+                >
+                  The strongest leadership does not simply direct the future.
+                  It creates the clarity, culture and systems that allow people
+                  to build it together.
+                </p>
+
+              </div>
+
+            </div>
+
+          </div>
 
         </div>
 
-      </div>
-
-    </div>
-
-  </div>
-
-</section>
+      </section>
 
     </main>
   );

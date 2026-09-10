@@ -50,45 +50,40 @@ const Commercial = () => {
       {/* =========================================================
           HERO
       ========================================================= */}
-      <section className="relative min-h-[65vh] sm:min-h-[70vh] flex items-center justify-center px-6 lg:px-20 overflow-hidden bg-[#f8f5ef]">
+      <section className="relative min-h-[65vh] sm:min-h-[70vh] lg:min-h-[70vh] flex items-center justify-center px-5 sm:px-6 lg:px-20 overflow-hidden bg-[#f8f5ef]">
 
-        <div
-          className="absolute inset-0 bg-cover bg-center"
-          style={{
-            backgroundImage:
-              "url('https://res.cloudinary.com/pvxnpawn/image/upload/v1789019900/13.png')",
-          }}
-        />
+  <div
+    className="absolute inset-0 bg-cover bg-center sm:bg-center"
+    style={{
+      backgroundImage:
+        "url('https://res.cloudinary.com/pvxnpawn/image/upload/v1789019900/13.png')",
+    }}
+  />
 
-        <div className="absolute inset-0 bg-black/30" />
+  <div className="absolute inset-0 bg-black/30" />
 
-        <div className="absolute inset-0 bg-gradient-to-b from-black/10 via-black/20 to-black/30" />
+  <div className="absolute inset-0 bg-gradient-to-b from-black/10 via-black/20 to-black/30" />
 
-        <div className="relative z-10 max-w-[900px] mx-auto text-center text-white">
+  <div className="relative z-10 w-full max-w-[900px] mx-auto text-center text-white">
 
-          <p className="uppercase tracking-[4px] text-[10px] sm:text-xs text-white/60">
-            Zynna Commercial
-          </p>
+    <p className="uppercase tracking-[3px] sm:tracking-[4px] text-[9px] sm:text-xs text-white/60">
+      Zynna Commercial
+    </p>
 
-          <h1 className="font-serif font-normal text-[46px] sm:text-[62px] lg:text-[80px] leading-[1.02] mt-5">
-            Spaces Designed
-            <br />
-            <span className="italic">to Perform.</span>
-          </h1>
+    <h1 className="font-serif font-normal text-[38px] leading-[1.05] sm:text-[62px] lg:text-[80px] sm:leading-[1.02] mt-4 sm:mt-5">
+      Spaces Designed
+      <br />
+      <span className="italic">to Perform.</span>
+    </h1>
 
-          <p className="max-w-[680px] mx-auto mt-7 text-white/70 text-[14px] sm:text-[16px] leading-7">
-            Thoughtfully considered curtain and furnishing solutions for
-            commercial, hospitality, educational and institutional spaces.
-          </p>
+    <p className="max-w-[680px] mx-auto mt-5 sm:mt-7 text-white/70 text-[12px] sm:text-[16px] leading-6 sm:leading-7 px-2 sm:px-0">
+      Thoughtfully considered curtain and furnishing solutions for
+      commercial, hospitality, educational and institutional spaces.
+    </p>
 
-          <div className="mt-9">
+  </div>
 
-           
-
-          </div>
-
-        </div>
-      </section>
+</section>
 
 
       {/* =========================================================

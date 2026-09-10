@@ -188,82 +188,44 @@ const Portfolio = () => {
           HERO BANNER
       ===================================================== */}
 
-      <section
-        className="
-    relative
-    w-full
-    min-h-[68vh]
-    overflow-hidden
-    bg-[#f8f5ef]
-    sm:min-h-[72vh]
-  "
-      >
+      <section className="relative w-full min-h-[55vh] overflow-hidden bg-[#f8f5ef] sm:min-h-[72vh]">
+
         {/* HERO IMAGE */}
-        <picture
-          className="
-      absolute
-      inset-0
-      block
-      h-full
-      w-full
-    "
-        >
+        <picture className="absolute inset-0 block h-full w-full">
           <source media="(max-width: 768px)" srcSet={banners[0].mobileImage} />
 
           <img
             src={banners[0].desktopImage}
             alt="Zynna Portfolio"
-            className="
-        block
-        h-full
-        w-full
-        object-cover
-        object-center
-      "
+            className="block h-full w-full object-cover object-center max-[768px]:object-[center_35%]"
           />
         </picture>
 
         {/* BLACK OVERLAY */}
-        <div
-          className="
-      pointer-events-none
-      absolute
-      inset-0
-      bg-black/55
-    "
-        />
+        <div className="pointer-events-none absolute inset-0 bg-black/55" />
 
         {/* HERO TEXT */}
-        <div
-          className="
-      absolute
-      inset-0
-      z-10
-      flex
-      items-center
-      justify-center
-      px-6
-      text-center
-      sm:px-10
-    "
-        >
-          <div className="max-w-[900px]">
-            <p className="mb-4 text-[10px] font-medium uppercase tracking-[4px] text-white/70 sm:text-xs">
+        <div className="absolute inset-0 z-10 flex items-center justify-center px-5 text-center sm:px-10">
+          <div className="w-full max-w-[900px]">
+
+            <p className="mb-3 text-[9px] font-medium uppercase tracking-[3px] text-white/70 sm:mb-4 sm:text-xs sm:tracking-[4px]">
               Zynna Portfolio
             </p>
 
-            <h1 className="font-serif text-[40px] leading-[1.05] text-white sm:text-[55px] lg:text-[72px]">
+            <h1 className="font-serif text-[34px] leading-[1.08] text-white sm:text-[55px] lg:text-[72px]">
               Spaces That
               <br />
               Inspire Possibility
             </h1>
 
-            <p className="mx-auto mt-6 max-w-[680px] text-[14px] leading-7 text-white/75 sm:text-[16px]">
+            <p className="mx-auto mt-5 max-w-[680px] text-[13px] leading-6 text-white/75 sm:mt-6 sm:text-[16px] sm:leading-7">
               A collection of thoughtfully delivered spaces, bringing together
               design, functionality, and enduring quality across every project.
             </p>
+
           </div>
         </div>
+
       </section>
 
       {/* =====================================================
@@ -1061,7 +1023,7 @@ const Portfolio = () => {
                           <div className="flex w-full items-center gap-5 sm:gap-6 lg:gap-7">
 
                             <div className="flex h-16 w-20 shrink-0 items-center justify-start sm:h-20 sm:w-24 lg:h-24 lg:w-28">
-                            <img src={logo} alt={`${name} logo`} className="max-h-16 max-w-[88px] object-contain grayscale opacity-65 transition-all duration-500 group-hover:scale-105 group-hover:grayscale-0 group-hover:opacity-100 sm:max-h-20 sm:max-w-[105px] lg:max-h-24 lg:max-w-[120px]"/>
+                              <img src={logo} alt={`${name} logo`} className="max-h-16 max-w-[88px] object-contain grayscale opacity-65 transition-all duration-500 group-hover:scale-105 group-hover:grayscale-0 group-hover:opacity-100 sm:max-h-20 sm:max-w-[105px] lg:max-h-24 lg:max-w-[120px]" />
                             </div>
 
                             <div className="min-w-0">

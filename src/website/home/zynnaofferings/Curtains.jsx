@@ -32,20 +32,13 @@ const Curtains = () => {
       ========================================================= */}
 
       <section className="relative w-full overflow-hidden bg-black">
-        <picture className="block h-full w-full">
+        <picture className="block w-full h-[55vh] min-h-[420px] sm:h-[72vh] sm:min-h-[520px]">
           <source media="(max-width: 768px)" srcSet={banners[0].mobileImage} />
 
           <img
             src={banners[0].desktopImage}
             alt="Zynna Curtains"
-            className="
-        block
-        h-[62vh]
-        min-h-[68vh]
-        w-full
-        object-cover
-        object-center
-      "
+            className="block w-full h-full object-cover object-center max-[768px]:object-[center_35%]"
           />
         </picture>
 
@@ -53,18 +46,19 @@ const Curtains = () => {
         <div className="absolute inset-0 bg-black/55" />
 
         {/* TEXT CONTENT */}
-        <div className="absolute inset-0 z-10 flex items-center justify-center px-6 text-center sm:px-10">
-          <div className="max-w-[900px]">
-            <p className="mb-4 text-[10px] font-medium uppercase tracking-[4px] text-white/70 sm:text-xs">
+        <div className="absolute inset-0 z-10 flex items-center justify-center px-5 text-center sm:px-10">
+          <div className="w-full max-w-[900px]">
+            <p className="mb-3 text-[9px] font-medium uppercase tracking-[3px] text-white/70 sm:mb-4 sm:text-xs sm:tracking-[4px]">
               Zynna Curtains
             </p>
-            <h1 className="font-serif text-[40px] leading-[1.05] text-white sm:text-[55px] lg:text-[72px]">
+
+            <h1 className="font-serif text-[34px] leading-[1.08] text-white sm:text-[55px] lg:text-[72px]">
               Draped With
               <br />
               Timeless Elegance
             </h1>
 
-            <p className="mx-auto mt-6 max-w-[680px] text-[14px] leading-7 text-white/75 sm:text-[16px]">
+            <p className="mx-auto mt-5 max-w-[680px] text-[13px] leading-6 text-white/75 sm:mt-6 sm:text-[16px] sm:leading-7">
               Thoughtfully designed curtain solutions that frame every space
               with softness, sophistication, and effortless character.
             </p>

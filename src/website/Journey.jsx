@@ -6,7 +6,7 @@ const Journey = () => {
     "https://res.cloudinary.com/pvxnpawn/image/upload/v1787641017/WhatsApp_Image_2026-06-08_at_18.14.25_cdhbnb.jpg";
 
   const mobileBanner =
-    "https://res.cloudinary.com/pvxnpawn/image/upload/v1787641017/WhatsApp_Image_2026-06-08_at_18.14.25_cdhbnb.jpg";
+    "https://res.cloudinary.com/pvxnpawn/image/upload/v1789025639/Gemini_Generated_Image_x7jtdox7jtdox7jt.png";
 
   const verticals = [
     {

@@ -60,6 +60,9 @@ const learningPoints = [
   },
 ];
 
+const desktopBanner = "https://res.cloudinary.com/pvxnpawn/image/upload/v1789019896/RSM_Banner_pic.png";
+const mobileBanner = "https://res.cloudinary.com/pvxnpawn/image/upload/v1789025639/Gemini_Generated_Image_o2dsmxo2dsmxo2ds.png";
+
 const RSM = () => {
   useEffect(() => {
     window.scrollTo(0, 0);
@@ -71,60 +74,43 @@ const RSM = () => {
       {/* =========================================================
     RSM HERO BANNER
      ========================================================= */}
-      {/* =========================================================
-    RSM HERO BANNER
-========================================================= */}
 
-<section className="relative w-full min-h-[65vh] sm:min-h-[80vh] lg:min-h-[82vh] flex items-center justify-center overflow-hidden">
+      <section className="relative w-full min-h-[55vh] sm:min-h-[80vh] lg:min-h-[82vh] flex items-center justify-center overflow-hidden">
 
-  {/* Background Image */}
-  <div
-    className="absolute inset-0 bg-cover bg-center"
-    style={{
-      backgroundImage:
-        "url('https://res.cloudinary.com/pvxnpawn/image/upload/v1789019896/RSM_Banner_pic.png')",
-    }}
-  />
+        <picture className="absolute inset-0 w-full h-full">
+          <source media="(max-width: 768px)" srcSet={mobileBanner} />
+          <img src={desktopBanner} alt="Reteish Sharma Masterclass" className="w-full h-full object-cover object-center" />
+        </picture>
 
-  {/* Right Side Overlay */}
-  <div className="absolute inset-0 bg-gradient-to-l from-black/65 via-black/20 to-transparent" />
+        <div className="absolute inset-0 bg-black/25"></div>
 
-  {/* Hero Content */}
-  <div className="relative z-10 w-full max-w-[1400px] mx-auto px-6 sm:px-10 lg:px-16">
+        <div className="absolute inset-0 bg-gradient-to-r from-transparent via-black/10 to-black/60"></div>
 
-    <div className="ml-auto max-w-[560px] text-white text-right">
+        <div className="relative z-10 w-full max-w-[1400px] mx-auto px-5 sm:px-10 lg:px-16 max-[768px]:self-start max-[768px]:pt-8">
 
-      <p className="uppercase tracking-[0.35em] text-[9px] sm:text-[11px] text-white/75 mb-5">
-        Reteish Sharma Masterclass
-      </p>
+          <div className="ml-auto max-w-[560px] text-white text-right max-[768px]:max-w-[340px]">
 
-      <h1 className="font-serif text-[42px] sm:text-[56px] md:text-[68px] lg:text-[76px] leading-[0.98] font-normal tracking-[-0.02em]">
-        From Vision
-        <br />
-        To Value
-      </h1>
+            <p className="text-xs sm:text-sm tracking-[0.35em] uppercase mb-4">
+              Reteish Sharma Masterclass
+            </p>
 
-      <div className="w-14 h-px bg-white/70 ml-auto mt-7 mb-7" />
+            <h1 className="text-3xl sm:text-4xl lg:text-5xl font-serif leading-[0.95] tracking-tight mb-6 max-[768px]:text-[36px] max-[768px]:leading-[1] max-[768px]:mb-4">
+              FROM VISION
+              <br />
+              TO VALUE.
+            </h1>
 
-      <p className="text-[13px] sm:text-[15px] leading-[1.8] text-white/80 max-w-[480px] ml-auto">
-        Learn the thinking, strategy and practical principles
-        behind building a distinctive brand and creating
-        meaningful business growth.
-      </p>
+            <p className="text-xs sm:text-base leading-relaxed max-w-[520px] ml-auto mb-8 max-[768px]:text-[12px] max-[768px]:leading-[1.5] max-[768px]:mb-5">
+              Learn the thinking, strategy and practical principles behind building a distinctive brand and creating meaningful business growth.
+            </p>
 
-      <div className="mt-8">
+           
 
-     
+          </div>
 
-      </div>
+        </div>
 
-    </div>
-
-  </div>
-
-</section>
-
-
+      </section>
 
       {/* =========================================================
     RSM INTRODUCTION

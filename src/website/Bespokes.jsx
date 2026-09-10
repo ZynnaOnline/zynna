@@ -61,10 +61,10 @@ const Bespokes = () => {
       {/* =========================================================
           HERO
       ========================================================= */}
-      <section className="relative min-h-[65vh] sm:min-h-[70vh] flex items-center justify-center px-6 lg:px-20 overflow-hidden bg-[#202020]">
+      <section className="relative min-h-[55vh] sm:min-h-[70vh] flex items-center justify-center px-5 sm:px-6 lg:px-20 overflow-hidden bg-[#202020]">
 
         <div
-          className="absolute inset-0 bg-cover bg-center"
+          className="absolute inset-0 bg-cover bg-center max-[768px]:bg-[center_35%]"
           style={{
             backgroundImage:
               "url('https://res.cloudinary.com/pvxnpawn/image/upload/v1789019897/15.png')",
@@ -75,23 +75,22 @@ const Bespokes = () => {
 
         <div className="absolute inset-0 bg-gradient-to-b from-black/10 via-black/20 to-black/30" />
 
-        <div className="relative z-10 max-w-[900px] mx-auto text-center text-white">
+        <div className="relative z-10 w-full max-w-[900px] mx-auto text-center text-white">
 
-          <p className="uppercase tracking-[4px] text-[10px] sm:text-xs text-white/60">
+          <p className="uppercase tracking-[3px] text-[9px] sm:tracking-[4px] sm:text-xs text-white/60">
             The Zynna Bespoke
           </p>
 
-          <h1 className="font-serif font-normal text-[48px] sm:text-[64px] lg:text-[82px] leading-[1] mt-5">
+          <h1 className="font-serif font-normal text-[36px] leading-[1.08] mt-4 sm:text-[64px] sm:leading-[1] sm:mt-5 lg:text-[82px]">
             Made for You.
             <br />
             <span className="italic">Made Different.</span>
           </h1>
 
-          <p className="max-w-[680px] mx-auto mt-7 text-white/70 text-[14px] sm:text-[16px] leading-7">
+          <p className="max-w-[680px] mx-auto mt-5 text-white/70 text-[13px] leading-6 sm:mt-7 sm:text-[16px] sm:leading-7">
             Bespoke furnishing created around your space, your
             requirements and your individual sense of style.
           </p>
-
 
         </div>
       </section>
@@ -278,10 +277,9 @@ const Bespokes = () => {
                     p-7 sm:p-8 lg:p-9
                    bg-white
                     min-h-[270px]
-                    ${
-                      index !== bespokeFeatures.length - 1
-                        ? "border-b sm:border-b-0 sm:border-r border-black/[0.07]"
-                        : ""
+                    ${index !== bespokeFeatures.length - 1
+                      ? "border-b sm:border-b-0 sm:border-r border-black/[0.07]"
+                      : ""
                     }
                   `}
                 >
@@ -460,7 +458,7 @@ const Bespokes = () => {
       </section>
 
 
- 
+
 
     </main>
   );

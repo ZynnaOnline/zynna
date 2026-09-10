@@ -29,60 +29,60 @@ const Home = () => {
       {/* =========================================================
           HERO BANNER
       ========================================================= */}
-      <section
-        className="
-    relative
-    w-full
-    min-h-[68vh]
-    sm:min-h-[72vh]
-    overflow-hidden
-    bg-[#f8f5ef]
-  "
-      >
+      <section className="relative w-full min-h-[68vh] sm:min-h-[72vh] overflow-hidden bg-[#f8f5ef]">
+
         <div className="absolute inset-0 h-full w-full">
+
           {banners.map((item, index) => (
             <div key={index} className="absolute inset-0 h-full w-full">
+
               <picture className="block h-full w-full">
-                <source media="(max-width: 768px)" srcSet={item.mobileImage} />
+
+                <source
+                  media="(max-width: 768px)"
+                  srcSet={item.mobileImage}
+                />
 
                 <img
                   src={item.desktopImage}
                   alt="Zynna Home"
-                  className="
-              h-full
-              w-full
-              object-cover
-              object-center
-            "
+                  className="h-full w-full object-cover object-center max-[768px]:object-[center_35%]"
                 />
+
               </picture>
 
               {/* DARK OVERLAY */}
               <div className="absolute inset-0 bg-black/60" />
 
               {/* TEXT */}
-              <div className="absolute inset-0 z-10 flex items-center justify-center px-6 text-center sm:px-10">
-                <div className="max-w-[850px]">
-                  <p className="mb-4 text-[10px] font-medium uppercase tracking-[4px] text-white/70 sm:text-xs">
+              <div className="absolute inset-0 z-10 flex items-center justify-center px-5 text-center sm:px-10">
+
+                <div className="w-full max-w-[850px]">
+
+                  <p className="mb-3 text-[9px] font-medium uppercase tracking-[3px] text-white/70 sm:mb-4 sm:text-xs sm:tracking-[4px]">
                     Zynna
                   </p>
 
-                  <h2 className="font-serif text-[38px] leading-[1.05] text-white sm:text-[52px] lg:text-[68px]">
+                  <h2 className="font-serif text-[32px] leading-[1.08] text-white sm:text-[52px] sm:leading-[1.05] lg:text-[68px]">
                     Thoughtfully Designed.
                     <br />
                     Beautifully Considered.
                   </h2>
 
-                  <p className="mx-auto mt-6 max-w-[680px] text-[14px] leading-7 text-white/75 sm:text-[16px]">
+                  <p className="mx-auto mt-5 max-w-[680px] px-2 text-[12px] leading-6 text-white/75 sm:mt-6 sm:px-0 sm:text-[16px] sm:leading-7">
                     Thoughtfully considered curtain and furnishing solutions for
-                    commercial, hospitality, educational and institutional
-                    spaces.
+                    commercial, hospitality, educational and institutional spaces.
                   </p>
+
                 </div>
+
               </div>
+
             </div>
           ))}
+
         </div>
+
       </section>
 
       {/* =========================================================

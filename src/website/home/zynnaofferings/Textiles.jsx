@@ -97,7 +97,9 @@ const Textiles = () => {
       ========================================================= */}
 
         <section className="relative w-full overflow-hidden bg-black">
-          <picture className="block h-full w-full">
+
+          <picture className="block w-full h-[58vh] min-h-[430px] sm:h-[72vh] sm:min-h-[520px]">
+
             <source
               media="(max-width: 768px)"
               srcSet={banners[0].mobileImage}
@@ -106,40 +108,38 @@ const Textiles = () => {
             <img
               src={banners[0].desktopImage}
               alt="Zynna Textiles"
-              className="
-        block
-        h-[62vh]
-        min-h-[68vh]
-        w-full
-        object-cover
-        object-center
-        sm:min-h-[72vh]
-      "
+              className="block w-full h-full object-cover object-center max-[768px]:object-[center_35%]"
             />
+
           </picture>
 
           {/* BLACK OPACITY */}
           <div className="absolute inset-0 bg-black/55" />
 
           {/* TEXT CONTENT */}
-          <div className="absolute inset-0 z-10 flex items-center justify-center px-6 text-center sm:px-10">
-            <div className="max-w-[900px]">
-              <p className="mb-4 text-[10px] font-medium uppercase tracking-[4px] text-white/70 sm:text-xs">
+          <div className="absolute inset-0 z-10 flex items-center justify-center px-5 text-center sm:px-10">
+
+            <div className="w-full max-w-[900px]">
+
+              <p className="mb-3 text-[9px] font-medium uppercase tracking-[3px] text-white/70 sm:mb-4 sm:text-xs sm:tracking-[4px]">
                 Zynna Textiles
               </p>
 
-              <h1 className="font-serif text-[40px] leading-[1.05] text-white sm:text-[55px] lg:text-[72px]">
+              <h1 className="font-serif text-[34px] leading-[1.08] text-white sm:text-[55px] sm:leading-[1.05] lg:text-[72px]">
                 Fabric That
                 <br />
                 Defines Spaces
               </h1>
 
-              <p className="mx-auto mt-6 max-w-[680px] text-[14px] leading-7 text-white/75 sm:text-[16px]">
+              <p className="mx-auto mt-5 max-w-[680px] px-2 text-[12px] leading-6 text-white/75 sm:mt-6 sm:px-0 sm:text-[16px] sm:leading-7">
                 Thoughtfully curated textile solutions that bring character,
                 comfort, and refined elegance to every space.
               </p>
+
             </div>
+
           </div>
+
         </section>
 
         {/* =========================================================
