@@ -586,7 +586,7 @@ const Curtains = () => {
           "
           >
             {/* LEFT */}
-            <div className="lg:col-span-4">
+            <div className="lg:col-span-2">
               <p
                 className="
                 uppercase
@@ -600,7 +600,7 @@ const Curtains = () => {
                 Our Process
               </p>
 
-              <div className="w-16 h-[1px] bg-[#6f232a] mb-7" />
+              <div className="w-25 h-[1px] bg-[#6f232a] mb-7" />
 
               <h2
                 className="
@@ -620,18 +620,17 @@ const Curtains = () => {
             </div>
 
             {/* RIGHT IMAGE */}
-            <div className="lg:col-span-8">
+            <div className="lg:col-span-10 bg-[#f8f5ef]">
               <div
                 className="
                 w-full
                 overflow-hidden
-                border
-                border-[#e5dbd5]
-                bg-white
+               
+               
               "
               >
                 <img
-                  src="https://res.cloudinary.com/dbkji7rbd/image/upload/v1779085678/WhatsApp_Image_2026-05-15_at_17.06.20_jyvkju.jpg"
+                  src="https://res.cloudinary.com/pvxnpawn/image/upload/v1789030811/IMG_5055-removebg-preview.png"
                   alt="Our Process"
                   className="
                     block
