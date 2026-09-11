@@ -630,7 +630,7 @@ const Curtains = () => {
               "
               >
                 <img
-                  src="https://res.cloudinary.com/pvxnpawn/image/upload/v1789030811/IMG_5055-removebg-preview.png"
+                  src="https://res.cloudinary.com/pvxnpawn/image/upload/v1789110181/IMG_5152_1.png"
                   alt="Our Process"
                   className="
                     block
