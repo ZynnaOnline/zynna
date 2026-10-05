@@ -38,6 +38,14 @@ const internationalBrands = [
     country: "Japan",
     logo: "https://res.cloudinary.com/dbkji7rbd/image/upload/v1782286502/4_thy5ff.jpg",
   },
+  {
+  country: "Textum",
+  logo: "https://www.textum-stoffe.com/index.html",
+},
+{
+  country: "Reynaldo",
+  logo: "https://www.reynaldo.nl/",
+},
 ];
 
 const homegrownBrands = [
