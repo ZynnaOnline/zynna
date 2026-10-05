@@ -58,25 +58,6 @@ const banners = [
   },
 ];
 
-const projectLogos = [
-  "https://res.cloudinary.com/dbkji7rbd/image/upload/v1782128602/WhatsApp_Image_2026-06-11_at_13.58.23_lhguog.jpg",
-  "https://res.cloudinary.com/dbkji7rbd/image/upload/v1781089281/WhatsApp_Image_2026-05-26_at_17.01.54_g9qclk.jpg",
-  "https://res.cloudinary.com/dbkji7rbd/image/upload/v1782286501/1_ecwt02.jpg",
-  "https://res.cloudinary.com/dbkji7rbd/image/upload/v1782286501/2_nqzerl.jpg",
-  "https://res.cloudinary.com/dbkji7rbd/image/upload/v1782286502/3_mmynr0.jpg",
-  "https://res.cloudinary.com/dbkji7rbd/image/upload/v1782286506/11_d6zyy0.jpg",
-  "https://res.cloudinary.com/dbkji7rbd/image/upload/v1781089280/WhatsApp_Image_2026-05-26_at_15.20.40_ndqvwm.jpg",
-  "https://res.cloudinary.com/dbkji7rbd/image/upload/v1782286502/5_nlx6wc.jpg",
-  "https://res.cloudinary.com/dbkji7rbd/image/upload/v1782286502/4_thy5ff.jpg",
-  "https://res.cloudinary.com/dbkji7rbd/image/upload/v1782286502/6_ujwbrq.jpg",
-  "https://res.cloudinary.com/dbkji7rbd/image/upload/v1782286506/10_xajh3q.jpg",
-  "https://res.cloudinary.com/dbkji7rbd/image/upload/v1782286503/7_djhrwo.jpg",
-  "https://res.cloudinary.com/dbkji7rbd/image/upload/v1781074611/Thread_Stories_black_logo_xox24s.png",
-  "https://res.cloudinary.com/dbkji7rbd/image/upload/v1781074612/Print_Stories_black_logo_chiw9s.png",
-  "https://res.cloudinary.com/dbkji7rbd/image/upload/v1781074612/Maison_Stories_black_logo_kbtelg.png",
-  "https://res.cloudinary.com/dbkji7rbd/image/upload/v1782286505/8_khrgxw.jpg",
-  "https://res.cloudinary.com/dbkji7rbd/image/upload/v1782286506/9_v2mo5h.jpg",
-];
 
 const clientNetwork = [
   {

@@ -4,39 +4,39 @@ import { Link } from "react-router-dom";
 const internationalBrands = [
   {
     country: "Italy",
-    logo: "https://res.cloudinary.com/dbkji7rbd/image/upload/v1782128602/WhatsApp_Image_2026-06-11_at_13.58.23_lhguog.jpg",
+    logo: "https://res.cloudinary.com/pvxnpawn/image/upload/v1791194977/WhatsApp_Image_2026-06-11_at_13.58.23_lhguog.jpg",
   },
   {
     country: "France",
-    logo: "https://res.cloudinary.com/dbkji7rbd/image/upload/v1781089281/WhatsApp_Image_2026-05-26_at_17.01.54_g9qclk.jpg",
+    logo: "https://res.cloudinary.com/pvxnpawn/image/upload/v1791194975/WhatsApp_Image_2026-05-26_at_17.01.54_g9qclk.jpg",
   },
   {
     country: "Hungary",
-    logo: "https://res.cloudinary.com/dbkji7rbd/image/upload/v1782286501/1_ecwt02.jpg",
+    logo: "https://res.cloudinary.com/pvxnpawn/image/upload/v1791194974/1_ecwt02.jpg",
   },
   {
     country: "USA",
-    logo: "https://res.cloudinary.com/dbkji7rbd/image/upload/v1782286501/2_nqzerl.jpg",
+    logo: "https://res.cloudinary.com/pvxnpawn/image/upload/v1791194975/2_nqzerl.jpg",
   },
   {
     country: "Poland",
-    logo: "https://res.cloudinary.com/dbkji7rbd/image/upload/v1782286502/3_mmynr0.jpg",
+    logo: "https://res.cloudinary.com/pvxnpawn/image/upload/v1791194975/3_mmynr0.jpg",
   },
   {
     country: "Italy",
-    logo: "https://res.cloudinary.com/dbkji7rbd/image/upload/v1782286506/11_d6zyy0.jpg",
+    logo: "https://res.cloudinary.com/pvxnpawn/image/upload/v1791196194/11_d6zyy0.jpg",
   },
   {
     country: "France",
-    logo: "https://res.cloudinary.com/dbkji7rbd/image/upload/v1781089280/WhatsApp_Image_2026-05-26_at_15.20.40_ndqvwm.jpg",
+    logo: "https://res.cloudinary.com/pvxnpawn/image/upload/v1791194975/WhatsApp_Image_2026-05-26_at_15.20.40_ndqvwm.jpg",
   },
   {
     country: "Greece",
-    logo: "https://res.cloudinary.com/dbkji7rbd/image/upload/v1782286502/5_nlx6wc.jpg",
+    logo: "https://res.cloudinary.com/pvxnpawn/image/upload/v1791194974/5_nlx6wc.jpg",
   },
   {
     country: "Japan",
-    logo: "https://res.cloudinary.com/dbkji7rbd/image/upload/v1782286502/4_thy5ff.jpg",
+    logo: "https://res.cloudinary.com/pvxnpawn/image/upload/v1791194974/4_thy5ff.jpg",
   },
   {
   country: "Textum",
@@ -51,35 +51,35 @@ const internationalBrands = [
 const homegrownBrands = [
   {
     name: "RUMI ZARA",
-    logo: "https://res.cloudinary.com/dbkji7rbd/image/upload/v1782286502/6_ujwbrq.jpg",
+    logo: "https://res.cloudinary.com/pvxnpawn/image/upload/v1791194974/6_ujwbrq.jpg",
   },
   {
     name: "PALLETS",
-    logo: "https://res.cloudinary.com/dbkji7rbd/image/upload/v1782286506/10_xajh3q.jpg",
+    logo: "https://res.cloudinary.com/pvxnpawn/image/upload/v1791196297/10_xajh3q.jpg",
   },
   {
     name: "LINEN LIBRARY",
-    logo: "https://res.cloudinary.com/dbkji7rbd/image/upload/v1782286503/7_djhrwo.jpg",
+    logo: "https://res.cloudinary.com/pvxnpawn/image/upload/v1791196297/7_djhrwo.jpg",
   },
   {
     name: "THRED STORY",
-    logo: "https://res.cloudinary.com/dbkji7rbd/image/upload/v1781074611/Thread_Stories_black_logo_xox24s.png",
+    logo: "https://res.cloudinary.com/pvxnpawn/image/upload/v1791194975/Thread_Stories_black_logo_xox24s.png",
   },
   {
     name: "PRINT STORY",
-    logo: "https://res.cloudinary.com/dbkji7rbd/image/upload/v1781074612/Print_Stories_black_logo_chiw9s.png",
+    logo: "https://res.cloudinary.com/pvxnpawn/image/upload/v1791194974/Print_Stories_black_logo_chiw9s.png",
   },
   {
     name: "MAISON STORY",
-    logo: "https://res.cloudinary.com/dbkji7rbd/image/upload/v1781074612/Maison_Stories_black_logo_kbtelg.png",
+    logo: "https://res.cloudinary.com/pvxnpawn/image/upload/v1791194974/Maison_Stories_black_logo_kbtelg.png",
   },
   {
     name: "CHRISTIANO TESSUTI",
-    logo: "https://res.cloudinary.com/dbkji7rbd/image/upload/v1782286505/8_khrgxw.jpg",
+    logo: "https://res.cloudinary.com/pvxnpawn/image/upload/v1791196194/8_khrgxw.jpg",
   },
   {
     name: "AZNAR",
-    logo: "https://res.cloudinary.com/dbkji7rbd/image/upload/v1782286506/9_v2mo5h.jpg",
+    logo: "https://res.cloudinary.com/pvxnpawn/image/upload/v1791196194/9_v2mo5h.jpg",
   },
 ];
 

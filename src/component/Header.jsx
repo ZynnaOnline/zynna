@@ -18,7 +18,7 @@ const Header = () => {
   // LOGOS
   const logos = {
     "/":
-      "https://res.cloudinary.com/dbkji7rbd/image/upload/v1781077126/Zynna_Think_Curtains._Think_zynna_hyahqi.png",
+      "https://res.cloudinary.com/pvxnpawn/image/upload/v1791194976/Zynna_Think_Curtains._Think_zynna_hyahqi.png",
   };
 
   // CURRENT PAGE LOGO
