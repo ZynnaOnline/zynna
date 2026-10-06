@@ -40,11 +40,11 @@ const internationalBrands = [
   },
   {
   country: "Textum",
-  logo: "https://www.textum-stoffe.com/index.html",
-},
+  logo: "https://res.cloudinary.com/pvxnpawn/image/upload/v1791268858/Gemini_Generated_Image_onhno4onhno4onhn.png",
+  },
 {
   country: "Reynaldo",
-  logo: "https://www.reynaldo.nl/",
+  logo: "https://res.cloudinary.com/pvxnpawn/image/upload/v1791269223/Gemini_Generated_Image_fxxtmefxxtmefxxt.png",
 },
 ];
 
