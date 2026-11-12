@@ -5,6 +5,7 @@ import {
   FaBars,
   FaTimes,
   FaSearch,
+  FaExternalLinkAlt,
 } from "react-icons/fa";
 
 import Form from "./Form";
@@ -57,7 +58,7 @@ const Header = () => {
             relative
             max-w-[1800px]
             mx-auto
-            min-h-[40px]
+            min-h-[58px]
             px-4 md:px-10
             py-2
             flex
@@ -65,89 +66,164 @@ const Header = () => {
             sm:flex-row
             items-center
             justify-between
-            gap-2
+            gap-3
           ">
 
             {/* BRAND MESSAGE AND PHONE */}
-            <p className="
-              text-[10px]
-              sm:text-[11px]
-              md:text-xs
-              text-gray-500
-              tracking-wide
+            <div className="
+              flex
+              flex-col
+              sm:flex-row
+              items-center
+              justify-center
+              gap-1
+              sm:gap-3
               text-center
               sm:text-left
-              whitespace-nowrap
             ">
-              Think Curtains . Think Zynna<sup className="text-[8px] sm:text-[9px]">TM</sup>
 
-              <span className="hidden sm:inline">
-                &nbsp;&nbsp; India &nbsp; | &nbsp;
-              </span>
+              <p className="
+                text-[11px]
+                sm:text-xs
+                md:text-sm
+                text-gray-600
+                tracking-wide
+                whitespace-nowrap
+              ">
+                Think Curtains . Think Zynna
+                <sup className="text-[8px] sm:text-[9px]">TM</sup>
 
-              <span className="sm:hidden">
-                &nbsp; | &nbsp;
-              </span>
+                <span className="hidden sm:inline">
+                  &nbsp;&nbsp; India &nbsp; | &nbsp;
+                </span>
+              </p>
 
               <a
                 href="tel:+918800361361"
                 className="
-                  font-medium
-                  text-gray-700
-                  hover:text-[#832a32]
+                  text-[11px]
+                  sm:text-xs
+                  font-semibold
+                  text-[#832a32]
+                  hover:text-[#4d4d4d]
                   transition
+                  whitespace-nowrap
                 "
               >
                 +91 8800361361
               </a>
-            </p>
 
-            {/* WEBSITE LINKS */}
+            </div>
+
+            {/* ================= WEBSITE BUTTONS ================= */}
             <div className="
+              w-full
+              sm:w-auto
               flex
-              flex-wrap
+              flex-row
               items-center
               justify-center
-              gap-x-3
-              sm:gap-x-4
-              text-[10px]
-              sm:text-[11px]
-              md:text-xs
-              tracking-wide
-              uppercase
-              font-medium
+              gap-3
+              sm:gap-4
+              shrink-0
             ">
 
+              {/* ZYNNA ONLINE BUTTON */}
               <a
                 href="https://zynnaonline.in/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="
-                  text-[#832a32]
-                  hover:text-[#4d4d4d]
-                  transition-colors
-                  duration-200
+                  group
+                  flex
+                  flex-1
+                  sm:flex-none
+                  items-center
+                  justify-center
+                  gap-2
+                  min-h-[38px]
+                  px-3
+                  sm:px-5
+                  py-2
+                  rounded-lg
+                  bg-[#832a32]
+                  text-white
+                  text-[10px]
+                  sm:text-xs
+                  font-bold
+                  tracking-wide
+                  uppercase
                   whitespace-nowrap
+                  shadow-sm
+                  border
+                  border-[#832a32]
+                  transition-all
+                  duration-300
+                  hover:bg-[#4a3428]
+                  hover:border-[#4a3428]
+                  hover:shadow-md
+                  hover:-translate-y-0.5
                 "
               >
                 Zynna Online
+
+                <FaExternalLinkAlt className="
+                  text-[9px]
+                  shrink-0
+                  transition-transform
+                  duration-300
+                  group-hover:translate-x-0.5
+                  group-hover:-translate-y-0.5
+                " />
               </a>
 
-              <span className="text-gray-300">|</span>
-
+              {/* DECOR GUILD BUTTON */}
               <a
                 href="https://decorguildd.com/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="
-                  text-[#832a32]
-                  hover:text-[#4d4d4d]
-                  transition-colors
-                  duration-200
+                  group
+                  flex
+                  flex-1
+                  sm:flex-none
+                  items-center
+                  justify-center
+                  gap-2
+                  min-h-[38px]
+                  px-3
+                  sm:px-5
+                  py-2
+                  rounded-lg
+                  bg-[#832a32]
+                  text-white
+                  text-[10px]
+                  sm:text-xs
+                  font-bold
+                  tracking-wide
+                  uppercase
                   whitespace-nowrap
+                  shadow-sm
+                  border
+                  border-[#832a32]
+                  transition-all
+                  duration-300
+                  hover:bg-[#4a3428]
+                  hover:border-[#4a3428]
+                  hover:shadow-md
+                  hover:-translate-y-0.5
                 "
               >
                 Decor Guild
+
+                <FaExternalLinkAlt className="
+                  text-[9px]
+                  shrink-0
+                  transition-transform
+                  duration-300
+                  group-hover:translate-x-0.5
+                  group-hover:-translate-y-0.5
+                " />
               </a>
 
             </div>
