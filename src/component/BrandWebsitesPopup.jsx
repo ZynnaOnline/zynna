@@ -2,33 +2,48 @@
 import React, { useEffect, useState, useCallback } from "react";
 import { FaTimes, FaExternalLinkAlt, FaGlobe } from "react-icons/fa";
 
+const STORAGE_KEY = "zynnaBrandsVisited_v2";
+
 const BrandWebsitesPopup = () => {
   const [showPopup, setShowPopup] = useState(false);
   const [timerKey, setTimerKey] = useState(0);
 
-  // SHOW POPUP AFTER 5 SECONDS
-  // Repeats after temporary closing.
+  // FIRST SHOW: 300ms
+  // REPEAT AFTER CLOSING: 60 SECONDS
   useEffect(() => {
-    if (localStorage.getItem("zynnaBrandsVisited") === "true") {
-      return;
+    let alreadyVisited = false;
+
+    try {
+      alreadyVisited = localStorage.getItem(STORAGE_KEY) === "true";
+    } catch (error) {
+      console.warn("Popup storage unavailable:", error);
     }
+
+    if (alreadyVisited) return;
+
+    const delay = timerKey === 0 ? 300 : 60000;
 
     const timer = setTimeout(() => {
       setShowPopup(true);
-    }, 5000);
+    }, delay);
 
     return () => clearTimeout(timer);
   }, [timerKey]);
 
-  // CLOSE TEMPORARILY AND SHOW AGAIN AFTER 5 SECONDS
+  // CLOSE TEMPORARILY
   const closePopup = useCallback(() => {
     setShowPopup(false);
     setTimerKey((prev) => prev + 1);
   }, []);
 
-  // PERMANENTLY STOP AFTER CLICKING A WEBSITE LINK
+  // PERMANENTLY STOP AFTER VISITING A WEBSITE
   const handleWebsiteVisit = () => {
-    localStorage.setItem("zynnaBrandsVisited", "true");
+    try {
+      localStorage.setItem(STORAGE_KEY, "true");
+    } catch (error) {
+      console.warn("Could not save popup preference:", error);
+    }
+
     setShowPopup(false);
   };
 
@@ -53,139 +68,366 @@ const BrandWebsitesPopup = () => {
 
   return (
     <>
-      <style>
-        {`
-          @keyframes brandPopupFade {
-            from { opacity: 0; }
-            to { opacity: 1; }
+      <style>{`
+        @keyframes brandPopupShine {
+          to { left: 160%; }
+        }
+
+        @keyframes brandPopupPulse {
+          0% {
+            box-shadow: 0 0 0 0 rgba(126,34,42,.5);
+          }
+          70% {
+            box-shadow: 0 0 0 9px rgba(126,34,42,0);
+          }
+          100% {
+            box-shadow: 0 0 0 0 rgba(126,34,42,0);
+          }
+        }
+
+        @keyframes brandPopupFade {
+          from {
+            opacity: 0;
+            transform: translateY(24px) scale(.97);
+          }
+          to {
+            opacity: 1;
+            transform: translateY(0) scale(1);
+          }
+        }
+
+        .brand-popup-shell,
+        .brand-popup-shell * {
+          box-sizing: border-box;
+        }
+
+        .brand-popup-shell {
+          position: fixed !important;
+          right: 28px !important;
+          bottom: 28px !important;
+          width: 350px;
+          max-width: calc(100vw - 32px);
+          max-height: calc(100vh - 40px);
+          overflow-y: auto;
+          padding: 26px 26px 24px;
+          background: linear-gradient(145deg,#FBF8F2 0%,#F3EBDD 100%);
+          color: #4A3428;
+          z-index: 2147483647 !important;
+          border-radius: 22px;
+          border: 1px solid rgba(176,141,87,.35);
+          box-shadow:
+            0 18px 50px rgba(50,35,25,.22),
+            0 2px 0 rgba(255,255,255,.7) inset;
+          font-family: Arial,Helvetica,sans-serif;
+          animation: brandPopupFade .6s cubic-bezier(.2,.8,.2,1);
+          isolation: isolate;
+        }
+
+        .brand-popup-shell::before {
+          content: "";
+          position: absolute;
+          top: 0;
+          left: 26px;
+          right: 26px;
+          height: 3px;
+          border-radius: 0 0 6px 6px;
+          background: linear-gradient(
+            90deg,transparent,#B08D57,transparent
+          );
+          pointer-events: none;
+        }
+
+        .brand-popup-shell::after {
+          content: "";
+          position: absolute;
+          top: 0;
+          left: -120%;
+          width: 60%;
+          height: 100%;
+          background: linear-gradient(
+            100deg,transparent,rgba(255,255,255,.55),transparent
+          );
+          transform: skewX(-18deg);
+          pointer-events: none;
+          animation: brandPopupShine 1.6s ease .7s 1;
+        }
+
+        .brand-popup-inner {
+          position: relative;
+          z-index: 1;
+        }
+
+        .brand-popup-close {
+          position: absolute;
+          top: 12px;
+          right: 12px;
+          z-index: 5;
+          width: 30px;
+          height: 30px;
+          padding: 0;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          border: none;
+          border-radius: 50%;
+          background: transparent;
+          color: #6B5549;
+          font-size: 18px;
+          cursor: pointer;
+          transition: background .25s ease,color .25s ease;
+        }
+
+        .brand-popup-close:hover {
+          background: rgba(126,34,42,.1);
+          color: #7E222A;
+        }
+
+        .brand-popup-badge {
+          display: inline-flex;
+          align-items: center;
+          gap: 8px;
+          margin: 0 0 16px;
+          padding: 6px 12px;
+          border-radius: 999px;
+          background: rgba(126,34,42,.08);
+          color: #7E222A;
+          font-size: 10px;
+          font-weight: 700;
+          letter-spacing: 2px;
+          text-transform: uppercase;
+          line-height: 1;
+        }
+
+        .brand-popup-dot {
+          width: 7px;
+          height: 7px;
+          flex-shrink: 0;
+          border-radius: 50%;
+          background: #7E222A;
+          animation: brandPopupPulse 1.8s ease-out infinite;
+        }
+
+        .brand-popup-title {
+          margin: 0 0 10px;
+          padding-right: 12px;
+          color: #3B2A20;
+          font-size: 25px;
+          font-weight: 700;
+          letter-spacing: -.4px;
+          line-height: 1.2;
+        }
+
+        .brand-popup-title span {
+          color: #7E222A;
+        }
+
+        .brand-popup-description {
+          margin: 0 0 18px;
+          color: #6B5549;
+          font-size: 13px;
+          line-height: 1.65;
+        }
+
+        .brand-popup-links {
+          display: flex;
+          flex-direction: column;
+          gap: 12px;
+        }
+
+        .brand-popup-website {
+          display: flex;
+          align-items: center;
+          justify-content: space-between;
+          gap: 8px;
+          width: 100%;
+          min-width: 0;
+          padding: 12px;
+          border: 1px solid rgba(176,141,87,.3);
+          border-radius: 12px;
+          background: rgba(255,255,255,.75);
+          text-decoration: none !important;
+          transition: border-color .3s ease,
+                      transform .3s ease,
+                      box-shadow .3s ease;
+        }
+
+        .brand-popup-website:hover {
+          border-color: #7E222A;
+          transform: translateY(-2px);
+          box-shadow: 0 8px 20px rgba(74,52,40,.12);
+        }
+
+        .brand-popup-info {
+          display: flex;
+          align-items: center;
+          gap: 11px;
+          min-width: 0;
+        }
+
+        .brand-popup-icon {
+          flex-shrink: 0;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          width: 40px;
+          height: 40px;
+          border-radius: 9px;
+          background: #F8F5EF;
+          color: #7E222A;
+          font-size: 16px;
+        }
+
+        .brand-popup-name {
+          margin: 0;
+          color: #7E222A;
+          font-size: 12px;
+          font-weight: 700;
+          letter-spacing: .7px;
+          text-transform: uppercase;
+        }
+
+        .brand-popup-subtitle {
+          margin: 4px 0 0;
+          color: #6B5549;
+          font-size: 10px;
+          line-height: 1.4;
+        }
+
+        .brand-popup-visit {
+          flex-shrink: 0;
+          display: flex;
+          align-items: center;
+          gap: 7px;
+          padding: 9px 12px;
+          border-radius: 999px;
+          background: #7E222A;
+          color: #fff;
+          font-size: 9px;
+          font-weight: 700;
+          letter-spacing: 1px;
+          text-transform: uppercase;
+          transition: background .3s ease;
+        }
+
+        .brand-popup-website:hover .brand-popup-visit {
+          background: #4A3428;
+        }
+
+        .brand-popup-footer {
+          margin: 16px 0 0;
+          color: #6B5549;
+          font-size: 10px;
+          letter-spacing: .4px;
+          text-align: center;
+        }
+
+        @media screen and (max-width: 768px) {
+          .brand-popup-shell {
+            right: 18px !important;
+            bottom: 20px !important;
+          }
+        }
+
+        @media screen and (max-width: 600px) {
+          .brand-popup-shell {
+            right: 12px !important;
+            bottom: 14px !important;
+            width: 320px;
+            max-width: calc(100vw - 24px);
+            padding: 22px 20px 20px;
+            border-radius: 20px;
           }
 
-          @keyframes brandPopupSlide {
-            from {
-              opacity: 0;
-              transform: translateY(25px) scale(0.97);
-            }
-            to {
-              opacity: 1;
-              transform: translateY(0) scale(1);
-            }
+          .brand-popup-title {
+            font-size: 22px;
           }
 
-          .brand-popup-overlay {
-            animation: brandPopupFade 0.3s ease-out;
+          .brand-popup-description {
+            font-size: 12px;
+            margin-bottom: 16px;
           }
 
-          .brand-popup-content {
-            animation: brandPopupSlide 0.4s ease-out;
+          .brand-popup-website {
+            padding: 10px;
           }
 
-          @media (prefers-reduced-motion: reduce) {
-            .brand-popup-overlay,
-            .brand-popup-content {
-              animation: none;
-            }
+          .brand-popup-name {
+            font-size: 11px;
           }
-        `}
-      </style>
 
-      {/* POPUP OVERLAY */}
+          .brand-popup-visit {
+            padding: 8px 10px;
+            font-size: 9px;
+          }
+        }
+
+        @media screen and (max-width: 360px) {
+          .brand-popup-shell {
+            padding: 19px 15px 17px;
+          }
+
+          .brand-popup-title {
+            font-size: 20px;
+          }
+
+          .brand-popup-visit {
+            padding: 8px;
+            font-size: 8px;
+          }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+          .brand-popup-shell,
+          .brand-popup-shell *,
+          .brand-popup-shell::after {
+            animation: none !important;
+            transition: none !important;
+          }
+        }
+      `}</style>
+
+      {/* FLOATING POPUP */}
       <div
-        className="
-          brand-popup-overlay fixed inset-0 z-[1000]
-          flex items-center justify-center
-          bg-black/55 backdrop-blur-[3px]
-          px-4 py-5
-        "
-        onClick={closePopup}
+        className="brand-popup-shell"
+        role="dialog"
+        aria-modal="false"
+        aria-labelledby="brand-popup-title"
       >
-        {/* POPUP BOX */}
-        <div
-          role="dialog"
-          aria-modal="true"
-          aria-labelledby="brand-popup-title"
-          className="
-            brand-popup-content relative w-full max-w-[510px]
-            max-h-[90vh] overflow-y-auto rounded-2xl
-            bg-[#fffff0] shadow-2xl
-            border border-[#832a32]/15
-          "
-          onClick={(e) => e.stopPropagation()}
+
+        {/* CLOSE BUTTON */}
+        <button
+          type="button"
+          onClick={closePopup}
+          aria-label="Close popup"
+          className="brand-popup-close"
         >
-          {/* CLOSE BUTTON */}
-          <button
-            type="button"
-            onClick={closePopup}
-            aria-label="Close popup"
-            className="
-              absolute top-4 right-4 z-20
-              flex items-center justify-center
-              w-9 h-9 rounded-full
-              bg-white/15 border border-white/30
-              text-white hover:bg-white
-              hover:text-[#832a32] transition duration-300
-            "
+          <FaTimes />
+        </button>
+
+        <div className="brand-popup-inner">
+
+          {/* BADGE */}
+          <p className="brand-popup-badge">
+            <span className="brand-popup-dot" />
+            The Zynna Family
+          </p>
+
+          {/* HEADING */}
+          <h2
+            id="brand-popup-title"
+            className="brand-popup-title"
           >
-            <FaTimes />
-          </button>
+            Discover Our <span>Other Brands</span>
+          </h2>
 
-          {/* HEADER */}
-          <div
-            className="
-              relative overflow-hidden bg-[#832a32]
-              px-6 pt-9 pb-8 sm:px-10 sm:pt-10 sm:pb-9
-              text-center
-            "
-          >
-            <div className="
-              absolute -top-16 -right-12 w-40 h-40
-              rounded-full border border-white/10
-              pointer-events-none
-            " />
-
-            <div className="
-              absolute -bottom-20 -left-12 w-48 h-48
-              rounded-full border border-white/10
-              pointer-events-none
-            " />
-
-            <div className="relative z-10">
-              <div className="
-                mx-auto mb-3 flex items-center justify-center
-                w-11 h-11 rounded-full
-                bg-white/15 border border-white/25
-              ">
-                <FaGlobe className="text-[#fffff0] text-lg" />
-              </div>
-
-              <p className="
-                text-[10px] sm:text-xs font-semibold
-                tracking-[3px] uppercase text-[#e8cfb5] mb-3
-              ">
-                The Zynna Family
-              </p>
-
-              <h2
-                id="brand-popup-title"
-                className="
-                  text-2xl sm:text-3xl font-semibold
-                  text-[#fffff0] tracking-wide leading-tight
-                "
-              >
-                Discover Our Other Brands
-              </h2>
-
-              <p className="
-                mt-3 text-xs sm:text-sm leading-relaxed
-                text-white/80 max-w-[350px] mx-auto
-              ">
-                Explore more from our family of websites and discover
-                something beautiful.
-              </p>
-            </div>
-          </div>
+          {/* DESCRIPTION */}
+          <p className="brand-popup-description">
+            Explore more from our family of websites and discover
+            something beautiful.
+          </p>
 
           {/* WEBSITE LINKS */}
-          <div className="px-5 py-6 sm:px-8 sm:py-8 space-y-4">
+          <div className="brand-popup-links">
 
             {/* ZYNNA ONLINE */}
             <a
@@ -193,45 +435,29 @@ const BrandWebsitesPopup = () => {
               target="_blank"
               rel="noopener noreferrer"
               onClick={handleWebsiteVisit}
-              className="
-                group flex items-center justify-between gap-3 w-full
-                rounded-xl bg-white border border-[#832a32]/20
-                px-4 py-4 sm:px-5 sm:py-5 shadow-sm
-                transition-all duration-300
-                hover:border-[#832a32] hover:shadow-md hover:-translate-y-1
-              "
+              className="brand-popup-website"
             >
-              <div className="flex items-center gap-3 min-w-0">
-                <div className="
-                  shrink-0 flex items-center justify-center
-                  w-11 h-11 rounded-lg bg-[#f8f5ef]
-                  text-[#832a32] text-lg
-                ">
+              <div className="brand-popup-info">
+
+                <div className="brand-popup-icon">
                   <FaGlobe />
                 </div>
 
-                <div className="min-w-0">
-                  <h3 className="
-                    text-sm sm:text-base font-bold tracking-wide
-                    text-[#832a32] uppercase
-                  ">
+                <div>
+                  <h3 className="brand-popup-name">
                     Zynna Online
                   </h3>
 
-                  <p className="text-[11px] sm:text-xs text-gray-500 mt-1">
+                  <p className="brand-popup-subtitle">
                     Explore Zynna Online
                   </p>
                 </div>
+
               </div>
 
-              <div className="
-                shrink-0 flex items-center gap-2 rounded-lg
-                bg-[#832a32] text-white px-3 py-2.5
-                text-[10px] sm:text-xs font-bold uppercase tracking-wide
-                group-hover:bg-[#4a3428] transition
-              ">
+              <div className="brand-popup-visit">
                 Visit
-                <FaExternalLinkAlt className="text-[9px]" />
+                <FaExternalLinkAlt />
               </div>
             </a>
 
@@ -241,57 +467,39 @@ const BrandWebsitesPopup = () => {
               target="_blank"
               rel="noopener noreferrer"
               onClick={handleWebsiteVisit}
-              className="
-                group flex items-center justify-between gap-3 w-full
-                rounded-xl bg-white border border-[#832a32]/20
-                px-4 py-4 sm:px-5 sm:py-5 shadow-sm
-                transition-all duration-300
-                hover:border-[#832a32] hover:shadow-md hover:-translate-y-1
-              "
+              className="brand-popup-website"
             >
-              <div className="flex items-center gap-3 min-w-0">
-                <div className="
-                  shrink-0 flex items-center justify-center
-                  w-11 h-11 rounded-lg bg-[#f8f5ef]
-                  text-[#832a32] text-lg
-                ">
+              <div className="brand-popup-info">
+
+                <div className="brand-popup-icon">
                   <FaGlobe />
                 </div>
 
-                <div className="min-w-0">
-                  <h3 className="
-                    text-sm sm:text-base font-bold tracking-wide
-                    text-[#832a32] uppercase
-                  ">
+                <div>
+                  <h3 className="brand-popup-name">
                     Decor Guild
                   </h3>
 
-                  <p className="text-[11px] sm:text-xs text-gray-500 mt-1">
+                  <p className="brand-popup-subtitle">
                     Explore Decor Guild
                   </p>
                 </div>
+
               </div>
 
-              <div className="
-                shrink-0 flex items-center gap-2 rounded-lg
-                bg-[#832a32] text-white px-3 py-2.5
-                text-[10px] sm:text-xs font-bold uppercase tracking-wide
-                group-hover:bg-[#4a3428] transition
-              ">
+              <div className="brand-popup-visit">
                 Visit
-                <FaExternalLinkAlt className="text-[9px]" />
+                <FaExternalLinkAlt />
               </div>
             </a>
 
-            {/* FOOTER TEXT */}
-            <p className="
-              pt-2 text-center text-[10px] sm:text-xs
-              tracking-wide text-gray-500
-            ">
-              Explore our websites and discover more.
-            </p>
-
           </div>
+
+          {/* FOOTER */}
+          <p className="brand-popup-footer">
+            Explore our websites and discover more.
+          </p>
+
         </div>
       </div>
     </>

@@ -10,6 +10,7 @@ import Header from "./component/Header";
 import Footer from "./component/Footer";
 import Contact from "./website/Contact"
 import Blogs from "./website/Blogs"
+import BrandWebsitesPopup from "./component/BrandWebsitesPopup";
 
 import HomeBanner from "./website/home/HomeBanner";
 import Portfolio from "./website/home/zynnaofferings/Protfolio"
@@ -50,6 +51,7 @@ const AppContent = () => {
           <Routes>
             {/* Home Banner */}
             <Route path="/" element={<HomeBanner />} />
+          
 
             {/* Other Pages */}
             
@@ -68,7 +70,7 @@ const AppContent = () => {
                 <Route path="/consultancy/rsd" element={<RSD  />} />
            
           </Routes>
-  
+          <BrandWebsitesPopup />
      <Whatsapp />
 
     <Footer />
