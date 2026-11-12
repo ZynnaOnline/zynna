@@ -1,3 +1,4 @@
+
 import React, { useState } from "react";
 import { Link, useLocation } from "react-router-dom";
 import {
@@ -25,7 +26,6 @@ const Header = () => {
   const currentLogo = logos[location.pathname] || logos["/"];
 
   // MENU ITEMS
-  // MENU ITEMS
   const menuItems = [
     { name: "Why Zynna", path: "/vision" },
     { name: "Portfolio", path: "/portfolio" },
@@ -51,20 +51,106 @@ const Header = () => {
     <>
       <header className="w-full bg-white text-[#832a32]">
 
-        {/* ================= TOP BAR ================= */}
+        {/* ================= TOP ANNOUNCEMENT BAR ================= */}
         <div className="w-full bg-[#f8f5ef] border-b border-gray-200">
-          <div className="relative max-w-[1800px] mx-auto h-[40px] px-5 md:px-10 flex items-center justify-center">
+          <div className="
+            relative
+            max-w-[1800px]
+            mx-auto
+            min-h-[40px]
+            px-4 md:px-10
+            py-2
+            flex
+            flex-col
+            sm:flex-row
+            items-center
+            justify-between
+            gap-2
+          ">
 
-            <p className="text-[11px] sm:text-xs md:text-sm text-gray-500 tracking-wide text-center">
+            {/* BRAND MESSAGE AND PHONE */}
+            <p className="
+              text-[10px]
+              sm:text-[11px]
+              md:text-xs
+              text-gray-500
+              tracking-wide
+              text-center
+              sm:text-left
+              whitespace-nowrap
+            ">
               Think Curtains . Think Zynna<sup className="text-[8px] sm:text-[9px]">TM</sup>
+
               <span className="hidden sm:inline">
-                &nbsp;&nbsp; India &nbsp;
+                &nbsp;&nbsp; India &nbsp; | &nbsp;
               </span>
 
-              <span className="font-medium text-gray-700">
-                +91 8800361361
+              <span className="sm:hidden">
+                &nbsp; | &nbsp;
               </span>
+
+              <a
+                href="tel:+918800361361"
+                className="
+                  font-medium
+                  text-gray-700
+                  hover:text-[#832a32]
+                  transition
+                "
+              >
+                +91 8800361361
+              </a>
             </p>
+
+            {/* WEBSITE LINKS */}
+            <div className="
+              flex
+              flex-wrap
+              items-center
+              justify-center
+              gap-x-3
+              sm:gap-x-4
+              text-[10px]
+              sm:text-[11px]
+              md:text-xs
+              tracking-wide
+              uppercase
+              font-medium
+            ">
+
+              <a
+                href="https://zynnaonline.in/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="
+                  text-[#832a32]
+                  hover:text-[#4d4d4d]
+                  transition-colors
+                  duration-200
+                  whitespace-nowrap
+                "
+              >
+                Zynna Online
+              </a>
+
+              <span className="text-gray-300">|</span>
+
+              <a
+                href="https://decorguildd.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="
+                  text-[#832a32]
+                  hover:text-[#4d4d4d]
+                  transition-colors
+                  duration-200
+                  whitespace-nowrap
+                "
+              >
+                Decor Guild
+              </a>
+
+            </div>
 
           </div>
         </div>
@@ -149,19 +235,19 @@ const Header = () => {
                     <Link
                       to={item.path}
                       className="
-        flex
-        items-center
-        gap-1
-        text-[18px]
-        lg:text-[14px]
-        uppercase
-        tracking-wide
-        text-gray-700
-        hover:text-[#832a32]
-        transition
-        whitespace-nowrap
-        py-4
-      "
+                        flex
+                        items-center
+                        gap-1
+                        text-[18px]
+                        lg:text-[14px]
+                        uppercase
+                        tracking-wide
+                        text-gray-700
+                        hover:text-[#832a32]
+                        transition
+                        whitespace-nowrap
+                        py-4
+                      "
                     >
                       {item.name}
 
@@ -176,36 +262,36 @@ const Header = () => {
                     {item.children && (
                       <div
                         className="
-          absolute
-          left-0
-          top-full
-          hidden
-          group-hover:block
-          z-50
-          min-w-[170px]
-          bg-white
-          shadow-lg
-          border
-          border-gray-100
-          py-2
-        "
+                          absolute
+                          left-0
+                          top-full
+                          hidden
+                          group-hover:block
+                          z-50
+                          min-w-[170px]
+                          bg-white
+                          shadow-lg
+                          border
+                          border-gray-100
+                          py-2
+                        "
                       >
                         {item.children.map((child) => (
                           <Link
                             key={child.name}
                             to={child.path}
                             className="
-              block
-              px-5
-              py-3
-              text-[14px]
-              uppercase
-              tracking-wide
-              text-gray-700
-              hover:bg-gray-50
-              hover:text-[#832a32]
-              transition
-            "
+                              block
+                              px-5
+                              py-3
+                              text-[14px]
+                              uppercase
+                              tracking-wide
+                              text-gray-700
+                              hover:bg-gray-50
+                              hover:text-[#832a32]
+                              transition
+                            "
                           >
                             {child.name}
                           </Link>
@@ -246,170 +332,167 @@ const Header = () => {
 
       </header>
 
-     
       {/* ================= MOBILE SLIDE MENU ================= */}
-     <nav
-  className={`
-    fixed
-    inset-y-0
-    right-0
-    h-[100dvh]
-    w-[300px]
-    max-w-[85vw]
-    bg-white
-    text-[#832a32]
-    z-50
-    shadow-2xl
-    transform
-    transition-transform
-    duration-300
-    ease-in-out
-    overflow-hidden
-    flex
-    flex-col
-    ${open ? "translate-x-0" : "translate-x-full"}
-  `}
-  aria-label="Main Navigation"
->
+      <nav
+        className={`
+          fixed
+          inset-y-0
+          right-0
+          h-[100dvh]
+          w-[300px]
+          max-w-[85vw]
+          bg-white
+          text-[#832a32]
+          z-50
+          shadow-2xl
+          transform
+          transition-transform
+          duration-300
+          ease-in-out
+          overflow-hidden
+          flex
+          flex-col
+          ${open ? "translate-x-0" : "translate-x-full"}
+        `}
+        aria-label="Main Navigation"
+      >
 
-  {/* ================= CLOSE MENU ================= */}
-  <button
-    type="button"
-    onClick={() => setOpen(false)}
-    aria-label="Close Menu"
-    className="
-      absolute
-      top-6
-      right-5
-      z-20
-      text-xl
-      text-gray-600
-      hover:text-black
-      transition
-    "
-  >
-    <FaTimes />
-  </button>
-
-  {/* ================= MOBILE LOGO ================= */}
-  <div className="shrink-0 px-5 ">
-    <div className="h-[110px] w-[150px]">
-      <img
-        src={currentLogo}
-        alt="Zynna"
-        className="
-          h-full
-          w-full
-          object-contain
-          object-left
-        "
-      />
-    </div>
-  </div>
-
-  {/* ================= MENU SCROLL AREA ================= */}
-  <div
-    className="
-      flex-1
-      min-h-0
-      overflow-y-auto
-      overflow-x-hidden
-      overscroll-contain
-      px-5
-      pb-8
-      pt-3
-    "
-  >
-    <ul className="space-y-0">
-
-      {menuItems.map((item) => (
-        <li
-          key={item.name}
+        {/* ================= CLOSE MENU ================= */}
+        <button
+          type="button"
+          onClick={() => setOpen(false)}
+          aria-label="Close Menu"
           className="
-            border-b
-            border-[#832a32]/10
+            absolute
+            top-6
+            right-5
+            z-20
+            text-xl
+            text-gray-600
+            hover:text-black
+            transition
           "
         >
+          <FaTimes />
+        </button>
 
-          {/* ================= MAIN MENU ITEM ================= */}
-          <Link
-            to={item.path}
-            onClick={() => {
-              if (!item.children) {
-                setOpen(false);
-              }
-            }}
-            className="
-              flex
-              w-full
-              items-center
-              justify-between
-              py-5
-              text-lg
-              font-medium
-              leading-none
-              hover:opacity-70
-              transition
-            "
-          >
-            <span>
-              {item.name}
-            </span>
+        {/* ================= MOBILE LOGO ================= */}
+        <div className="shrink-0 px-5">
+          <div className="h-[110px] w-[150px]">
+            <img
+              src={currentLogo}
+              alt="Zynna"
+              className="
+                h-full
+                w-full
+                object-contain
+                object-left
+              "
+            />
+          </div>
+        </div>
 
-            {/* Arrow / Plus */}
-            {item.children && (
-              <span
+        {/* ================= MENU SCROLL AREA ================= */}
+        <div
+          className="
+            flex-1
+            min-h-0
+            overflow-y-auto
+            overflow-x-hidden
+            overscroll-contain
+            px-5
+            pb-8
+            pt-3
+          "
+        >
+          <ul className="space-y-0">
+
+            {menuItems.map((item) => (
+              <li
+                key={item.name}
                 className="
-                  ml-4
-                  shrink-0
-                  text-sm
-                  font-normal
+                  border-b
+                  border-[#832a32]/10
                 "
               >
-                +
-              </span>
-            )}
-          </Link>
 
-          {/* ================= SUB MENU ================= */}
-          {item.children && (
-            <div
-              className="
-                pb-5
-                pl-3
-                pr-2
-                space-y-3
-              "
-            >
-              {item.children.map((child) => (
+                {/* ================= MAIN MENU ITEM ================= */}
                 <Link
-                  key={child.name}
-                  to={child.path}
-                  onClick={() => setOpen(false)}
+                  to={item.path}
+                  onClick={() => {
+                    if (!item.children) {
+                      setOpen(false);
+                    }
+                  }}
                   className="
-                    block
-                    py-1
-                    text-base
-                    font-normal
-                    leading-relaxed
-                    text-[#832a32]
+                    flex
+                    w-full
+                    items-center
+                    justify-between
+                    py-5
+                    text-lg
+                    font-medium
+                    leading-none
                     hover:opacity-70
                     transition
                   "
                 >
-                  {child.name}
+                  <span>{item.name}</span>
+
+                  {/* Arrow / Plus */}
+                  {item.children && (
+                    <span
+                      className="
+                        ml-4
+                        shrink-0
+                        text-sm
+                        font-normal
+                      "
+                    >
+                      +
+                    </span>
+                  )}
                 </Link>
-              ))}
-            </div>
-          )}
 
-        </li>
-      ))}
+                {/* ================= SUB MENU ================= */}
+                {item.children && (
+                  <div
+                    className="
+                      pb-5
+                      pl-3
+                      pr-2
+                      space-y-3
+                    "
+                  >
+                    {item.children.map((child) => (
+                      <Link
+                        key={child.name}
+                        to={child.path}
+                        onClick={() => setOpen(false)}
+                        className="
+                          block
+                          py-1
+                          text-base
+                          font-normal
+                          leading-relaxed
+                          text-[#832a32]
+                          hover:opacity-70
+                          transition
+                        "
+                      >
+                        {child.name}
+                      </Link>
+                    ))}
+                  </div>
+                )}
 
-    </ul>
-  </div>
+              </li>
+            ))}
 
-    </nav>
+          </ul>
+        </div>
+
+      </nav>
 
       {/* ================= MOBILE MENU OVERLAY ================= */}
       {open && (
