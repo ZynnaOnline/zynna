@@ -461,7 +461,7 @@ const BrandWebsitesPopup = () => {
               </div>
             </a>
 
-            {/* DECOR GUILD */}
+            {/* DECOR GUILDD */}
             <a
               href="https://decorguildd.com/"
               target="_blank"
@@ -477,11 +477,11 @@ const BrandWebsitesPopup = () => {
 
                 <div>
                   <h3 className="brand-popup-name">
-                    Decor Guild
+                    Decor Guildd
                   </h3>
 
                   <p className="brand-popup-subtitle">
-                    Explore Decor Guild
+                    Explore Decor Guildd
                   </p>
                 </div>
 

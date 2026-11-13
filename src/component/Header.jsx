@@ -178,7 +178,7 @@ const Header = () => {
                 " />
               </a>
 
-              {/* DECOR GUILD BUTTON */}
+              {/* DECOR GUILDd BUTTON */}
               <a
                 href="https://decorguildd.com/"
                 target="_blank"
@@ -215,7 +215,7 @@ const Header = () => {
                   hover:-translate-y-0.5
                 "
               >
-                Decor Guild
+                Decor Guildd
 
                 <FaExternalLinkAlt className="
                   text-[9px]
