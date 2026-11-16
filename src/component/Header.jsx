@@ -1,4 +1,3 @@
-
 import React, { useState } from "react";
 import { Link, useLocation } from "react-router-dom";
 import {
@@ -9,7 +8,6 @@ import {
 } from "react-icons/fa";
 
 import Form from "./Form";
-
 
 const Header = () => {
   const [open, setOpen] = useState(false);
@@ -178,7 +176,7 @@ const Header = () => {
                 " />
               </a>
 
-              {/* DECOR GUILDd BUTTON */}
+              {/* DECOR GUILDD BUTTON */}
               <a
                 href="https://decorguildd.com/"
                 target="_blank"
@@ -196,7 +194,7 @@ const Header = () => {
                   sm:px-5
                   py-2
                   rounded-lg
-                  bg-[#832a32]
+                  bg-[#87AE73]
                   text-white
                   text-[10px]
                   sm:text-xs
@@ -206,14 +204,25 @@ const Header = () => {
                   whitespace-nowrap
                   shadow-sm
                   border
-                  border-[#832a32]
+                  border-[#87AE73]
                   transition-all
                   duration-300
-                  hover:bg-[#4a3428]
-                  hover:border-[#4a3428]
+                  hover:bg-[#87AE73]
+                  hover:border-[#87AE73]
+                  hover:text-white
+                  active:bg-[#87AE73]
+                  active:border-[#87AE73]
+                  focus:bg-[#87AE73]
+                  focus:border-[#87AE73]
+                  focus:outline-none
                   hover:shadow-md
                   hover:-translate-y-0.5
                 "
+                style={{
+                  backgroundColor: "#87AE73",
+                  borderColor: "#87AE73",
+                  color: "#ffffff",
+                }}
               >
                 Decor Guildd
 
@@ -408,7 +417,6 @@ const Header = () => {
         </div>
 
       </header>
-   
 
       {/* ================= MOBILE SLIDE MENU ================= */}
       <nav
