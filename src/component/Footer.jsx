@@ -735,7 +735,7 @@ const Footer = () => {
                   mt-10
                 "
               >
-                © {new Date().getFullYear()} Zynna. All Rights Reserved.
+                {new Date().getFullYear()} 2026, Designed by @ GLASSEYE MARKETING
               </p>
 
             </div>
