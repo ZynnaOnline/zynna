@@ -183,8 +183,8 @@ html.z-intro-on, html.z-intro-on body { overflow: hidden; }
 .z-foot__social a { width: 40px; height: 40px; border-radius: 999px; border: 1px solid rgba(252, 250, 246, .22); display: inline-flex; align-items: center; justify-content: center; }
 .z-foot__social a:hover { background: var(--z-paper); color: var(--z-ink); border-color: var(--z-paper); }
 .z-foot__base { max-width: 1440px; margin: 0 auto; padding: 1.5rem 7rem 2.2rem 2.5rem; display: flex; flex-wrap: wrap; gap: 1rem; justify-content: space-between; font-size: .82rem; color: rgba(252, 250, 246, .62); border-top: 1px solid rgba(252, 250, 246, .12); }
-.z-foot__mark { padding: 2.5rem 2.5rem 1.5rem; display: flex; justify-content: center; user-select: none; pointer-events: none; }
-.z-foot__mark img { width: min(820px, 100%); height: auto; display: block; opacity: .85; }
+.z-foot__mark { padding: 3rem 2.5rem 2.5rem; display: flex; justify-content: center; user-select: none; pointer-events: none; }
+.z-foot__mark img { width: min(640px, 82%); height: auto; display: block; opacity: .13; }
 @media (max-width: 900px) {
   .z-foot__grid { grid-template-columns: 1fr 1fr; padding: 3rem 1.25rem; }
   .z-foot__cta, .z-foot__base { padding-left: 1.25rem; padding-right: 1.25rem; }
