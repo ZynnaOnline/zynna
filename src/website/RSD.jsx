@@ -199,7 +199,7 @@ const RSD = () => {
         <div className="relative z-10 max-w-[950px] mx-auto px-6 text-center text-white">
 
           <p className="uppercase tracking-[4px] text-[10px] sm:text-xs text-white/65">
-            Reteish Sharma Design
+            Retish Sharma Design
           </p>
 
           <h1 className="font-serif font-normal text-[55px] sm:text-[72px] md:text-[90px] lg:text-[110px] leading-[0.95] mt-5">
@@ -235,7 +235,7 @@ const RSD = () => {
             <div className="lg:col-span-7">
 
               <p className="uppercase tracking-[0.28em] text-[10px] md:text-xs text-[#777] mb-6">
-                Reteish Sharma Design
+                Retish Sharma Design
               </p>
 
               <h2 className="font-serif text-[42px] sm:text-[52px] md:text-[68px] lg:text-[78px] font-normal leading-[0.98] tracking-[-0.03em] text-[#454545]">
@@ -580,7 +580,7 @@ const RSD = () => {
 
                 <img
                   src="/images/new_zynna_brochure_2_page-0004_wzagvk.webp"
-                  alt="Reteish Sharma"
+                  alt="Retish Sharma"
                   className="w-full h-full object-cover"
                 />
 
@@ -592,7 +592,7 @@ const RSD = () => {
             <div className="lg:col-span-7">
 
               <p className="uppercase tracking-[0.28em] text-[10px] md:text-xs text-[#777] mb-6">
-                About Reteish Sharma
+                About Retish Sharma
               </p>
 
               <h2 className="font-serif text-[42px] sm:text-[52px] md:text-[64px] lg:text-[72px] leading-[0.98] font-normal text-[#454545]">
@@ -606,7 +606,7 @@ const RSD = () => {
               <div className="w-16 h-px bg-[#777] mt-8" />
 
               <p className="mt-8 text-[15px] md:text-[16px] leading-[1.9] text-[#606060] max-w-[650px]">
-                Reteish Sharma is an entrepreneur and private business
+                Retish Sharma is an entrepreneur and private business
                 coach who works with founders and businesses with a focus
                 on clarity, intention and control.
               </p>

@@ -71,7 +71,7 @@ const Footer = () => (
       </div>
     </div>
 
-    <div className="z-foot__mark" aria-hidden="true">Zynna</div>
+    <div className="z-foot__mark" aria-hidden="true"><img src="/images/zynna-logo-mark.svg" alt="" data-no-reveal /></div>
 
     <div className="z-foot__base">
       <span>© {new Date().getFullYear()} Zynna. Think Curtains. Think Zynna.</span>

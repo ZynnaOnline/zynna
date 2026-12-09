@@ -79,7 +79,7 @@ const RSM = () => {
 
         <picture className="absolute inset-0 w-full h-full">
           <source media="(max-width: 768px)" srcSet={mobileBanner} />
-          <img src={desktopBanner} alt="Reteish Sharma Masterclass" className="w-full h-full object-cover object-center" />
+          <img src={desktopBanner} alt="Retish Sharma Masterclass" className="w-full h-full object-cover object-center" />
         </picture>
 
         <div className="absolute inset-0 bg-black/25"></div>
@@ -91,7 +91,7 @@ const RSM = () => {
           <div className="ml-auto max-w-[560px] text-white text-right max-[768px]:max-w-[340px]">
 
             <p className="text-xs sm:text-sm tracking-[0.35em] uppercase mb-4">
-              Reteish Sharma Masterclass
+              Retish Sharma Masterclass
             </p>
 
             <h1 className="text-3xl sm:text-4xl lg:text-5xl font-serif leading-[0.95] tracking-tight mb-6 max-[768px]:text-[36px] max-[768px]:leading-[1] max-[768px]:mb-4">
@@ -125,7 +125,7 @@ const RSM = () => {
             <div className="lg:col-span-7">
 
               <p className="uppercase tracking-[0.28em] text-[10px] md:text-xs text-[#777] mb-6">
-                Reteish Sharma Masterclass
+                Retish Sharma Masterclass
               </p>
 
               <h2 className="font-serif text-[42px] sm:text-[52px] md:text-[68px] lg:text-[78px] font-normal leading-[0.98] tracking-[-0.03em] text-[#454545]">
@@ -142,13 +142,13 @@ const RSM = () => {
             <div className="lg:col-span-5 lg:pt-8">
 
               <p className="text-[14px] md:text-[15px] leading-[1.9] text-[#707070] max-w-md">
-                A practical masterclass by Reteish Sharma for entrepreneurs
+                A practical masterclass by Retish Sharma for entrepreneurs
                 who want to build stronger brands, attract better clients
                 and scale with clarity.
               </p>
 
               <p className="mt-6 text-[14px] md:text-[15px] leading-[1.9] text-[#707070] max-w-md">
-                Learn from Reteish Sharma&apos;s experience in building
+                Learn from Retish Sharma&apos;s experience in building
                 premium businesses, developing strong positioning and
                 creating systems for sustainable growth.
               </p>
@@ -172,7 +172,7 @@ const RSM = () => {
 
             <img
               src="/images/masterclass.webp"
-              alt="Reteish Sharma Masterclass"
+              alt="Retish Sharma Masterclass"
               className="w-full h-full object-cover"
             />
 
@@ -261,7 +261,7 @@ const RSM = () => {
 
                 <img
                   src="/images/new_zynna_brochure_2_page-0004_wzagvk.webp"
-                  alt="Reteish Sharma"
+                  alt="Retish Sharma"
                   className="w-full h-full object-cover"
                 />
 
@@ -277,7 +277,7 @@ const RSM = () => {
               </p>
 
               <h2 className="font-serif text-[42px] sm:text-[52px] md:text-[64px] lg:text-[72px] leading-[0.98] font-normal text-[#454545]">
-                Reteish
+                Retish
                 <br />
                 Sharma.
               </h2>
@@ -285,7 +285,7 @@ const RSM = () => {
               <div className="w-16 h-px bg-[#777] mt-8" />
 
               <p className="mt-8 text-[15px] md:text-[16px] leading-[1.9] text-[#606060] max-w-[650px]">
-                Reteish Sharma is an entrepreneur and private business
+                Retish Sharma is an entrepreneur and private business
                 coach who works with founders that want to scale with
                 clarity and control.
               </p>
@@ -304,7 +304,7 @@ const RSM = () => {
               </p>
 
               <p className="mt-6 text-[15px] md:text-[16px] leading-[1.9] text-[#606060] max-w-[650px]">
-                Today, Reteish provides practical, experience-led
+                Today, Retish provides practical, experience-led
                 mentorship focused on execution, systems and
                 sustainable growth.
               </p>

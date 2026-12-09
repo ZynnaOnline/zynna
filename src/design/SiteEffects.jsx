@@ -17,7 +17,7 @@ const PAGES = {
   "/contact": ["Contact and studio visits", "Visit the Zynna Experience & Design Centre, S-56/20, DLF Phase III, Gurgaon. Call +91 88003 61361."],
   "/blogs": ["Journal", "Notes on curtains, fabrics and furnishing a home from the Zynna studio."],
   "/consultancy/rsm": ["RSM — retail masterclass", "A masterclass for furnishing retailers by Zynna."],
-  "/consultancy/rsd": ["RSD — Reteish Sharma Design", "Design and detailing studio for window treatments and interiors."],
+  "/consultancy/rsd": ["RSD — Retish Sharma Design", "Design and detailing studio for window treatments and interiors."],
   "/thank-you": ["Thank you", "We have your enquiry."],
 };
 const setMeta = (sel, attr, val) => {

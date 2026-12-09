@@ -165,7 +165,7 @@ const Curtains = () => {
               >
                 More than a retail offering, Zynna Curtains functions as a
                 design-led studio, bridging aesthetics with technical precision.
-                Led by NID alumnus Reteish Sharma, the brand works closely with
+                Led by NID alumnus Retish Sharma, the brand works closely with
                 architects and interior designers as a trusted creative partner,
                 managing the entire journey from site measurements and concept
                 development to mood boards and seamless final installation.

@@ -20,7 +20,7 @@ const Leadership = () => {
     {
       number: "01",
       name: "RETEISH SHARMA",
-      firstName: "Reteish",
+      firstName: "Retish",
       lastName: "Sharma",
       role: "Founder | Principal Designer | Mentor",
       shortRole: "Founder / Principal Designer / Mentor",
