@@ -11,7 +11,7 @@
   --z-linen: #f5f0e8;
   --z-paper: #fcfaf6;
   --z-ink: #241d1a;
-  --z-taupe: #85776b;
+  --z-taupe: #6f6257;
   --z-hairline: #e5dcd0;
   --z-ease: cubic-bezier(0.22, 0.61, 0.21, 1);
   --z-ease-silk: cubic-bezier(0.76, 0, 0.18, 1);
@@ -35,14 +35,18 @@ body * { font-family: var(--z-sans); }
 h1, h2, h3, .z-serif, .playfair,
 body h1 *, body h2 *, body h3 * {
   font-family: var(--z-serif);
-  font-optical-sizing: auto;
-  letter-spacing: -0.01em;
-  font-weight: 400;
+  /* Bodoni's display cut goes hairline-thin at large sizes; a smaller optical size keeps the
+     thin strokes visible on screen while keeping the fashion-house contrast */
+  font-optical-sizing: none;
+  font-variation-settings: "opsz" 18;
+  letter-spacing: -0.005em;
+  font-weight: 460;
 }
-h1 { font-weight: 400; }
 p { line-height: 1.75; }
 ::selection { background: var(--z-bordeaux); color: var(--z-paper); }
 
+.z-skip { position: absolute; left: 1rem; top: -60px; z-index: 200; background: var(--z-ink); color: var(--z-paper); padding: .7rem 1rem; border-radius: 8px; text-decoration: none; transition: top .2s; }
+.z-skip:focus { top: 1rem; }
 :focus-visible { outline: 2px solid var(--z-bordeaux); outline-offset: 3px; border-radius: 2px; }
 
 /* ---------- buttons ---------- */

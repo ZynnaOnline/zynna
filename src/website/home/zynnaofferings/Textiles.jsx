@@ -197,7 +197,7 @@ const Textiles = () => {
 
                 <div className="w-16 h-[1px] bg-[#6f232a] mb-7" />
 
-                <h1
+                <h2
                   className="
                 font-serif
                 text-[40px]
@@ -214,7 +214,7 @@ const Textiles = () => {
                   Zynna
                   <br />
                   Textiles
-                </h1>
+                </h2>
               </div>
 
               {/* RIGHT */}
@@ -393,7 +393,7 @@ const Textiles = () => {
                   sm:text-[10px]
                   uppercase
                   tracking-[0.22em]
-                  text-[#8b7d76]
+                  text-[#6f6257]
                   group-hover:text-white/70
                   transition-colors
                   duration-300
@@ -533,7 +533,7 @@ const Textiles = () => {
                   sm:text-[10px]
                   uppercase
                   tracking-[0.18em]
-                  text-[#8b7d76]
+                  text-[#6f6257]
                   group-hover:text-white/70
                   transition-colors
                   duration-300

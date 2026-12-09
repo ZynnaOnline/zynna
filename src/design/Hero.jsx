@@ -3,10 +3,10 @@ import { Link } from "react-router-dom";
 
 const SLIDES = [
   { src: "/images/a_generate_a_image_in_.webp", alt: "Floor-length curtains in a living room" },
-  { src: "/images/whatsapp_image_2026-04-29_at_4-08-44_pm_gt4tlh.webp", alt: "Zynna fabric collection" },
-  { src: "/images/zynna_home--_kvwaka.webp", alt: "Bedroom styled with Zynna furnishings" },
+  { src: "/images/7.webp", alt: "Embroidered sheer curtains in a sunlit room" },
+  { src: "/images/4.webp", alt: "Heavy drapes beside a reading lamp" },
+  { src: "/images/1.webp", alt: "Hand-painted wall and cushions in a Zynna room" },
   { src: "/images/chatgpt_image_aug_8_2026_12_12_19_pm.webp", alt: "Sheer embroidered curtain" },
-  { src: "/images/chatgpt_image_aug_7_2026_05_24_37_pm.webp", alt: "Drapery in a dark-panelled room" },
 ];
 const HOLD = 6500;
 

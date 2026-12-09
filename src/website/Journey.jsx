@@ -414,7 +414,7 @@ const Journey = () => {
                         uppercase
                         tracking-[0.2em]
                         text-[10px]
-                        text-[#8b7d76]
+                        text-[#6f6257]
                         group-hover:text-white/60
                         transition-colors
                         duration-300

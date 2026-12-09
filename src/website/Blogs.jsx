@@ -48,9 +48,9 @@ const Blogs = () => {
                 Featured
               </p>
 
-              <h2 className="font-serif text-[38px] sm:text-[48px] text-[#242424] mt-3">
+              <h1 className="font-serif text-[38px] sm:text-[48px] text-[#242424] mt-3">
                 The Zynna Story
-              </h2>
+              </h1>
             </div>
 
             <p className="text-xs uppercase tracking-[2px] text-gray-400">

@@ -219,15 +219,15 @@ const Portfolio = () => {
 
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-20 py-20 sm:py-24 lg:py-32 border-b border-black/[0.10]">
             <div className="lg:col-span-7">
-              <p className="uppercase tracking-[3px] text-[10px] sm:text-xs text-[#99928a] mb-6">
+              <p className="uppercase tracking-[3px] text-[10px] sm:text-xs text-[#6f6257] mb-6">
                 Zynna Projects
               </p>
 
-              <h1 className="font-serif text-[45px] sm:text-[58px] md:text-[68px] lg:text-[78px] leading-[0.98] tracking-[-0.035em] font-normal text-[#292929]">
+              <h2 className="font-serif text-[45px] sm:text-[58px] md:text-[68px] lg:text-[78px] leading-[0.98] tracking-[-0.035em] font-normal text-[#292929]">
                 Engineered for Scale.
                 <br />
                 <span className="italic">Designed for Excellence.</span>
-              </h1>
+              </h2>
 
               <div className="w-14 h-px bg-[#7f7466] mt-8 mb-8" />
 
@@ -260,7 +260,7 @@ const Portfolio = () => {
             <div className="w-full px-6 sm:px-8 md:px-10 lg:px-16 xl:px-20">
               <div className="grid grid-cols-1 lg:grid-cols-[0.65fr_1.35fr] gap-10 lg:gap-24 mb-12 lg:mb-16">
                 <div>
-                  <p className="uppercase tracking-[3px] text-[10px] sm:text-xs text-[#99928a]">
+                  <p className="uppercase tracking-[3px] text-[10px] sm:text-xs text-[#6f6257]">
                     What We Do
                   </p>
 
@@ -313,7 +313,7 @@ const Portfolio = () => {
           <div className="py-20 sm:py-24 lg:py-32 border-b border-black/[0.10]">
             <div className="grid grid-cols-1 lg:grid-cols-[0.7fr_1.3fr] gap-10 lg:gap-24">
               <div>
-                <p className="uppercase tracking-[3px] text-[10px] sm:text-xs text-[#99928a]">
+                <p className="uppercase tracking-[3px] text-[10px] sm:text-xs text-[#6f6257]">
                   Industries We Serve
                 </p>
 
@@ -362,7 +362,7 @@ const Portfolio = () => {
             <div className="w-full px-5 sm:px-8 md:px-10 lg:px-12 xl:px-16 2xl:px-20 py-20 sm:py-24 lg:py-32">
               {/* SECTION HEADER */}
               <div className="w-full mb-12 sm:mb-14 lg:mb-16">
-                <p className="uppercase tracking-[3px] text-[10px] sm:text-xs text-[#99928a] mb-5">
+                <p className="uppercase tracking-[3px] text-[10px] sm:text-xs text-[#6f6257] mb-5">
                   End-to-End Execution
                 </p>
 
@@ -401,7 +401,7 @@ const Portfolio = () => {
                   >
                     {/* TOP */}
                     <div className="w-full flex justify-between items-start">
-                      <span className="uppercase tracking-[2px] text-[9px] sm:text-[10px] text-[#99928a]">
+                      <span className="uppercase tracking-[2px] text-[9px] sm:text-[10px] text-[#6f6257]">
                         Step
                       </span>
 
@@ -438,7 +438,7 @@ const Portfolio = () => {
           <div className="py-20 sm:py-24 lg:py-32 border-b border-black/[0.10]">
             <div className="grid grid-cols-1 lg:grid-cols-[0.7fr_1.3fr] gap-12 lg:gap-24">
               <div>
-                <p className="uppercase tracking-[3px] text-[10px] sm:text-xs text-[#99928a]">
+                <p className="uppercase tracking-[3px] text-[10px] sm:text-xs text-[#6f6257]">
                   Why Choose Zynna Projects
                 </p>
 
@@ -485,7 +485,7 @@ const Portfolio = () => {
           <div className="py-20 sm:py-24 lg:py-32 border-b border-black/[0.10] bg-[#f8f5ef]">
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-20">
               <div className="lg:col-span-4">
-                <p className="uppercase tracking-[3px] text-[10px] sm:text-xs text-[#99928a]">
+                <p className="uppercase tracking-[3px] text-[10px] sm:text-xs text-[#6f6257]">
                   Our Approach
                 </p>
 
@@ -518,7 +518,7 @@ const Portfolio = () => {
           <div className="py-20 sm:py-24 lg:py-32 border-b border-black/[0.10]">
             <div className="flex flex-col md:flex-row md:items-end md:justify-between gap-8 mb-12 lg:mb-16">
               <div>
-                <p className="uppercase tracking-[3px] text-[10px] sm:text-xs text-[#99928a] mb-5">
+                <p className="uppercase tracking-[3px] text-[10px] sm:text-xs text-[#6f6257] mb-5">
                   Selected Projects
                 </p>
 
@@ -582,7 +582,7 @@ const Portfolio = () => {
               </div>
 
               <div className="lg:col-span-7">
-                <p className="uppercase tracking-[3px] text-[10px] sm:text-xs text-[#99928a] mb-6">
+                <p className="uppercase tracking-[3px] text-[10px] sm:text-xs text-[#6f6257] mb-6">
                   Project Capability
                 </p>
 
@@ -635,7 +635,7 @@ const Portfolio = () => {
           tracking-[4px]
           text-[10px]
           sm:text-xs
-          text-[#99928a]
+          text-[#6f6257]
           mb-6
         "
               >
@@ -723,7 +723,7 @@ const Portfolio = () => {
             tracking-[3px]
             text-[10px]
             sm:text-xs
-            text-[#99928a]
+            text-[#6f6257]
             mb-6
           "
                 >
@@ -790,7 +790,7 @@ const Portfolio = () => {
             tracking-[3px]
             text-[10px]
             sm:text-xs
-            text-[#99928a]
+            text-[#6f6257]
             mb-6
           "
                 >
@@ -857,7 +857,7 @@ const Portfolio = () => {
             tracking-[3px]
             text-[10px]
             sm:text-xs
-            text-[#99928a]
+            text-[#6f6257]
             mb-6
           "
                 >
@@ -924,7 +924,7 @@ const Portfolio = () => {
           tracking-[4px]
           text-[10px]
           sm:text-xs
-          text-[#99928a]
+          text-[#6f6257]
           mb-6
         "
               >

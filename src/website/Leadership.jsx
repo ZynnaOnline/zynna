@@ -148,7 +148,7 @@ const Leadership = () => {
 
             <div className="max-w-[1100px]">
 
-              <h2
+              <h1
                 className="
                   font-serif
                   text-[38px]
@@ -165,7 +165,7 @@ const Leadership = () => {
                 Great spaces are not created by products alone.
                 They are shaped by{" "}
                 <span className="italic">people, perspective and purpose.</span>
-              </h2>
+              </h1>
 
               <div className="mt-10 flex flex-col gap-10 md:mt-14 md:flex-row md:items-start md:justify-between">
 

@@ -4,13 +4,6 @@ import Form from "../../component/Form";
 import Hero from "../../design/Hero";
 import TrustBand from "../../design/TrustBand";
 
-const bannerImages = [
-  "/images/a_generate_a_image_in_.webp",
-  "/images/whatsapp_image_2026-04-29_at_4-08-44_pm_gt4tlh.webp",
-  "/images/zynna_home--_kvwaka.webp",
-  "/images/chatgpt_image_aug_8_2026_12_12_19_pm.webp",
-  "/images/chatgpt_image_aug_7_2026_05_24_37_pm.webp",
-].map((src) => ({ desktopImage: src, mobileImage: src }));
 
 const HomeBanner = () => {
   return (
@@ -27,7 +20,7 @@ const HomeBanner = () => {
           {/* IMAGE */}
           <div className="relative h-[500px] lg:h-auto overflow-hidden">
             <img
-              src={bannerImages[1].desktopImage}
+              src="/images/whatsapp_image_2026-04-29_at_4-08-44_pm_gt4tlh.webp"
               alt="Zynna"
               className="w-full h-full object-cover"
             />
@@ -36,9 +29,6 @@ const HomeBanner = () => {
           {/* CONTENT */}
           <div className="flex items-center px-6 sm:px-10 md:px-16 lg:px-20 py-16 lg:py-24">
             <div className="max-w-xl">
-              <p className="text-sm tracking-[0.28em] uppercase text-[#832a32] mb-5">
-                About Zynna
-              </p>
 
               <h2 className="text-4xl sm:text-5xl lg:text-6xl leading-[1.08] font-light mb-8">
                 A luxury furnishing ecosystem shaped by heritage, craft, and
@@ -68,9 +58,6 @@ const HomeBanner = () => {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16">
             {/* HEADING */}
             <div className="lg:col-span-4">
-              <p className="text-sm tracking-[0.28em] uppercase text-[#832a32] mb-5">
-                Zynna
-              </p>
 
               <h2 className="text-4xl sm:text-5xl lg:text-6xl leading-[1.05] font-light">
                 Our Offerings
@@ -88,12 +75,12 @@ const HomeBanner = () => {
                   },
                   {
                     title: "Zynna Textiles",
-                    text: "The B2B engine of the ecosystem, supplying materials and driving reach across the Indian furnishing market. Supply fabric and trims and more....",
+                    text: "The B2B engine of the ecosystem, supplying fabrics and trims to furnishing businesses across India.",
                     link: "/textiles",
                   },
                   {
                     title: "Zynna Portfolio",
-                    text: "The contract and institutional division, built for large-scale hospitality and commercial.",
+                    text: "The contract and institutional division, built for large-scale hospitality and commercial projects.",
                     link: "/portfolio",
                   },
                   {
@@ -150,9 +137,6 @@ const HomeBanner = () => {
           {/* CONTENT */}
           <div className="px-6 sm:px-10 md:px-16 lg:px-20 py-16 lg:py-24 flex items-center">
             <div className="max-w-xl">
-              <p className="text-sm tracking-[0.28em] uppercase text-[#832a32] mb-5">
-                The Foundation
-              </p>
 
               <h3 className="text-4xl sm:text-5xl lg:text-6xl leading-[1.05] text-[#832a32] font-light mb-12">
                 The core infrastructure behind the Zynna standard.
@@ -207,7 +191,7 @@ const HomeBanner = () => {
           {/* IMAGE */}
           <div className="h-[500px] lg:h-auto overflow-hidden">
             <img
-              src={bannerImages[2].desktopImage}
+              src="/images/zynna_home--_kvwaka.webp"
               alt="Zynna"
               className="w-full h-full object-cover"
             />
@@ -223,7 +207,7 @@ const HomeBanner = () => {
         <div className="grid grid-cols-1 lg:grid-cols-2 min-h-[600px]">
           <div className="h-[500px] lg:h-auto overflow-hidden">
             <img
-              src={bannerImages[3].desktopImage}
+              src="/images/12.webp"
               alt="Zynna Studio"
               className="w-full h-full object-cover"
             />
@@ -231,9 +215,6 @@ const HomeBanner = () => {
 
           <div className="flex items-center px-6 sm:px-10 md:px-16 lg:px-20 py-16 lg:py-24">
             <div className="max-w-xl">
-              <p className="text-sm tracking-[0.28em] uppercase text-[#832a32] mb-5">
-                The Studio
-              </p>
 
               <h3 className="text-4xl sm:text-5xl lg:text-6xl leading-[1.05] font-light mb-8 text-[#832a32]">
                 A collaborative design destination where ideas take shape.
@@ -245,7 +226,7 @@ const HomeBanner = () => {
                 collaborative environment where ideas take shape. Clients can
                 experience fabrics in motion, explore materials, and develop
                 design concepts alongside our experts. Alongside the experts and
-                showcase the waste display sections.
+                showcase the vast display sections.
               </p>
             </div>
           </div>
@@ -260,9 +241,6 @@ const HomeBanner = () => {
         <div className="grid grid-cols-1 lg:grid-cols-2 min-h-[600px]">
           <div className="flex items-center px-6 sm:px-10 md:px-16 lg:px-20 py-16 lg:py-24">
             <div className="max-w-xl">
-              <p className="text-sm tracking-[0.28em] uppercase text-[#832a32] mb-5">
-                Art & Craft
-              </p>
 
               <h3 className="text-4xl sm:text-5xl lg:text-6xl leading-[1.05] font-light mb-8 text-[#832a32]">
                 Curtains designed as functional works of art.
@@ -279,7 +257,7 @@ const HomeBanner = () => {
 
           <div className="h-[500px] lg:h-auto overflow-hidden">
             <img
-              src={bannerImages[4].desktopImage}
+              src="/images/2.webp"
               alt="Zynna Curtains"
               className="w-full h-full object-cover"
             />
@@ -295,9 +273,6 @@ const HomeBanner = () => {
         <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 py-16 sm:py-20 lg:py-28">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16">
             <div className="lg:col-span-5">
-              <p className="text-sm tracking-[0.28em] uppercase text-[#832a32] mb-5">
-                Find Us
-              </p>
 
               <h3 className="text-4xl sm:text-5xl lg:text-6xl leading-[1.05] font-light text-[#832a32]">
                 Experience the brand through our design centre and partner
@@ -337,30 +312,25 @@ const HomeBanner = () => {
 
       <section className="w-full bg-white">
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 p-3">
-          {bannerImages.slice(0, 3).map((item, index) => (
+          {[
+            { to: "/curtains", name: "Curtains", src: "/images/8_1.webp" },
+            { to: "/textiles", name: "Textiles", src: "/images/5.webp" },
+            { to: "/home", name: "Homes", src: "/images/15.webp" },
+          ].map((item) => (
             <Link
-              to={item.link}
-              key={index}
-              className="group relative block h-[400px] sm:h-[500px] lg:h-[600px] overflow-hidden"
+              to={item.to}
+              key={item.to}
+              className="group relative block h-[420px] sm:h-[500px] lg:h-[600px] overflow-hidden"
             >
-              <picture>
-                <source media="(max-width: 768px)" srcSet={item.mobileImage} />
-
-                <img
-                  src={item.desktopImage}
-                  alt="Zynna"
-                  className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
-                />
-              </picture>
-
-              <div className="absolute inset-0 bg-black/10 group-hover:bg-black/20 transition" />
-
-              <div className="absolute bottom-6 left-6 right-6 flex items-end justify-between">
-
-
-                <span className="w-10 h-10 rounded-full border border-white text-white flex items-center justify-center text-xl">
-                  →
-                </span>
+              <img
+                src={item.src}
+                alt={`Zynna ${item.name}`}
+                className="w-full h-full object-cover transition-transform duration-[1200ms] group-hover:scale-105"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-black/55 via-black/5 to-transparent" />
+              <div className="absolute bottom-6 left-6 right-6 flex items-end justify-between text-white">
+                <h3 className="text-3xl md:text-4xl text-white">{item.name}</h3>
+                <span className="w-11 h-11 rounded-full border border-white/80 flex items-center justify-center text-lg transition-colors duration-500 group-hover:bg-white group-hover:text-[#241d1a]">→</span>
               </div>
             </Link>
           ))}
@@ -374,7 +344,7 @@ const HomeBanner = () => {
         <a
           href="/pdf/zynna-brochure.pdf"
           download
-          className="group inline-flex items-center justify-center gap-4 border border-[#555] bg-transparent hover:bg-[#454545] text-[#454545] hover:text-white px-7 md:px-9 py-4 text-[10px] md:text-xs uppercase tracking-[0.17em] transition-all duration-300"
+          className="z-btn z-btn--ghost"
         >
           <span>Download Brochure</span>
 

@@ -53,9 +53,10 @@ const PublicLayout = () => {
   const { pathname } = useLocation();
   return (
     <>
+      <a href="#z-page" className="z-skip">Skip to content</a>
       <Header />
 
-      <div id="z-page" key={pathname} className="z-page-in">
+      <div id="z-page" tabIndex={-1} key={pathname} className="z-page-in">
       <Routes>
         <Route path="/" element={<HomeBanner />} />
         <Route path="/curtains" element={<Curtains />} />

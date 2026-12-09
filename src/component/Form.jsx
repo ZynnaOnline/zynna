@@ -86,7 +86,7 @@ const Form = ({ onDone, compact = false }) => {
 
                 <label
                   htmlFor="fullName"
-                  className="block uppercase tracking-[0.18em] text-[10px] sm:text-[11px] text-[#7f7466] mb-3"
+                  className="block uppercase tracking-[0.18em] text-[11px] sm:text-[12px] text-[#6f6257] mb-3"
                 >
                   Full Name <span className="text-[#832a32]">*</span>
                 </label>
@@ -111,7 +111,7 @@ const Form = ({ onDone, compact = false }) => {
                     sm:text-[17px]
                     font-light
                     text-[#1a1a1a]
-                    placeholder:text-[#a49b91]
+                    placeholder:text-[#8f857a]
                     focus:ring-0
                   "
                 />
@@ -126,9 +126,9 @@ const Form = ({ onDone, compact = false }) => {
 
                 <label
                   htmlFor="email"
-                  className="block uppercase tracking-[0.18em] text-[10px] sm:text-[11px] text-[#7f7466] mb-3"
+                  className="block uppercase tracking-[0.18em] text-[11px] sm:text-[12px] text-[#6f6257] mb-3"
                 >
-                  Email Address <span className="text-[#832a32]">*</span>
+                  Email <span className="normal-case tracking-normal">(optional)</span>
                 </label>
 
                 <input
@@ -137,7 +137,7 @@ const Form = ({ onDone, compact = false }) => {
                   name="email"
                   value={formData.email}
                   onChange={handleChange}
-                  required
+                  
                   autoComplete="email"
                   placeholder="Enter your email address"
                   className="
@@ -151,7 +151,7 @@ const Form = ({ onDone, compact = false }) => {
                     sm:text-[17px]
                     font-light
                     text-[#1a1a1a]
-                    placeholder:text-[#a49b91]
+                    placeholder:text-[#8f857a]
                     focus:ring-0
                   "
                 />
@@ -166,7 +166,7 @@ const Form = ({ onDone, compact = false }) => {
 
                 <label
                   htmlFor="phone"
-                  className="block uppercase tracking-[0.18em] text-[10px] sm:text-[11px] text-[#7f7466] mb-3"
+                  className="block uppercase tracking-[0.18em] text-[11px] sm:text-[12px] text-[#6f6257] mb-3"
                 >
                   Phone Number <span className="text-[#832a32]">*</span>
                 </label>
@@ -179,6 +179,9 @@ const Form = ({ onDone, compact = false }) => {
                   onChange={handleChange}
                   required
                   autoComplete="tel"
+                  inputMode="tel"
+                  minLength={10}
+                  title="A 10-digit mobile number"
                   placeholder="Enter your phone number"
                   className="
                     w-full
@@ -191,7 +194,7 @@ const Form = ({ onDone, compact = false }) => {
                     sm:text-[17px]
                     font-light
                     text-[#1a1a1a]
-                    placeholder:text-[#a49b91]
+                    placeholder:text-[#8f857a]
                     focus:ring-0
                   "
                 />
@@ -206,7 +209,7 @@ const Form = ({ onDone, compact = false }) => {
 
                 <label
                   htmlFor="message"
-                  className="block uppercase tracking-[0.18em] text-[10px] sm:text-[11px] text-[#7f7466] mb-3"
+                  className="block uppercase tracking-[0.18em] text-[11px] sm:text-[12px] text-[#6f6257] mb-3"
                 >
                   Project Requirement
                 </label>
@@ -231,7 +234,7 @@ const Form = ({ onDone, compact = false }) => {
                     font-light
                     leading-8
                     text-[#1a1a1a]
-                    placeholder:text-[#a49b91]
+                    placeholder:text-[#8f857a]
                     focus:ring-0
                   "
                 />

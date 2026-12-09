@@ -68,7 +68,7 @@ const pillars = [
 
             <div className="lg:col-span-8">
 
-              <p className="uppercase tracking-[3px] text-[10px] sm:text-xl text-[#99928a] mb-5">
+              <p className="uppercase tracking-[3px] text-[10px] sm:text-xl text-[#6f6257] mb-5">
                 Why Zynna
               </p>
 
@@ -98,7 +98,7 @@ const pillars = [
 
             <div>
 
-              <p className="uppercase tracking-[3px] text-[10px] sm:text-xs text-[#99928a]">
+              <p className="uppercase tracking-[3px] text-[10px] sm:text-xs text-[#6f6257]">
                 The Vision
               </p>
 
@@ -173,7 +173,7 @@ const pillars = [
 
             <div className="lg:col-span-4">
 
-              <p className="uppercase tracking-[3px] text-[10px] sm:text-xs text-[#99928a]">
+              <p className="uppercase tracking-[3px] text-[10px] sm:text-xs text-[#6f6257]">
                 Our Direction
               </p>
 
@@ -240,7 +240,7 @@ const pillars = [
     <div className="mb-12 flex flex-col gap-8 md:mb-16 md:flex-row md:items-end md:justify-between">
 
       <div>
-        <p className="text-[10px] uppercase tracking-[3px] text-[#99928a] sm:text-xs">
+        <p className="text-[10px] uppercase tracking-[3px] text-[#6f6257] sm:text-xs">
           The Ecosystem
         </p>
 
@@ -284,7 +284,7 @@ const pillars = [
 
     <div>
 
-      <p className="mb-3 text-[9px] uppercase tracking-[2px] text-[#99928a]">
+      <p className="mb-3 text-[9px] uppercase tracking-[2px] text-[#6f6257]">
         Zynna
       </p>
 
@@ -315,7 +315,7 @@ const pillars = [
 
             <div>
 
-              <p className="uppercase tracking-[3px] text-[10px] sm:text-xs text-[#99928a]">
+              <p className="uppercase tracking-[3px] text-[10px] sm:text-xs text-[#6f6257]">
                 Core Values
               </p>
 
@@ -380,7 +380,7 @@ const pillars = [
 
             <div className="lg:col-span-7">
 
-              <p className="uppercase tracking-[3px] text-[10px] sm:text-xs text-[#99928a]">
+              <p className="uppercase tracking-[3px] text-[10px] sm:text-xs text-[#6f6257]">
                 Looking Ahead
               </p>
 
@@ -428,7 +428,7 @@ const pillars = [
 
         <div className="max-w-[950px] mx-auto text-center">
 
-          <p className="uppercase tracking-[4px] text-[10px] sm:text-xs text-[#99928a]">
+          <p className="uppercase tracking-[4px] text-[10px] sm:text-xs text-[#6f6257]">
             Our Future
           </p>
 

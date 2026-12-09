@@ -113,7 +113,7 @@ const Curtains = () => {
 
               <div className="w-16 h-[1px] bg-[#6f232a] mb-7" />
 
-              <h1
+              <h2
                 className="
                 font-serif
                 text-[40px]
@@ -130,7 +130,7 @@ const Curtains = () => {
                 Zynna
                 <br />
                 Curtains
-              </h1>
+              </h2>
             </div>
 
             {/* RIGHT */}
@@ -259,7 +259,7 @@ const Curtains = () => {
                     text-[10px]
                     uppercase
                     tracking-[0.24em]
-                    text-[#8b7d76]
+                    text-[#6f6257]
                   "
                   >
                     01
@@ -316,7 +316,7 @@ const Curtains = () => {
                     text-[10px]
                     uppercase
                     tracking-[0.24em]
-                    text-[#8b7d76]
+                    text-[#6f6257]
                   "
                   >
                     02
@@ -488,7 +488,7 @@ const Curtains = () => {
                         sm:text-[11px]
                         uppercase
                         tracking-[0.24em]
-                        text-[#8b7d76]
+                        text-[#6f6257]
                         group-hover:text-white/60
                         transition-colors
                         duration-300
