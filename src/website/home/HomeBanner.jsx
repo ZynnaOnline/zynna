@@ -1,237 +1,22 @@
-import React, { useEffect, useState, useRef } from "react";
+import React from "react";
 import { Link } from "react-router-dom";
-import { FaWhatsapp } from "react-icons/fa";
-import Form from "../../component/Form"
+import Form from "../../component/Form";
+import Hero from "../../design/Hero";
+import TrustBand from "../../design/TrustBand";
 
 const bannerImages = [
-  {
-    desktopImage:
-      "https://res.cloudinary.com/pvxnpawn/image/upload/v1787552358/a_generate_a_image_in_.png",
-    mobileImage:
-      "https://res.cloudinary.com/pvxnpawn/image/upload/v1787552358/a_generate_a_image_in_.png",
-    link: "/curtains",
+  "/images/a_generate_a_image_in_.webp",
+  "/images/whatsapp_image_2026-04-29_at_4-08-44_pm_gt4tlh.webp",
+  "/images/zynna_home--_kvwaka.webp",
+  "/images/chatgpt_image_aug_8_2026_12_12_19_pm.webp",
+  "/images/chatgpt_image_aug_7_2026_05_24_37_pm.webp",
+].map((src) => ({ desktopImage: src, mobileImage: src }));
 
-  },
-  {
-    desktopImage:
-      "https://res.cloudinary.com/pvxnpawn/image/upload/v1787638907/WhatsApp_Image_2026-04-29_at_4.08.44_PM_gt4tlh.jpg",
-    mobileImage:
-      "https://res.cloudinary.com/pvxnpawn/image/upload/v1787638907/WhatsApp_Image_2026-04-29_at_4.08.44_PM_gt4tlh.jpg",
-    link: "/textiles",
-
-  },
-  {
-    desktopImage:
-      "https://res.cloudinary.com/pvxnpawn/image/upload/v1787638907/zynna_home.._kvwaka.png",
-    mobileImage:
-      "https://res.cloudinary.com/pvxnpawn/image/upload/v1787638907/zynna_home.._kvwaka.png",
-    link: "/home",
-
-  },
-  {
-    desktopImage:
-      "https://res.cloudinary.com/pvxnpawn/image/upload/v1787552358/ChatGPT_Image_Aug_8_2026_12_12_19_PM.png",
-    mobileImage:
-      "https://res.cloudinary.com/pvxnpawn/image/upload/v1787552358/ChatGPT_Image_Aug_8_2026_12_12_19_PM.png",
-    link: "/affiliate",
-
-  },
-  {
-    desktopImage:
-      "https://res.cloudinary.com/pvxnpawn/image/upload/v1787552357/ChatGPT_Image_Aug_7_2026_05_24_37_PM.png",
-    mobileImage:
-      "https://res.cloudinary.com/pvxnpawn/image/upload/v1787552357/ChatGPT_Image_Aug_7_2026_05_24_37_PM.png",
-    link: "/projects",
-
-  },
-];
-
-const HomeBanner = ({ loaderFinished }) => {
-  const [currentSlide, setCurrentSlide] = useState(0);
-  const touchStartX = useRef(null);
-
-  useEffect(() => {
-    if (loaderFinished) setCurrentSlide(0);
-  }, [loaderFinished]);
-
-  useEffect(() => {
-    if (!loaderFinished) return;
-
-    const interval = setInterval(() => {
-      setCurrentSlide((prev) => (prev + 1) % bannerImages.length);
-    }, 5000);
-
-    return () => clearInterval(interval);
-  }, [loaderFinished]);
-
-  const goToPrevSlide = () => {
-    setCurrentSlide((prev) =>
-      prev === 0 ? bannerImages.length - 1 : prev - 1,
-    );
-  };
-
-  const goToNextSlide = () => {
-    setCurrentSlide((prev) => (prev + 1) % bannerImages.length);
-  };
-
-  const handleTouchStart = (e) => {
-    touchStartX.current = e.touches[0].clientX;
-  };
-
-  const handleTouchEnd = (e) => {
-    if (touchStartX.current === null) return;
-
-    const endX = e.changedTouches[0].clientX;
-    const diff = touchStartX.current - endX;
-
-    if (Math.abs(diff) > 40) {
-      if (diff > 0) {
-        goToNextSlide();
-      } else {
-        goToPrevSlide();
-      }
-    }
-
-    touchStartX.current = null;
-  };
-
-  const handleSubmit = async (e) => {
-    e.preventDefault();
-
-    const form = e.target;
-
-    const data = {
-      fullName: form.fullName.value.trim(),
-      email: form.email.value.trim(),
-      phone: form.phone.value.trim(),
-      message: form.message.value.trim(),
-    };
-
-    if (!data.fullName || !data.email || !data.phone) {
-      Swal.fire({
-        icon: "warning",
-        title: "Missing Fields",
-        text: "Please fill all required fields",
-      });
-
-      return;
-    }
-
-    try {
-      const res = await axios.post(API.contact, data);
-
-      Swal.fire({
-        icon: "success",
-        title: "Success",
-        text: res.data.message || "Enquiry submitted successfully!",
-      });
-
-      form.reset();
-    } catch (error) {
-      console.log("FULL ERROR:", error);
-
-      Swal.fire({
-        icon: "error",
-        title: "Error",
-        text: error.response?.data?.message || error.message || "Server error",
-      });
-    }
-  };
-
+const HomeBanner = () => {
   return (
     <>
-
-      {/* =========================================================
-          HERO BANNER
-      ========================================================= */}
-
-      <section className="w-full bg-[#f8f5ef] overflow-hidden" onTouchStart={handleTouchStart} onTouchEnd={handleTouchEnd} >
-        <div className="relative grid grid-cols-1 lg:grid-cols-2 min-h-[75vh] lg:min-h-[calc(100vh-120px)]">
-          {/* LEFT SIDE */}
-          <div className="relative flex items-center px-6 sm:px-10 md:px-14 lg:px-20 py-16 lg:py-20 order-2 lg:order-1">
-            {bannerImages.map((item, index) => (
-              <div
-                key={index}
-                className={`absolute inset-0 flex items-center px-6 sm:px-10 md:px-14 lg:px-20 transition-opacity duration-700 ${currentSlide === index
-                    ? "opacity-100 z-10"
-                    : "opacity-0 z-0 pointer-events-none"
-                  }`}
-              >
-                <Link to={item.link} className="block w-full">
-                  <div className="max-w-xl">
-                    <div className="w-16 h-px bg-[#832a32] mb-7" />
-
-                    <p className="text-[#832a32] text-xs sm:text-sm tracking-[0.25em] uppercase mb-5">
-                      Zynna
-                    </p>
-
-                    <h1 className="text-[#1f1f1f] text-4xl sm:text-5xl md:text-6xl lg:text-7xl leading-[1.05] font-light">
-                      Luxury Furnishing
-                      <br />
-                      For Refined Spaces.
-                    </h1>
-                  </div>
-                </Link>
-              </div>
-            ))}
-
-            {/* DESKTOP ARROWS */}
-            <button
-              onClick={goToPrevSlide}
-              className="hidden lg:flex absolute bottom-10 left-10 z-30 w-14 h-14 rounded-full border border-[#1f1f1f] items-center justify-center text-[30px] text-black leading-none"
-            >
-              ‹
-            </button>
-
-            <button
-              onClick={goToNextSlide}
-              className="hidden lg:flex absolute bottom-10 left-28 z-30 w-14 h-14 rounded-full border border-[#1f1f1f] items-center justify-center text-[30px] text-black leading-none"
-            >
-              ›
-            </button>
-          </div>
-
-          {/* RIGHT IMAGE */}
-          <div className="relative min-h-[50vh] lg:min-h-full order-1 lg:order-2">
-            {bannerImages.map((item, index) => (
-              <Link
-                to={item.link}
-                key={index}
-                className={`absolute inset-0 block transition-opacity duration-700 ${currentSlide === index
-                    ? "opacity-100 z-10"
-                    : "opacity-0 z-0 pointer-events-none"
-                  }`}
-              >
-                <picture>
-                  <source
-                    media="(max-width: 768px)"
-                    srcSet={item.mobileImage}
-                  />
-
-                  <img
-                    src={item.desktopImage}
-                    alt="Zynna Banner"
-                    className="w-full h-full object-cover"
-                  />
-                </picture>
-              </Link>
-            ))}
-
-            {/* SLIDER INDICATORS */}
-            <div className="absolute bottom-6 right-6 sm:right-10 z-30 flex gap-2">
-              {bannerImages.map((_, index) => (
-                <button
-                  key={index}
-                  onClick={() => setCurrentSlide(index)}
-                  className={`h-[2px] transition-all duration-300 ${currentSlide === index ? "w-10 bg-white" : "w-5 bg-white/50"
-                    }`}
-                />
-              ))}
-            </div>
-          </div>
-        </div>
-      </section>
-
+      <Hero />
+      <TrustBand />
 
       {/* =========================================================
           ABOUT ZYNNA
@@ -587,7 +372,7 @@ const HomeBanner = ({ loaderFinished }) => {
          =========================================================*/}
       <div className="w-full pt-20 pb-10 bg-white flex justify-center px-6 mt-10 md:mt-14">
         <a
-          href="/pdf/New Zynna Brochure 2.pdf"
+          href="/pdf/zynna-brochure.pdf"
           download
           className="group inline-flex items-center justify-center gap-4 border border-[#555] bg-transparent hover:bg-[#454545] text-[#454545] hover:text-white px-7 md:px-9 py-4 text-[10px] md:text-xs uppercase tracking-[0.17em] transition-all duration-300"
         >

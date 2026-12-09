@@ -1,8 +1,18 @@
 {
+  "functions": {
+    "api/index.js": { "maxDuration": 20, "includeFiles": "api/_seed/**" }
+  },
+  "redirects": [
+    { "source": "/pdf/New%20Zynna%20Brochure%202.pdf", "destination": "/pdf/zynna-brochure.pdf", "permanent": true },
+    { "source": "/blogs/curtain-store-near-me", "destination": "/blogs/looking-for-a-curtain-store-near-me-discover-the-world-of-luxury-furnishing-at-zynna", "permanent": true }
+  ],
   "rewrites": [
-    {
-      "source": "/(.*)",
-      "destination": "/index.html"
-    }
+    { "source": "/api/:path*", "destination": "/api/index?path=:path*" },
+    { "source": "/((?!api/|images/|pdf/|assets/|robots.txt|sitemap.xml|favicon.png).*)", "destination": "/index.html" }
+  ],
+  "headers": [
+    { "source": "/images/(.*)", "headers": [{ "key": "Cache-Control", "value": "public, max-age=604800, stale-while-revalidate=86400" }] },
+    { "source": "/assets/(.*)", "headers": [{ "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }] },
+    { "source": "/(.*)", "headers": [{ "key": "X-Content-Type-Options", "value": "nosniff" }, { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" }] }
   ]
 }

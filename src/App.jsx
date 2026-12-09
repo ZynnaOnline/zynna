@@ -12,7 +12,10 @@ import Footer from "./component/Footer";
 import Contact from "./website/Contact";
 import Blogs from "./website/Blogs";
 import SingleBlog from "./website/SingleBlog";
-import BrandWebsitesPopup from "./component/BrandWebsitesPopup";
+import Intro from "./design/Intro";
+import SiteEffects from "./design/SiteEffects";
+import ThankYou from "./website/ThankYou";
+import "./design/design.css";
 
 import HomeBanner from "./website/home/HomeBanner";
 import Portfolio from "./website/home/zynnaofferings/Protfolio";
@@ -47,10 +50,12 @@ const ScrollToTop = () => {
 };
 
 const PublicLayout = () => {
+  const { pathname } = useLocation();
   return (
     <>
       <Header />
 
+      <div id="z-page" key={pathname} className="z-page-in">
       <Routes>
         <Route path="/" element={<HomeBanner />} />
         <Route path="/curtains" element={<Curtains />} />
@@ -69,9 +74,10 @@ const PublicLayout = () => {
         <Route path="/commercial" element={<Commercial />} />
         <Route path="/consultancy/rsm" element={<RSM />} />
         <Route path="/consultancy/rsd" element={<RSD />} />
+        <Route path="/thank-you" element={<ThankYou />} />
       </Routes>
+      </div>
 
-      <BrandWebsitesPopup />
       <Whatsapp />
       <Footer />
     </>
@@ -81,7 +87,8 @@ const PublicLayout = () => {
 const AppContent = () => {
   return (
     <>
-      <ScrollToTop />
+      <SiteEffects />
+      <Intro />
 
       <Routes>
         <Route path="/admin/login" element={<AdminLogin />} />

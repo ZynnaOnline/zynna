@@ -31,7 +31,7 @@ const Contact = () => {
           className="absolute inset-0 bg-cover bg-center opacity-80"
           style={{
             backgroundImage:
-              "url('https://res.cloudinary.com/pvxnpawn/image/upload/v1789019889/2_1.png')",
+              "url('/images/2_1.webp')",
           }}
         />
 

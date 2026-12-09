@@ -1,9 +1,9 @@
 import React, { useState } from "react";
-import axios from "axios";
-import Swal from "sweetalert2";
-import { API } from "../../api";
+import { useNavigate } from "react-router-dom";
+import { submitEnquiry } from "../../api";
 
-const Form = () => {
+const Form = ({ onDone, compact = false }) => {
+  const navigate = useNavigate();
   const [formData, setFormData] = useState({
     fullName: "",
     email: "",
@@ -24,54 +24,22 @@ const Form = () => {
 
   const handleSubmit = async (e) => {
     e.preventDefault();
-
     setStatus("sending");
-
     try {
-      console.log("Sending form data:", formData);
-
-      const response = await axios.post(
-  API.contact,
-  formData
-);
-
-      console.log("Backend response:", response.data);
-
+      await submitEnquiry(formData);
       setStatus("success");
-
-      await Swal.fire({
-        icon: "success",
-        title: "Thank You",
-        text: "Your enquiry has been received. Our team will contact you shortly.",
-        confirmButtonColor: "#832a32",
-      });
-
-      setFormData({
-        fullName: "",
-        email: "",
-        phone: "",
-        message: "",
-      });
-
+      setFormData({ fullName: "", email: "", phone: "", message: "" });
+      onDone?.();
+      navigate("/thank-you");
     } catch (error) {
       console.error("Enquiry error:", error);
-
       setStatus("error");
-
-      Swal.fire({
-        icon: "error",
-        title: "Something went wrong",
-        text:
-          error.response?.data?.message ||
-          "We couldn't submit your enquiry. Please try again.",
-        confirmButtonColor: "#832a32",
-      });
     }
   };
 
   return (
     <div className="w-full bg-white text-[#1a1a1a]">
-      <section className="max-w-[1280px] mx-auto px-5 sm:px-6 md:px-10 lg:px-16 py-16 md:py-24">
+      <section className={`max-w-[1280px] mx-auto px-5 sm:px-6 md:px-10 lg:px-16 ${compact ? "py-10 md:py-14" : "py-16 md:py-24"}`}>
 
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-20 pt-8 md:pt-12">
 
@@ -82,29 +50,20 @@ const Form = () => {
           <div className="lg:col-span-4">
 
             <p className="uppercase tracking-[0.24em] text-[10px] sm:text-[11px] text-[#832a32] mb-5">
-              Enquiry Form
+              Studio visits by appointment
             </p>
 
             <h3 className="text-[32px] sm:text-[38px] md:text-[46px] lg:text-[50px] font-light leading-[1.08] tracking-[-0.02em] text-[#1a1a1a]">
-              Tell Us About
-              <br className="hidden sm:block" />
-              Your Requirement
+              Tell us about
+              <br className="hidden sm:block" /> your room.
             </h3>
 
             <p className="mt-6 max-w-[360px] text-[14px] sm:text-[15px] leading-7 text-[#7f7466] font-light">
-              Share a few details about your requirement and our team will
-              get in touch with you shortly.
+              Leave your number and a line about the space. We’ll call within one working day
+              to fix a time at our DLF Phase III studio, or to come and measure.
             </p>
 
-            {/* SMALL ACCENT */}
 
-            <div className="mt-8 flex items-center gap-3">
-              <span className="block w-10 h-[1px] bg-[#832a32]" />
-
-              <span className="text-[10px] tracking-[0.18em] uppercase text-[#7f7466]">
-               Zynna
-              </span>
-            </div>
 
           </div>
 
@@ -312,7 +271,7 @@ const Form = () => {
                 >
                   {status === "sending"
                     ? "Sending..."
-                    : "Submit Enquiry"}
+                    : "Send enquiry"}
                 </button>
 
                 {/* SUCCESS MESSAGE */}
@@ -327,7 +286,7 @@ const Form = () => {
 
                 {status === "error" && (
                   <p className="text-[12px] tracking-wide text-[#832a32]">
-                    Something went wrong. Please try again.
+                    That didn’t go through. Check your connection and send it again, or call +91 88003 61361.
                   </p>
                 )}
 

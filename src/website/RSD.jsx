@@ -188,7 +188,7 @@ const RSD = () => {
           className="absolute inset-0 bg-cover bg-center"
           style={{
             backgroundImage:
-              "url('https://res.cloudinary.com/pvxnpawn/image/upload/v1787639993/1.jpg')",
+              "url('/images/1-photo.webp')",
           }}
         />
 
@@ -579,7 +579,7 @@ const RSD = () => {
               <div className="relative h-[500px] sm:h-[600px] lg:h-[680px] rounded-[20px] overflow-hidden">
 
                 <img
-                  src="https://res.cloudinary.com/pvxnpawn/image/upload/v1787641017/New_Zynna_Brochure_2_page-0004_wzagvk.jpg"
+                  src="/images/new_zynna_brochure_2_page-0004_wzagvk.webp"
                   alt="Reteish Sharma"
                   className="w-full h-full object-cover"
                 />

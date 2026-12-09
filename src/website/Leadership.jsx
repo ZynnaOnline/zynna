@@ -11,10 +11,10 @@ const Leadership = () => {
   const [expandedCard, setExpandedCard] = useState(null);
 
   const desktopBanner =
-    "https://res.cloudinary.com/pvxnpawn/image/upload/v1788927431/lead.png";
+    "/images/lead.webp";
 
   const mobileBanner =
-    "https://res.cloudinary.com/pvxnpawn/image/upload/v1789025638/Gemini_Generated_Image_9ytq8i9ytq8i9ytq.png";
+    "/images/gemini_generated_image_9ytq8i9ytq8i9ytq.webp";
 
   const leaders = [
     {
@@ -27,7 +27,7 @@ const Leadership = () => {
       discipline: "DESIGN • BUSINESS • LEGACY",
       keyword: "VISION",
       image:
-        "https://res.cloudinary.com/pvxnpawn/image/upload/v1787641017/New_Zynna_Brochure_2_page-0004_wzagvk.jpg",
+        "/images/new_zynna_brochure_2_page-0004_wzagvk.webp",
 
       intro:
         "Designing a legacy where creativity, entrepreneurship and mentorship come together.",
@@ -52,7 +52,7 @@ const Leadership = () => {
       discipline: "MARKETING • BRAND • GROWTH",
       keyword: "CONNECTION",
       image:
-        "https://res.cloudinary.com/pvxnpawn/image/upload/v1787641017/New_Zynna_Brochure_2_page-0005_qigg8f.jpg",
+        "/images/new_zynna_brochure_2_page-0005_qigg8f.webp",
 
       intro:
         "Building the voice of Zynna and connecting luxury, design, and innovation with audiences across markets.",
@@ -78,7 +78,7 @@ const Leadership = () => {
       discipline: "SYSTEMS • PROCESS • GROWTH",
       keyword: "MOMENTUM",
       image:
-        "https://res.cloudinary.com/pvxnpawn/image/upload/v1788336723/WhatsApp_Image_2026-09-02_at_13.06.34.jpg",
+        "/images/whatsapp_image_2026-09-02_at_13-06-34.webp",
 
       intro:
         "Building the systems, processes and operational momentum that move Zynna forward.",

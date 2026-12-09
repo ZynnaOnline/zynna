@@ -67,7 +67,7 @@ const Bespokes = () => {
           className="absolute inset-0 bg-cover bg-center max-[768px]:bg-[center_35%]"
           style={{
             backgroundImage:
-              "url('https://res.cloudinary.com/pvxnpawn/image/upload/v1789019897/15.png')",
+              "url('/images/15.webp')",
           }}
         />
 
@@ -143,7 +143,7 @@ const Bespokes = () => {
           <div className="relative h-[420px] sm:h-[520px] lg:h-[650px] rounded-[22px] overflow-hidden">
 
             <img
-              src="https://res.cloudinary.com/pvxnpawn/image/upload/v1789019890/1.png"
+              src="/images/1.webp"
               alt="Zynna bespoke interior"
               className="w-full h-full object-cover"
             />
@@ -422,7 +422,7 @@ const Bespokes = () => {
             <div className="h-[420px] sm:h-[500px] lg:h-[600px] rounded-[22px] overflow-hidden">
 
               <img
-                src="https://res.cloudinary.com/pvxnpawn/image/upload/v1789019893/4.png"
+                src="/images/4.webp"
                 alt="Bespoke Zynna space"
                 className="w-full h-full object-cover"
               />

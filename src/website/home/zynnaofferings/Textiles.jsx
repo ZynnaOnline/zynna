@@ -4,91 +4,91 @@ import { Link } from "react-router-dom";
 const internationalBrands = [
   {
     country: "Italy",
-    logo: "https://res.cloudinary.com/pvxnpawn/image/upload/v1791194977/WhatsApp_Image_2026-06-11_at_13.58.23_lhguog.jpg",
+    logo: "/images/whatsapp_image_2026-06-11_at_13-58-23_lhguog.webp",
   },
   {
     country: "France",
-    logo: "https://res.cloudinary.com/pvxnpawn/image/upload/v1791194975/WhatsApp_Image_2026-05-26_at_17.01.54_g9qclk.jpg",
+    logo: "/images/whatsapp_image_2026-05-26_at_17-01-54_g9qclk.webp",
   },
   {
     country: "Hungary",
-    logo: "https://res.cloudinary.com/pvxnpawn/image/upload/v1791194974/1_ecwt02.jpg",
+    logo: "/images/1_ecwt02.webp",
   },
   {
     country: "USA",
-    logo: "https://res.cloudinary.com/pvxnpawn/image/upload/v1791194975/2_nqzerl.jpg",
+    logo: "/images/2_nqzerl.webp",
   },
   {
     country: "Poland",
-    logo: "https://res.cloudinary.com/pvxnpawn/image/upload/v1791194975/3_mmynr0.jpg",
+    logo: "/images/3_mmynr0.webp",
   },
   {
     country: "Italy",
-    logo: "https://res.cloudinary.com/pvxnpawn/image/upload/v1791196194/11_d6zyy0.jpg",
+    logo: "/images/11_d6zyy0.webp",
   },
   {
     country: "France",
-    logo: "https://res.cloudinary.com/pvxnpawn/image/upload/v1791194975/WhatsApp_Image_2026-05-26_at_15.20.40_ndqvwm.jpg",
+    logo: "/images/whatsapp_image_2026-05-26_at_15-20-40_ndqvwm.webp",
   },
   {
     country: "Greece",
-    logo: "https://res.cloudinary.com/pvxnpawn/image/upload/v1791194974/5_nlx6wc.jpg",
+    logo: "/images/5_nlx6wc.webp",
   },
   {
     country: "Japan",
-    logo: "https://res.cloudinary.com/pvxnpawn/image/upload/v1791194974/4_thy5ff.jpg",
+    logo: "/images/4_thy5ff.webp",
   },
   {
   country: "Textum",
-  logo: "https://res.cloudinary.com/pvxnpawn/image/upload/v1791268858/Gemini_Generated_Image_onhno4onhno4onhn.png",
+  logo: "/images/gemini_generated_image_onhno4onhno4onhn.webp",
   },
 {
   country: "Reynaldo",
-  logo: "https://res.cloudinary.com/pvxnpawn/image/upload/v1791269223/Gemini_Generated_Image_fxxtmefxxtmefxxt.png",
+  logo: "/images/gemini_generated_image_fxxtmefxxtmefxxt.webp",
 },
 ];
 
 const homegrownBrands = [
   {
     name: "RUMI ZARA",
-    logo: "https://res.cloudinary.com/pvxnpawn/image/upload/v1791194974/6_ujwbrq.jpg",
+    logo: "/images/6_ujwbrq.webp",
   },
   {
     name: "PALLETS",
-    logo: "https://res.cloudinary.com/pvxnpawn/image/upload/v1791196297/10_xajh3q.jpg",
+    logo: "/images/10_xajh3q.webp",
   },
   {
     name: "LINEN LIBRARY",
-    logo: "https://res.cloudinary.com/pvxnpawn/image/upload/v1791196297/7_djhrwo.jpg",
+    logo: "/images/7_djhrwo.webp",
   },
   {
     name: "THRED STORY",
-    logo: "https://res.cloudinary.com/pvxnpawn/image/upload/v1791194975/Thread_Stories_black_logo_xox24s.png",
+    logo: "/images/thread_stories_black_logo_xox24s.webp",
   },
   {
     name: "PRINT STORY",
-    logo: "https://res.cloudinary.com/pvxnpawn/image/upload/v1791194974/Print_Stories_black_logo_chiw9s.png",
+    logo: "/images/print_stories_black_logo_chiw9s.webp",
   },
   {
     name: "MAISON STORY",
-    logo: "https://res.cloudinary.com/pvxnpawn/image/upload/v1791194974/Maison_Stories_black_logo_kbtelg.png",
+    logo: "/images/maison_stories_black_logo_kbtelg.webp",
   },
   {
     name: "CHRISTIANO TESSUTI",
-    logo: "https://res.cloudinary.com/pvxnpawn/image/upload/v1791196194/8_khrgxw.jpg",
+    logo: "/images/8_khrgxw.webp",
   },
   {
     name: "AZNAR",
-    logo: "https://res.cloudinary.com/pvxnpawn/image/upload/v1791196194/9_v2mo5h.jpg",
+    logo: "/images/9_v2mo5h.webp",
   },
 ];
 
 const banners = [
   {
     desktopImage:
-      "https://res.cloudinary.com/pvxnpawn/image/upload/v1789019896/10.png",
+      "/images/10.webp",
     mobileImage:
-      "https://res.cloudinary.com/pvxnpawn/image/upload/v1789019896/10.png",
+      "/images/10.webp",
   },
 ];
 

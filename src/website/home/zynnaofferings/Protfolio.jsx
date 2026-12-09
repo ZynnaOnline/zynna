@@ -4,17 +4,17 @@ const projects = [
   {
     title: "Green Park, New Delhi",
     image:
-      "https://res.cloudinary.com/pvxnpawn/image/upload/v1789019890/6.png",
+      "/images/6.webp",
   },
   {
     title: "Gurugram",
     image:
-      "https://res.cloudinary.com/pvxnpawn/image/upload/v1789019890/2.png",
+      "/images/2.webp",
   },
   {
     title: "Vasant Vihar, New Delhi",
     image:
-      "https://res.cloudinary.com/pvxnpawn/image/upload/v1789019890/7.png",
+      "/images/7.webp",
   },
 ];
 
@@ -52,9 +52,9 @@ const whyChoose = [
 const banners = [
   {
     desktopImage:
-      "https://res.cloudinary.com/pvxnpawn/image/upload/v1789019894/1_1.png",
+      "/images/1_1.webp",
     mobileImage:
-      "https://res.cloudinary.com/pvxnpawn/image/upload/v1789019894/1_1.png",
+      "/images/1_1.webp",
   },
 ];
 
@@ -115,15 +115,15 @@ const clientNetwork = [
     description: "In the financial sector, we serve leading organizations such as American Express Bank and Jammu & Kashmir Bank.",
     logos: [
       ["American Express", "https://www.aexp-static.com/cdaas/one/statics/axp-static-assets/1.8.0/package/dist/img/logos/dls-logo-bluebox-solid.svg"],
-      ["Jammu & Kashmir Bank", "https://res.cloudinary.com/pvxnpawn/image/upload/v1788852267/j_klogo.png"]
+      ["Jammu & Kashmir Bank", "/images/j_klogo.webp"]
     ]
   },
   {
     title: "Embassies & Consulates",
     description: "Our diplomatic clientele features key international bodies including The Egypt Embassy, The Embassy of Saudi Arabia, The Iraq Embassy, The Canadian High Commission, The American Embassy, The Botswana High Commission, The Namibia High Commission, and The Embassy of South Africa.",
     logos: [
-      ["Egypt Embassy", "https://res.cloudinary.com/pvxnpawn/image/upload/v1788851308/logosa.svg"],
-      ["Saudi Arabia", "https://res.cloudinary.com/pvxnpawn/image/upload/v1788851374/embassy_logo.png"],
+      ["Egypt Embassy", "/images/logosa.svg"],
+      ["Saudi Arabia", "/images/embassy_logo.webp"],
       ["Canada", "https://www.google.com/s2/favicons?domain=international.gc.ca&sz=128"],
       ["United States", "https://www.google.com/s2/favicons?domain=usembassy.gov&sz=128"],
       ["South Africa", "https://www.google.com/s2/favicons?domain=dirco.gov.za&sz=128"]
@@ -133,7 +133,7 @@ const clientNetwork = [
     title: "Defense",
     description: "We are honored to serve the Indian Army as part of our esteemed patrons.",
     logos: [
-      ["Indian Army", "https://res.cloudinary.com/pvxnpawn/image/upload/v1788852268/armyindialogo.png"],
+      ["Indian Army", "/images/armyindialogo.webp"],
     ]
   },
   {
@@ -142,7 +142,7 @@ const clientNetwork = [
     logos: [
       ["Delhi Public School", "https://www.google.com/s2/favicons?domain=dpsfamily.org&sz=128"],
       ["Springdales School", "https://www.google.com/s2/favicons?domain=springdales.com&sz=128"],
-      ["Jesus & Mary", "https://res.cloudinary.com/pvxnpawn/image/upload/v1788851006/logo.png"],
+      ["Jesus & Mary", "/images/logo.webp"],
     ]
   },
   {
@@ -243,7 +243,7 @@ const Portfolio = () => {
             <div className="lg:col-span-5">
               <div className="overflow-hidden">
                 <img
-                  src="https://res.cloudinary.com/pvxnpawn/image/upload/v1789019892/8.png"
+                  src="/images/8.webp"
                   alt="Zynna Projects luxury furnishing"
                   className="w-full h-[330px] sm:h-[420px] lg:h-[560px] object-cover"
                 />
@@ -574,7 +574,7 @@ const Portfolio = () => {
               <div className="lg:col-span-5">
                 <div className="bg-white p-3 sm:p-4">
                   <img
-                    src="https://res.cloudinary.com/pvxnpawn/image/upload/v1789019891/3.png"
+                    src="/images/3.webp"
                     alt="Zynna commercial project"
                     className="w-full h-[350px] sm:h-[450px] lg:h-[560px] object-cover"
                   />

@@ -1,39 +1,36 @@
 import axios from "axios";
 
-const BaseUrl = "https://zserver-9qvs.onrender.com";
-
+// All website enquiries go to Zynna's own server (/api/enquiries on this site).
+// It saves the lead in Zynna OS → Leads and emails the team.
 export const API = {
-  contact: `${BaseUrl}/api/enquiries`,
+  contact: "/api/enquiries",
 };
 
-// Every website enquiry is also sent to the Leads inbox in Zynna OS.
-// It goes out alongside the usual email, so a lead still lands in the OS
-// even if the email server is slow or down.
-const ZYNNA_OS_LEADS =
-  "https://zynna-os.vercel.app/api/hub/in/Ezw7Irzj7arvUTSGP3fcifzJ";
-
-const sendToZynnaOS = (data) => {
+const utm = () => {
   try {
-    if (!data || typeof data !== "object") return;
-    fetch(ZYNNA_OS_LEADS, {
-      method: "POST",
-      keepalive: true,
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({
-        ...data,
-        source: "Website",
-        brand: "Zynna",
-        campaign: "zynna.in" + (window.location?.pathname || ""),
-      }),
-    }).catch(() => {});
+    const q = new URLSearchParams(window.location.search);
+    const saved = JSON.parse(sessionStorage.getItem("zynna-utm") || "{}");
+    const now = Object.fromEntries(["utm_source", "utm_medium", "utm_campaign"].map((k) => [k, q.get(k)]).filter(([, v]) => v));
+    const all = { ...saved, ...now };
+    sessionStorage.setItem("zynna-utm", JSON.stringify(all));
+    return all;
   } catch {
-    /* never block the enquiry form */
+    return {};
   }
 };
 
-axios.interceptors.request.use((config) => {
-  if (config.url === API.contact && config.method === "post") {
-    sendToZynnaOS(config.data);
-  }
-  return config;
-});
+export async function submitEnquiry(data) {
+  const res = await axios.post(API.contact, {
+    ...data,
+    page: window.location.pathname,
+    ...utm(),
+  });
+  try {
+    window.gtag?.("event", "generate_lead", { form_location: window.location.pathname });
+    window.fbq?.("track", "Lead");
+  } catch { /* analytics is optional */ }
+  return res;
+}
+
+// keep UTM tags from the landing page for the whole visit
+if (typeof window !== "undefined") utm();

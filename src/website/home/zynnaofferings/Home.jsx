@@ -3,9 +3,9 @@ import React, { useEffect, useState } from "react";
 const banners = [
   {
     desktopImage:
-      "https://res.cloudinary.com/pvxnpawn/image/upload/v1789019895/12.png",
+      "/images/12.webp",
     mobileImage:
-      "https://res.cloudinary.com/pvxnpawn/image/upload/v1789019895/12.png",
+      "/images/12.webp",
   },
 ];
 
@@ -364,7 +364,7 @@ const Home = () => {
                   "
                   >
                     <img
-                      src="https://res.cloudinary.com/dbkji7rbd/image/upload/v1781074611/Thread_Stories_black_logo_xox24s.png"
+                      src="/images/thread_stories_black_logo_xox24s.webp"
                       alt="Thread Stories"
                       className="
                         h-14
@@ -449,7 +449,7 @@ const Home = () => {
                   "
                   >
                     <img
-                      src="https://res.cloudinary.com/dbkji7rbd/image/upload/v1781074612/Maison_Stories_black_logo_kbtelg.png"
+                      src="/images/maison_stories_black_logo_kbtelg.webp"
                       alt="Maison Stories"
                       className="
                         h-14
@@ -531,7 +531,7 @@ const Home = () => {
                   "
                   >
                     <img
-                      src="https://res.cloudinary.com/dbkji7rbd/image/upload/v1781074612/Print_Stories_black_logo_chiw9s.png"
+                      src="/images/print_stories_black_logo_chiw9s.webp"
                       alt="Print Stories"
                       className="
                         h-14

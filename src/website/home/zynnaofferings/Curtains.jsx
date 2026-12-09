@@ -14,9 +14,9 @@ const clientTypes = [
 const banners = [
   {
     desktopImage:
-      "https://res.cloudinary.com/pvxnpawn/image/upload/v1789019891/4_1.png",
+      "/images/4_1.webp",
     mobileImage:
-      "https://res.cloudinary.com/pvxnpawn/image/upload/v1789019891/4_1.png",
+      "/images/4_1.webp",
   },
 ];
 
@@ -630,7 +630,7 @@ const Curtains = () => {
               "
               >
                 <img
-                  src="https://res.cloudinary.com/pvxnpawn/image/upload/v1789110181/IMG_5152_1.png"
+                  src="/images/img_5152_1.webp"
                   alt="Our Process"
                   className="
                     block

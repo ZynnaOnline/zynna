@@ -1,9 +1,8 @@
 
 import React, { useEffect, useRef, useState } from "react";
-import axios from "axios";
 import { Link, useNavigate, useParams } from "react-router-dom";
 import { ArrowLeft, ImagePlus, Save, Send } from "lucide-react";
-import api from "../lib/api";
+import api, { uploadImage } from "../lib/api";
 import RichTextEditor from "../component/RichTextEditor";
 
 const emptyBlog = {
@@ -114,28 +113,8 @@ const BlogEditor = () => {
     setError("");
 
     try {
-      const signatureResponse = await api.post("/admin/upload-signature");
-      const {
-        cloudName,
-        apiKey,
-        timestamp,
-        folder,
-        signature,
-      } = signatureResponse.data;
-
-      const data = new FormData();
-      data.append("file", file);
-      data.append("api_key", apiKey);
-      data.append("timestamp", timestamp);
-      data.append("folder", folder);
-      data.append("signature", signature);
-
-      const response = await axios.post(
-        `https://api.cloudinary.com/v1_1/${cloudName}/image/upload`,
-        data
-      );
-
-      updateField("featuredImage", response.data.secure_url);
+      const url = await uploadImage(file);
+      updateField("featuredImage", url);
     } catch (err) {
       console.error("Featured image upload error:", err);
       setError(

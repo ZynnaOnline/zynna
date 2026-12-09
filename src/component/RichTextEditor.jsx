@@ -1,12 +1,11 @@
 
 import React, { useEffect, useRef, useState } from "react";
-import axios from "axios";
 import { EditorContent, useEditor } from "@tiptap/react";
 import StarterKit from "@tiptap/starter-kit";
 import Image from "@tiptap/extension-image";
 import Link from "@tiptap/extension-link";
 import Placeholder from "@tiptap/extension-placeholder";
-import api from "../lib/api";
+import api, { uploadImage } from "../lib/api";
 
 const RichTextEditor = ({ value, onChange }) => {
   const fileRef = useRef(null);
@@ -55,31 +54,12 @@ const RichTextEditor = ({ value, onChange }) => {
     setUploading(true);
 
     try {
-      const signatureResponse = await api.post("/admin/upload-signature");
-      const {
-        cloudName,
-        apiKey,
-        timestamp,
-        folder,
-        signature,
-      } = signatureResponse.data;
-
-      const formData = new FormData();
-      formData.append("file", file);
-      formData.append("api_key", apiKey);
-      formData.append("timestamp", timestamp);
-      formData.append("folder", folder);
-      formData.append("signature", signature);
-
-      const uploadResponse = await axios.post(
-        `https://api.cloudinary.com/v1_1/${cloudName}/image/upload`,
-        formData
-      );
+      const url = await uploadImage(file);
 
       editor
         .chain()
         .focus()
-        .setImage({ src: uploadResponse.data.secure_url, alt: file.name })
+        .setImage({ src: url, alt: file.name })
         .run();
     } catch (error) {
       console.error("Inline image upload error:", error);

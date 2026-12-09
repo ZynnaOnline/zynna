@@ -1,18 +1,95 @@
-
+@import url("https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..700;1,6..96,400..600&family=Jost:wght@300;400;500;600&display=swap");
 @import "tailwindcss";
 
+/* ------------------------------------------------------------------
+   Zynna — design tokens
+   Bordeaux is the logo colour; everything else is linen, paper and ink.
+------------------------------------------------------------------- */
+:root {
+  --z-bordeaux: #832a32;
+  --z-bordeaux-deep: #5e1c23;
+  --z-linen: #f5f0e8;
+  --z-paper: #fcfaf6;
+  --z-ink: #241d1a;
+  --z-taupe: #85776b;
+  --z-hairline: #e5dcd0;
+  --z-ease: cubic-bezier(0.22, 0.61, 0.21, 1);
+  --z-ease-silk: cubic-bezier(0.76, 0, 0.18, 1);
+  --z-serif: "Bodoni Moda", "Didot", "Bodoni 72", Georgia, serif;
+  --z-sans: "Jost", "Futura", "Avenir Next", system-ui, sans-serif;
+}
 
-
-@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800&display=swap");
-
-
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
 body {
-  font-family: "Playfair Display", serif;
+  margin: 0;
+  background: var(--z-paper);
+  color: var(--z-ink);
+  font-family: var(--z-sans);
+  font-weight: 400;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
 }
+body * { font-family: var(--z-sans); }
 
-.playfair {
-  font-family: "Playfair Display", serif;
+/* Headings and display copy in Bodoni; everything else in Jost */
+h1, h2, h3, .z-serif, .playfair,
+body h1 *, body h2 *, body h3 * {
+  font-family: var(--z-serif);
+  font-optical-sizing: auto;
+  letter-spacing: -0.01em;
+  font-weight: 400;
 }
-* {
-  font-family: "Playfair Display", serif !important;
+h1 { font-weight: 400; }
+p { line-height: 1.75; }
+::selection { background: var(--z-bordeaux); color: var(--z-paper); }
+
+:focus-visible { outline: 2px solid var(--z-bordeaux); outline-offset: 3px; border-radius: 2px; }
+
+/* ---------- buttons ---------- */
+.z-btn {
+  position: relative; display: inline-flex; align-items: center; justify-content: center; gap: .6rem;
+  height: 3rem; padding: 0 1.6rem; border-radius: 999px; overflow: hidden; isolation: isolate;
+  font: 500 .82rem/1 var(--z-sans); letter-spacing: .08em; text-transform: uppercase; text-decoration: none;
+  border: 1px solid var(--z-bordeaux); color: var(--z-paper); background: var(--z-bordeaux);
+  transition: color .5s var(--z-ease), border-color .5s var(--z-ease), transform .2s var(--z-ease);
+  cursor: pointer;
+}
+.z-btn::before {
+  content: ""; position: absolute; inset: 0; z-index: -1; background: var(--z-bordeaux-deep);
+  transform: scaleX(0); transform-origin: right; transition: transform .6s var(--z-ease-silk);
+}
+.z-btn:hover::before { transform: scaleX(1); transform-origin: left; }
+.z-btn:active { transform: scale(.98); }
+.z-btn--ghost { background: transparent; color: var(--z-bordeaux); }
+.z-btn--ghost::before { background: var(--z-bordeaux); }
+.z-btn--ghost:hover { color: var(--z-paper); }
+.z-btn--light { background: transparent; color: var(--z-paper); border-color: rgba(252,250,246,.7); }
+.z-btn--light::before { background: var(--z-paper); }
+.z-btn--light:hover { color: var(--z-ink); }
+
+/* ---------- reveal on scroll (applied automatically by useReveal) ---------- */
+.z-reveal-img { clip-path: inset(0 0 100% 0); transition: clip-path 1.4s var(--z-ease-silk); }
+.z-reveal-img.is-in { clip-path: inset(0 0 0 0); }
+.z-reveal-img > img, img.z-reveal-img { transform: scale(1.08); transition: transform 2.2s var(--z-ease); }
+.z-reveal-img.is-in > img, img.z-reveal-img.is-in { transform: scale(1); }
+.z-reveal-text { opacity: 0; transform: translateY(18px); transition: opacity 1s var(--z-ease), transform 1.2s var(--z-ease); }
+.z-reveal-text.is-in { opacity: 1; transform: none; }
+
+/* ---------- page change veil ---------- */
+.z-veil { position: fixed; inset: 0; z-index: 90; pointer-events: none; display: flex; }
+.z-veil span { flex: 1; background: var(--z-linen); transform: scaleY(0); transform-origin: bottom; }
+.z-veil.is-cover span { animation: z-veil-in .55s var(--z-ease-silk) forwards; }
+.z-veil.is-cover span:nth-child(2) { animation-delay: .05s; }
+.z-veil.is-cover span:nth-child(3) { animation-delay: .1s; }
+.z-veil.is-uncover span { transform: scaleY(1); transform-origin: top; animation: z-veil-out .7s var(--z-ease-silk) forwards; }
+.z-veil.is-uncover span:nth-child(2) { animation-delay: .05s; }
+.z-veil.is-uncover span:nth-child(3) { animation-delay: .1s; }
+@keyframes z-veil-in { to { transform: scaleY(1); } }
+@keyframes z-veil-out { to { transform: scaleY(0); } }
+.z-page-in { animation: z-page-in .9s var(--z-ease) both; }
+@keyframes z-page-in { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
+  .z-reveal-img, .z-reveal-text { clip-path: none !important; opacity: 1 !important; transform: none !important; }
 }

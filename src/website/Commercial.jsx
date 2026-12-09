@@ -56,7 +56,7 @@ const Commercial = () => {
     className="absolute inset-0 bg-cover bg-center sm:bg-center"
     style={{
       backgroundImage:
-        "url('https://res.cloudinary.com/pvxnpawn/image/upload/v1789019900/13.png')",
+        "url('/images/13.webp')",
     }}
   />
 
@@ -131,7 +131,7 @@ const Commercial = () => {
           <div className="relative h-[420px] sm:h-[520px] lg:h-[650px] rounded-[22px] overflow-hidden">
 
             <img
-              src="https://res.cloudinary.com/pvxnpawn/image/upload/v1789019894/5.png"
+              src="/images/5.webp"
               alt="Zynna commercial space"
               className="w-full h-full object-cover"
             />
@@ -310,7 +310,7 @@ const Commercial = () => {
               <div className="h-[300px] sm:h-[380px] overflow-hidden">
 
                 <img
-                  src="https://res.cloudinary.com/pvxnpawn/image/upload/v1789019891/8_1.png"
+                  src="/images/8_1.webp"
                   alt="Hotel furnishing"
                   className="w-full h-full object-cover hover:scale-[1.04] transition-transform duration-700"
                 />

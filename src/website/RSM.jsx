@@ -60,8 +60,8 @@ const learningPoints = [
   },
 ];
 
-const desktopBanner = "https://res.cloudinary.com/pvxnpawn/image/upload/v1789019896/RSM_Banner_pic.png";
-const mobileBanner = "https://res.cloudinary.com/pvxnpawn/image/upload/v1789025639/Gemini_Generated_Image_o2dsmxo2dsmxo2ds.png";
+const desktopBanner = "/images/rsm_banner_pic.webp";
+const mobileBanner = "/images/gemini_generated_image_o2dsmxo2dsmxo2ds.webp";
 
 const RSM = () => {
   useEffect(() => {
@@ -171,7 +171,7 @@ const RSM = () => {
           <div className="relative w-full h-[300px] sm:h-[430px] md:h-[550px] lg:h-[680px] rounded-[20px] md:rounded-[24px] overflow-hidden">
 
             <img
-              src="https://res.cloudinary.com/pvxnpawn/image/upload/v1787640262/Masterclass.png"
+              src="/images/masterclass.webp"
               alt="Reteish Sharma Masterclass"
               className="w-full h-full object-cover"
             />
@@ -260,7 +260,7 @@ const RSM = () => {
               <div className="relative h-[500px] sm:h-[600px] lg:h-[680px] rounded-[20px] overflow-hidden">
 
                 <img
-                  src="https://res.cloudinary.com/pvxnpawn/image/upload/v1787641017/New_Zynna_Brochure_2_page-0004_wzagvk.jpg"
+                  src="/images/new_zynna_brochure_2_page-0004_wzagvk.webp"
                   alt="Reteish Sharma"
                   className="w-full h-full object-cover"
                 />
