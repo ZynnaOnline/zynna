@@ -43,7 +43,7 @@ export default function Intro() {
       <div className="z-intro__panel z-intro__panel--l"><span /></div>
       <div className="z-intro__panel z-intro__panel--r"><span /></div>
       <div className="z-intro__mark">
-        <img src="/images/zynna_think_curtains-_think_zynna_hyahqi.webp" alt="" />
+        <img src="/images/zynna-logo-bordeaux.svg" alt="" />
         <i />
         <small>Since 1970</small>
       </div>

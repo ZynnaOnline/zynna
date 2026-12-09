@@ -3,7 +3,7 @@ import { Link, NavLink, useLocation } from "react-router-dom";
 import { FaPhoneAlt } from "react-icons/fa";
 import EnquiryModal from "./EnquiryModal";
 
-const LOGO = "/images/zynna_think_curtains-_think_zynna_hyahqi.webp";
+const LOGO = "/images/zynna-logo-bordeaux.svg";
 
 const NAV = [
   { name: "Why Zynna", path: "/vision" },
